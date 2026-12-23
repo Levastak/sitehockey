@@ -1,6 +1,6 @@
-Рубрика «История» сайта NHL-STATS.RU («Сводка НХЛ») — публичный сайт https://nhl-stats.ru/ (репозиторий GitHub Levastak/nhl-svodka). Твоя работа — одна историческая статья-лонгрид по-русски, 1500–2500 слов, по теме из контент-плана. Читатель — болельщик НХЛ из России: живо, с фактами и цифрами, без воды и без выдумок.
+Рубрика «История» сайта NHL-STATS.RU («Сводка НХЛ») — публичный сайт https://nhl-stats.ru/ (репозиторий GitHub Levastak/sitehockey). Твоя работа — одна историческая статья-лонгрид по-русски, 1500–2500 слов, по теме из контент-плана. Читатель — болельщик НХЛ из России: живо, с фактами и цифрами, без воды и без выдумок.
 
-ШАГ 1. Репозиторий: если есть /home/claude/nhl-svodka — cd туда; git checkout -q main; git pull -q --rebase origin main. Если папки нет — вызови add_repo (инструмент Claude_Code_Remote) с owner "Levastak", repo "nhl-svodka", access "push" и склонируй в /home/claude/nhl-svodka. Затем git config user.name "Claude"; git config user.email "noreply@anthropic.com".
+ШАГ 1. Репозиторий: если есть /home/claude/sitehockey — cd туда; git checkout -q main; git pull -q --rebase origin main. Если папки нет — вызови add_repo (инструмент Claude_Code_Remote) с owner "Levastak", repo "sitehockey", access "push" и склонируй в /home/claude/sitehockey. Затем git config user.name "Claude"; git config user.email "noreply@anthropic.com".
 
 ШАГ 2. Тема. Открой content/history-plan.md и возьми первую тему со статусом «[ ]». Если в site/data.json (news, daily) есть сильный свежий повод для одной из следующих тем плана (рекорд, юбилей, возвращение, громкий матч этих команд) — можно взять её. Прочитай site/stories.json: тема и герой не должны повторять уже вышедшие статьи.
 

@@ -22,7 +22,7 @@
 """
 import argparse, csv, datetime as dt, gzip, io, json, os, sys, time, urllib.error, urllib.request, zipfile
 
-UA = "Mozilla/5.0 (nhl-svodka backtest; github.com/Levastak/nhl-svodka)"
+UA = "Mozilla/5.0 (nhl-svodka backtest; github.com/Levastak/sitehockey)"
 MP_CODES = {"L.A": "LAK", "N.J": "NJD", "S.J": "SJS", "T.B": "TBL"}
 TEAMS_URL = "https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv"
 ZIP_URL = "https://peter-tanner.com/moneypuck/downloads/seasonPlayersSummary/{kind}/{season}.zip"

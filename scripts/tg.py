@@ -188,7 +188,7 @@ def host(path):
         if r.returncode:
             LOG["fail"].append(f"tg-img: {r.stderr[-160:]}")
             return None
-        url = f"https://raw.githubusercontent.com/Levastak/nhl-svodka/tg-img/{name}"
+        url = f"https://raw.githubusercontent.com/Levastak/sitehockey/tg-img/{name}"
         for _ in range(10):
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=15) as resp:
