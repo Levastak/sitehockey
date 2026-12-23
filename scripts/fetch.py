@@ -616,6 +616,27 @@ def schedule(today):
     return week
 
 
+TOT_EXP = f"{ROOT}/history/tot_exp.json"   # id матча → сколько голов модель ждала до его начала (без поправки уровня)
+
+
+def tot_level(archive):
+    """Уровень голов сезона для тоталов (model.py, п. 18): голы сыгранных матчей и ожидания модели до них."""
+    exp = load(TOT_EXP, {})
+    got = [(g["as"] + g["hs"], exp[str(g["id"])]) for g in archive.get("games", []) if g.get("as") is not None and str(g["id"]) in exp]
+    return dict(n=len(got), goals=sum(a for a, _ in got), exp=round(sum(b for _, b in got), 1))
+
+
+def save_expected():
+    """После расчёта модели: ожидания на ещё не начавшиеся матчи. Для начавшихся остаётся последняя запись до матча."""
+    exp, t = load(TOT_EXP, {}), iso()
+    for g in load(f"{SITE}/model.json", {}).get("games", []):
+        if g.get("exp_total_raw") is not None and (g.get("start") or "") > t:
+            exp[str(g["id"])] = g["exp_total_raw"]
+    if exp:
+        season = max(k[:4] for k in exp)
+        save(TOT_EXP, {k: v for k, v in sorted(exp.items()) if k[:4] == season})
+
+
 def run_model(frozen_ids=()):
     rc = os.system(f'python3 "{ROOT}/scripts/model.py" "{SITE}/archive.json" "{SITE}/data.json" "{ROOT}/scripts/prior.json" > "{SITE}/model.json.tmp"')
     if rc == 0 and os.path.getsize(f"{SITE}/model.json.tmp") > 100:
@@ -632,6 +653,7 @@ def run_model(frozen_ids=()):
             save(f"{SITE}/model.json.tmp", current)
         os.replace(f"{SITE}/model.json.tmp", f"{SITE}/model.json")
         LOG["ok"].append("model")
+        save_expected()
     else:
         LOG["fail"].append("model")
         try:
@@ -755,6 +777,7 @@ def am():
     grade_journal(data.get("journal", []), archive)
     data["generated"] = iso()
     data["fetch"] = dict(mode="am", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
+    data["tot_level"] = tot_level(archive)
     save(f"{SITE}/archive.json", archive)
     save(f"{SITE}/data.json", data)
     run_model(frozen_ids)
@@ -940,6 +963,7 @@ def pm():
         LOG["ok"].append(f"late odds {len(m)}, осталось {rem}")
     data["lines_updated"] = iso()
     data["fetch"] = dict(mode="pm", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
+    data["tot_level"] = tot_level(load(f"{SITE}/archive.json", {"games": []}))
     save(f"{SITE}/lines.json", lines)
     save(f"{SITE}/data.json", data)
     run_model({u["id"] for u in upcoming if u not in pending})
@@ -979,7 +1003,7 @@ def auto_texts(data, evening=False):
 
 
 SNAP_KEYS = ("upcoming", "upcoming_date", "week", "standings", "skaters", "goalies", "teams", "team_stats", "team_xg",
-             "goalie_xg", "skater_xg", "coach_changes", "odds_updated")
+             "goalie_xg", "skater_xg", "coach_changes", "odds_updated", "tot_level")
 
 
 def snapshot(mode):

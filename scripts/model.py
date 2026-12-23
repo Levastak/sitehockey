@@ -126,8 +126,18 @@
    в плюсе все 5 сезонов (+9/+3/+1/+6/+3%). Те же фавориты без перевеса над рынком — −2,8%, все фавориты рынка 60–75%
    подряд — −2,3%. Правило выбрано из ~20 зон по истории, поэтому с 16.10.2026 ведётся отдельный счёт вперёд в журнале.
    Вероятности не меняет.
+18. Версия 4.5 (23.12.2026, аудит 23.12). Меняются тоталы и сверка имён, расчёт победителя прежний.
+   Уровень голов: ожидаемые голы держатся на xG, а он расходится с реальной результативностью сезона (2022–2024: модель
+   ждала на ~0,2 гола больше факта). Для тотала они умножаются на (голы сезона + запас) / (ожидания модели до матчей +
+   запас), запас = 600 матчей; суммы собирает fetch.py (data.tot_level, history/tot_exp.json). На победителя не влияет.
+   Проверка: 8639 матчей с линией 2019–2026, лог-лосс −0,0007 ± 0,0003, угадано 52,1% → 52,5%; на линиях 5,5 и 6,5
+   (10 259 матчей) −0,0005 ± 0,0003. В сезоне 2026-27 множитель около 1, эффекта почти нет: это страховка от сдвига.
+   Проверено и НЕ используется: TIE_K в матрице счёта для тотала (голы ОТ учитываются дважды, «больше» выходит в 80%
+   матчей), уровень из самих рейтингов без прошлых прогнозов (слабее).
+   Имена: Matthew и Matt, Gabriel и Gabe, буквы с диакритикой — один игрок (имена в травмах и статистике расходились,
+   и травмы Савуа и Перро модель не видела). Травмированный без матчей в НХЛ больше не «неполные данные».
 """
-import json, math, os, sys, datetime
+import json, math, os, sys, datetime, unicodedata
 from collections import defaultdict
 
 KEEP = 0.65        # доля прошлогоднего отличия от среднего
@@ -172,6 +182,8 @@ TOP_N = 6          # ключевые = топ-6 своей команды по 
 D_TOI_K = 0.012    # защитник из топ-4 по времени: ±голов за каждую минуту сверх D_TOI_BASE
 D_TOI_BASE = 16.0
 PRIOR_GP = 20      # прошлые сезоны весят не больше 20 матчей
+LEVEL_K = 600      # уровень голов для тотала (п. 18): «запас» в матчах, притягивает множитель к 1
+LEVEL_GOALS = 6.2  # средний тотал матча для этого запаса
 BT_LABEL = "v4.4"  # прогон бэктеста этой версии: backtest/results/<BT_LABEL>/summary.json
 
 
@@ -186,6 +198,32 @@ def load(p):
 def ln(s):
     s = (s or "").split("(")[0].split("—")[0].strip()
     return s.split()[-1].lower() if s else ""
+
+
+# полные и короткие формы одного имени: источники травм и статистики пишут их по-разному (п. 18)
+FIRST = {"matthew": "matt", "mathew": "matt", "gabriel": "gabe", "zachary": "zach", "zack": "zach", "joshua": "josh", "samuel": "sam",
+         "calvin": "cal", "nicholas": "nick", "joseph": "joe", "maxim": "max", "michael": "mike", "mitchell": "mitch",
+         "alexander": "alex", "christopher": "chris", "jacob": "jake", "william": "will", "daniel": "dan", "jonathan": "jon",
+         "nathan": "nate", "cameron": "cam", "benjamin": "ben", "thomas": "tom", "timothy": "tim", "pierreolivier": "po"}
+
+
+def nkey(s):
+    """Ключ игрока: без диакритики, пробелов и знаков, имя приведено к короткой форме."""
+    s = unicodedata.normalize("NFKD", (s or "").split("(")[0].lower())
+    w = ["".join(ch for ch in x if ch.isalpha()) for x in s.split()]
+    w = [x for x in w if x]
+    if len(w) > 1:
+        w[0] = FIRST.get(w[0], w[0])
+    return "".join(w)
+
+
+def by_key(d, add=False):
+    """Словарь по ключу игрока; add — сложить строки одного игрока, записанного двумя именами (прошлые сезоны)."""
+    out = {}
+    for k, v in d.items():
+        k = nkey(k)
+        out[k] = [x + y for x, y in zip(out[k], v)] if add and k in out else v
+    return out
 
 
 def fit(games, prior, today, prior_xg=None, txg=None):
@@ -301,9 +339,7 @@ def main(ap, dp, pp, gp_=None):
     # --- вратари v3: сейвы сверх ожидаемого (GSAx) за прошлые сезоны + этот сезон
     GSX = PRF.get("goalies_gsax") or {}
     CUR = D.get("goalie_xg") or {}
-    def nkey(s):
-        return "".join(ch for ch in (s or "").split("(")[0].lower() if ch.isalpha())
-    gsx_n = {nkey(k): v for k, v in GSX.items()}; cur_n = {nkey(k): v for k, v in CUR.items()}
+    gsx_n = by_key(GSX, add=True); cur_n = by_key(CUR)
 
     unmatched = {"goalies": [], "injuries": []}
 
@@ -342,8 +378,8 @@ def main(ap, dp, pp, gp_=None):
         sk[s["team"]].append(s)
 
     # --- травмы v3.2: ценность игрока = личный xG за матч (п. 5)
-    PIX = {nkey(k): v for k, v in (PRF.get("players_ixg") or {}).items()}
-    CIX = {nkey(k): v for k, v in (D.get("skater_xg") or {}).items()}
+    PIX = by_key(PRF.get("players_ixg") or {}, add=True)
+    CIX = by_key(D.get("skater_xg") or {})
 
     def ixg_rate(name):
         k = nkey(name); pr = PIX.get(k); c = CIX.get(k)
@@ -361,12 +397,12 @@ def main(ap, dp, pp, gp_=None):
             r, g = ixg_rate(p["name"])
             if r is None and p.get("gp", 0) >= 5:
                 r = 0.9 * p.get("pts", 0) / p["gp"] * 0.35
-            pool[p["name"].lower()] = (p["name"], r or 0.0, p.get("pos"), p.get("toi"), p.get("gp", 0))
+            pool[nkey(p["name"])] = (p["name"], r or 0.0, p.get("pos"), p.get("toi"), p.get("gp", 0))
         for x in ((D.get("teams") or {}).get(team) or {}).get("injuries") or []:
             nm = x.get("name") or ""
-            if nm.lower() not in pool:
+            if nkey(nm) not in pool:
                 r, g = ixg_rate(nm)
-                pool[nm.lower()] = (nm, r or 0.0, None, None, g)
+                pool[nkey(nm)] = (nm, r or 0.0, None, None, g)
         return pool
 
     def inj_unmatched(team):
@@ -384,10 +420,10 @@ def main(ap, dp, pp, gp_=None):
             st = (x.get("status") or "").lower()
             if not any(st == k or st.startswith(k) for k in INJ_STATUSES):
                 continue
-            key = (x.get("name") or "").lower()
+            key = nkey(x.get("name"))
             if key not in pool:
                 continue
-            is_goalie = nkey(pool[key][0]) in gsx_n or any(nkey(g.get("name")) == nkey(pool[key][0]) for g in D.get("goalies", []))
+            is_goalie = key in gsx_n or any(nkey(g.get("name")) == key for g in D.get("goalies", []))
             if not is_goalie and pool[key][1] <= 0 and pool[key][4] == 0 and ixg_rate(pool[key][0])[0] is None:
                 unmatched["injuries"].append(f'{pool[key][0]} ({team})')
             nm, rate, pos, toi, gp_cur = pool[key]
@@ -480,6 +516,11 @@ def main(ap, dp, pp, gp_=None):
         n = sum(1 for g in games if t in (g["home"], g["away"]) and g["date"] >= d0)
         return n < COACH_N
 
+    # --- уровень голов сезона для тотала (п. 18)
+    lv = D.get("tot_level") or {}
+    tot_f = (float(lv.get("goals") or 0) + LEVEL_K * LEVEL_GOALS) / (float(lv.get("exp") or 0) + LEVEL_K * LEVEL_GOALS)
+    tot_f = max(0.9, min(1.1, tot_f))
+
     out = []; horizon = []
     up_ids = {m["id"] for m in D.get("upcoming", [])}
     fut = [dict(w, horizon=True) for w in D.get("week", []) if w.get("date", "") > up_day and w["id"] not in up_ids]
@@ -528,16 +569,19 @@ def main(ap, dp, pp, gp_=None):
         ph = 1 / (1 + math.exp(-(zz + sh_adj))); pa = 1 - ph
         phr_raw, q_raw = phr, q_ot
         phr, par, q_ot = split_reg(ph, tie, q_ot)   # v4.3: разбивка согласована с итоговой p_home
+        # матрица счёта для тотала: с поправкой на уровень голов сезона (п. 18); P — для победителя
+        T = [[pois(i, lam_h * tot_f) * pois(j, lam_a * tot_f) for j in range(13)] for i in range(13)]
+        exp_total = (lam_h + lam_a) * tot_f + sum(T[i][i] for i in range(13))
         odds = m.get("odds") or {}; fon = m.get("fonbet") or {}
         line = fon.get("total") or odds.get("total") or 5.5
-        p_over = sum(P[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) > line)
+        p_over = sum(T[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) > line)
         if float(line).is_integer():  # целая линия: ровно line голов — возврат, считаем без него
-            p_push = sum(P[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) == line)
+            p_push = sum(T[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) == line)
             p_over = p_over / max(1e-9, 1 - p_push)
         r = dict(away=a, home=h, lam_away=round(lam_a, 2), lam_home=round(lam_h, 2),
                  p_home=round(ph, 3), p_away=round(pa, 3), p_ot=round(tie, 3),
                  p_home_reg=round(phr, 3), p_away_reg=round(par, 3),
-                 exp_total=round(lam_h + lam_a + tie0, 2), line=line,
+                 exp_total=round(exp_total, 2), exp_total_raw=round(lam_h + lam_a + tie0, 3), tot_level=round(tot_f, 4), line=line,
                  p_over=round(p_over, 3), p_under=round(1 - p_over, 3),
                  fair_home=round(1 / ph, 2), fair_away=round(1 / pa, 2),
                  b2b_away=b2b_a, b2b_home=b2b_h, pacific_home=pac, playoff=is_po, neutral=neutral, out_home=out_h, out_away=out_a, new_coach_home=nc_h, new_coach_away=nc_a, p_ot_home=round(q_ot, 3), shares_home=[round(v, 3) for v in sh_h] if sh_h else None, shares_away=[round(v, 3) for v in sh_a] if sh_a else None, shares_adj=round(sh_adj, 3),
@@ -565,9 +609,9 @@ def main(ap, dp, pp, gp_=None):
             r["value_total"] = "over" if r["edge_over"] >= VALUE_EDGE else "under" if -r["edge_over"] >= VALUE_EDGE else None
         # --- российские/«мягкие» конторы: где кэф выше честного (п. 9)
         def pover_at(L):
-            v = sum(P[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) > L)
+            v = sum(T[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) > L)
             if float(L).is_integer():
-                pp = sum(P[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) == L)
+                pp = sum(T[i][j] for i in range(13) for j in range(13) if i + j + (1 if i == j else 0) == L)
                 v = v / max(1e-9, 1 - pp)
             return v
         fair_h = r.get("p_home_blend", ph); fair_a = 1 - fair_h
@@ -605,7 +649,7 @@ def main(ap, dp, pp, gp_=None):
                     if float(L).is_integer():
                         continue
                     n = int(math.floor(L))
-                    fo = max(0.03, fo - TIE_K * sum(P[i][i] for i in range(13) if 2 * i == n))
+                    fo = max(0.03, fo - TIE_K * sum(T[i][i] for i in range(13) if 2 * i == n))
                 add(nm_, f"ТБ {bo['total']}", bo["over"], fo); add(nm_, f"ТМ {bo['total']}", bo["under"], 1 - fo)
         r["soft"] = sorted(soft, key=lambda z: -z["ev"])
         r["h2h"] = [dict(date=g["date"], away=g["away"], home=g["home"], score=f'{g["as"]}:{g["hs"]}', end=g.get("end"))
@@ -622,15 +666,15 @@ def main(ap, dp, pp, gp_=None):
         if inj_unmatched(a) or inj_unmatched(h): miss.append("injuries_unmatched")
         if "mkt_home" not in r: miss.append("odds")
         r["missing"] = miss
-        # «неполные данные»: модель считала без существенного входа; неподтверждённый вратарь и отсутствие кэфов — не в счёт
-        r["incomplete"] = any(x in ("xg", "shares", "goalie_away", "goalie_home", "injuries_unmatched") or x.endswith("_unknown") for x in miss)
+        # «неполные данные»: модель считала без существенного входа; неподтверждённый вратарь, кэфы и травмированный без матчей в НХЛ — не в счёт
+        r["incomplete"] = any(x in ("xg", "shares", "goalie_away", "goalie_home") or x.endswith("_unknown") for x in miss)
         r["verdict"] = verdict(r, odds)
         (horizon if m.get("horizon") else out).append(r)
 
-    T = defaultdict(lambda: dict(gp=0, gf=0, ga=0, sf=0, sa=0, sgp=0, ppg=0, ppga=0))
+    TT = defaultdict(lambda: dict(gp=0, gf=0, ga=0, sf=0, sa=0, sgp=0, ppg=0, ppga=0))
     for g in games:
         for side, gf, ga, i in ((g["away"], g["as"], g["hs"], 0), (g["home"], g["hs"], g["as"], 1)):
-            t = T[side]; t["gp"] += 1; t["gf"] += gf; t["ga"] += ga
+            t = TT[side]; t["gp"] += 1; t["gf"] += gf; t["ga"] += ga
             if g.get("sog"): t["sf"] += g["sog"][i]; t["sa"] += g["sog"][1 - i]; t["sgp"] += 1
             for x in g.get("goals", []):
                 if x[2] == "pp":
@@ -638,12 +682,12 @@ def main(ap, dp, pp, gp_=None):
                     else: t["ppga"] += 1
     teams = {}
     for k in att:
-        t = T[k]; gpn = max(t["gp"], 1)
+        t = TT[k]; gpn = max(t["gp"], 1)
         teams[k] = dict(gp=t["gp"], gf_pg=round(t["gf"] / gpn, 2), ga_pg=round(t["ga"] / gpn, 2),
                         sf_pg=round(t["sf"] / max(t["sgp"], 1), 1), sa_pg=round(t["sa"] / max(t["sgp"], 1), 1),
                         ppg=t["ppg"], ppga=t["ppga"], att=round(math.exp(att[k]), 3), dfn=round(math.exp(dfn[k]), 3),
                         power=round(math.exp(att[k] - dfn[k]), 3))
-    json.dump(dict(version=4.4, xg_used=bool(D.get("team_xg")), generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+    json.dump(dict(version=4.5, xg_used=bool(D.get("team_xg")), generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                    league=dict(goals_pg=round(math.exp(mu), 3), home_adv=round(math.exp(ha) ** 2 - 1, 3), sv=round(sv_lg, 4), games=len(games)),
                    backtest=backtest_summary(),
                    games=out, horizon=horizon, teams=teams, unmatched={k: sorted(set(v)) for k, v in unmatched.items()}), sys.stdout, ensure_ascii=False, indent=1)
