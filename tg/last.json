@@ -1,11 +1,14 @@
 {
- "t": "2026-12-23T15:56:03Z",
+ "t": "2026-12-23T17:32:00Z",
  "mode": "batch",
  "ok": [
-  "video:2026-12-22:ot_winner:6410072135112",
-  "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?"
+  "лента: 250 историй, новых 22; Sportsnet 76, NHL.com 60, Daily Faceoff 30, ProHockeyRumors 25, The Hockey News 16, RMNB 13, ESPN 10, sports.yahoo.com 3",
+  "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
+  "video:2026-12-22:late_equalizer:6410072757112"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-22",
@@ -35,7 +38,7 @@
   {
    "key": "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?",
    "due": "23.12 15:00",
-   "done": false
+   "done": true
   },
   {
    "key": "story:original-six-expansion-1967",
@@ -70,7 +73,7 @@
   {
    "key": "video:2026-12-22:ot_winner:6410072135112",
    "due": "23.12 14:30",
-   "done": false
+   "done": true
   },
   {
    "key": "video:2026-12-22:late_equalizer:6410072757112",
