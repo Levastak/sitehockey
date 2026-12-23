@@ -9,6 +9,9 @@ on:
     - cron: "34 13 * * *"   # 16:34
     - cron: "4 16 * * *"    # 19:04
     - cron: "4 18 * * *"    # 21:04
+  push:
+    branches: [main]
+    paths: ["trigger/channel"]   # первая строка check: проверить бота, ничего не публикуя
   workflow_dispatch:
 
 permissions:
@@ -32,7 +35,8 @@ jobs:
       - name: Посты
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 scripts/tg.py batch
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then python3 scripts/tg.py check; else python3 scripts/tg.py batch; fi
       - name: Сохранить отметки
         if: always()
         run: |
@@ -41,5 +45,6 @@ jobs:
           git add tg
           git diff --cached --quiet && exit 0
           git commit -q -m "Канал: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git checkout -q -- .
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
           exit 1

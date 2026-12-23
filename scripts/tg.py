@@ -972,6 +972,14 @@ def main(mode, arg=None):
         save(f"{TG}/post_texts.json", [dict(key=x["key"], message_id=(MSG.get(x["key"]) or [None])[0], text=x["text"]) for x in items])
         return
 
+    if mode == "check":
+        # Проверка токена и прав. Ничего не публикует.
+        me = _call("getMe", {})
+        chat = _call("getChat", dict(chat_id="@nhlstatsru"))
+        who = _call("getChatMember", dict(chat_id="@nhlstatsru", user_id=me["id"]))
+        LOG["ok"].append(f"бот @{me['username']}, канал @{chat.get('username')}, публикация: {bool(who.get('can_post_messages'))}")
+        return
+
     cfg = load(f"{TG}/config.json", {}) or {}
     if mode == "discover" or not cfg.get("chat_id"):
         cfg = discover()
