@@ -8,7 +8,7 @@ from game_day import day_complete
 SITE = Path(__file__).resolve().parents[1] / "site"
 MSK = ZoneInfo("Europe/Moscow")
 ET = ZoneInfo("America/New_York")
-DIRECT = ("am", "pm", "auto", "week", "weekly", "hist", "deploy", "skip")
+DIRECT = ("am", "pm", "auto", "week", "weekly", "hist", "deploy", "feed", "skip")
 
 
 def plan(mode, data, archive, box, now):
@@ -23,7 +23,7 @@ def plan(mode, data, archive, box, now):
         return "auto" if waiting or (data.get("daily") or {}).get("date") != yesterday else "skip"
     if mode == "early":
         late = datetime.combine(now.astimezone(MSK).date(), time(23, 30), MSK)
-        return "pm" if any(now < s < late for s in start) else "skip"
+        return "pm" if any(now < s < late for s in start) else "feed"
     return mode if mode in DIRECT else "skip"
 
 
