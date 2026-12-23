@@ -9,3 +9,4 @@
 5. `python3 scripts/news_live.py`, `python3 scripts/check_site.py`, один коммит, один push.
 6. Файлы в `.github/` не меняй, сборы не запускай.
 7. Итог одной строкой.
+8. Перед завершением, даже если новостей нет: если за последние 3 часа нет запуска «Анонсы» с событием schedule (`gh run list -R Levastak/sitehockey -L 20 --json event,workflowName,createdAt`), один раз запусти `gh workflow run channel.yml -R Levastak/sitehockey --ref main`. Если нет и запуска «Сайт» по расписанию за сегодня, запусти `gh workflow run site.yml -R Levastak/sitehockey --ref main -f mode=pm`, но только если сегодня вечером есть матчи.
