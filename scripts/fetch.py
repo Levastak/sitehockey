@@ -497,6 +497,9 @@ def moneypuck():
 
 
 # ---------------------------------------------------------------- кэфы
+EVENTS = []   # последний ответ ленты кэфов, для value.py
+
+
 def odds_events():
     key = os.environ.get("ODDS_API_KEY")
     if not key:
@@ -506,6 +509,7 @@ def odds_events():
     url = (f"https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/?apiKey={key}&regions=eu&markets=h2h,totals"
            f"&oddsFormat=decimal&dateFormat=iso&commenceTimeFrom={t}")
     ev, hdr = get(url, label="odds")
+    EVENTS[:] = ev if isinstance(ev, list) else []
     rem = {k.lower(): v for k, v in hdr.items()}.get("x-requests-remaining")
     return ev, rem
 
@@ -807,6 +811,7 @@ def am():
     save(f"{SITE}/data.json", data)
     run_model(frozen_ids)
     sure_signals(data)
+    value_run(data, archive, "am")
     save(f"{SITE}/data.json", data)
     edge_run(yesterday)
     weekly_run()
@@ -994,10 +999,20 @@ def pm():
     save(f"{SITE}/lines.json", lines)
     save(f"{SITE}/data.json", data)
     run_model({u["id"] for u in upcoming if u not in pending})
+    value_run(data, arc, "pm")
     auto_texts(data, evening=True)
     data["fetch"] = dict(mode="pm", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
     save(f"{SITE}/data.json", data)
     return True
+
+
+def value_run(data, archive, mode):
+    """Кэфы всех контор и пробный журнал сигналов → history/ (scripts/value.py). Сбой не мешает остальному сбору."""
+    try:
+        import value
+        value.run(EVENTS, load(f"{SITE}/model.json", {}), data, archive, team_abbr, mode, LOG)
+    except Exception as ex:
+        LOG["fail"].append(f"сигналы: {type(ex).__name__}: {ex}"[:200])
 
 
 def sure_signals(data, evening=False):
