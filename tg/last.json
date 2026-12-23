@@ -1,13 +1,8 @@
 {
- "t": "2026-12-23T19:41:44Z",
+ "t": "2026-12-23T21:13:57Z",
  "mode": "batch",
- "ok": [
-  "лента: 250 историй, новых 12; Sportsnet 74, NHL.com 61, Daily Faceoff 30, ProHockeyRumors 26, The Hockey News 15, RMNB 12, ESPN 10, covers.com 3",
-  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames"
- ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "ok": [],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-22",
@@ -32,7 +27,7 @@
   {
    "key": "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames",
    "due": "23.12 13:30",
-   "done": false
+   "done": true
   },
   {
    "key": "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?",
