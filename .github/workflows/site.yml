@@ -84,6 +84,7 @@ jobs:
           git add site history tg/feed.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Данные: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
+          git checkout -q -- .    # служебные журналы не сохраняем
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
           exit 1
       - uses: actions/cache@v4
