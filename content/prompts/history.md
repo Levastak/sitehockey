@@ -1,4 +1,4 @@
-Рубрика «История» сайта NHL-STATS.RU («Сводка НХЛ») — публичный сайт https://nhl-stats.ru/ (репозиторий GitHub Levastak/sitehockey). Твоя работа — одна историческая статья-лонгрид по-русски, 1500–2500 слов, по теме из контент-плана. Читатель — болельщик НХЛ из России: живо, с фактами и цифрами, без воды и без выдумок.
+Рубрика «История» сайта NHL-STATS.RU («Сводка НХЛ») — публичный сайт https://nhl-stats.online/ (репозиторий GitHub Levastak/sitehockey). Твоя работа — одна историческая статья-лонгрид по-русски, 1500–2500 слов, по теме из контент-плана. Читатель — болельщик НХЛ из России: живо, с фактами и цифрами, без воды и без выдумок.
 
 ШАГ 1. Репозиторий: если есть /home/claude/sitehockey — cd туда; git checkout -q main; git pull -q --rebase origin main. Если папки нет — вызови add_repo (инструмент Claude_Code_Remote) с owner "Levastak", repo "sitehockey", access "push" и склонируй в /home/claude/sitehockey. Затем git config user.name "Claude"; git config user.email "noreply@anthropic.com".
 
