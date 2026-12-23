@@ -1,8 +1,9 @@
 {
- "t": "2026-12-23T08:09:26Z",
+ "t": "2026-12-23T08:42:09Z",
  "mode": "batch",
  "ok": [
-  "story:original-six-expansion-1967"
+  "am:2026-12-22",
+  "stars:2026-12-22"
  ],
  "fail": [],
  "plan": [
@@ -39,7 +40,7 @@
   {
    "key": "story:original-six-expansion-1967",
    "due": "22.12 17:53",
-   "done": false
+   "done": true
   },
   {
    "key": "gl:2026-12-26:0",
