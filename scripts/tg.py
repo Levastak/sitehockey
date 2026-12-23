@@ -31,7 +31,7 @@ from news_rules import FEED_CAP, FEED_GAP, NEWS_PREFIXES, published_news_times
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 TG = os.path.join(ROOT, "tg")
-URL = "https://nhl-stats.ru/"
+URL = "https://levastak.github.io/sitehockey/"   # временно, пока GitHub не отвяжет nhl-stats.ru от старого репозитория
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 LOG = {"t": None, "mode": None, "ok": [], "fail": []}
 FOOT = f'\n\n🏒 <a href="{URL}">NHL-STATS.RU</a> — статистика, прогнозы и аналитика НХЛ по-русски'
