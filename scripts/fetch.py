@@ -821,8 +821,39 @@ def preview_data(data):
         LOG["ok"].append(f"preview {len(out)}")
 
 
+def fill_goalie_lines(days=8):
+    """Вратари недели копятся по дням из box.json. Если сбор пропустил день, строки добираются из протоколов НХЛ."""
+    p = f"{ROOT}/history/goalie_lines.json"
+    lines, archive = load(p, {}), load(f"{SITE}/archive.json", {"games": []})
+    heads = load(f"{SITE}/data.json", {}).get("heads") or {}
+    names = {int(str(v).rsplit("/", 1)[-1]): k for k, v in heads.items() if str(v).rsplit("/", 1)[-1].isdigit()}
+    played = sorted({g["date"] for g in archive["games"]})
+    if not played or not lines:
+        return
+    since = (dt.date.fromisoformat(played[-1]) - dt.timedelta(days=days - 1)).isoformat()
+    for day in played[:-1]:  # последний день берётся из свежего box.json
+        if day < since or day in lines:
+            continue
+        rows, games = [], [g for g in archive["games"] if g["date"] == day]
+        for g in games:
+            got = [x for x in game_extras(g["id"], dict(g), names) if x.get("pos") == "G" and (x.get("shots") or 0) > 0]
+            if not got:
+                break
+            rows += [dict(name=x["name"], team=x["team"], gid=g["id"], saves=x["saves"], shots=x["shots"], ga=x["ga"], toi=x["toi"]) for x in got]
+        else:
+            lines[day] = rows
+            LOG["ok"].append(f"вратари за {day} добраны: {len(rows)}")
+            continue
+        LOG["fail"].append(f"вратари за {day}: протоколы неполные")
+    save(p, dict(sorted(lines.items())))
+
+
 def weekly_run():
-    """«Итоги недели»: цифры за 7 игровых дней → site/weekly.json (scripts/weekly.py). Без сети."""
+    """«Итоги недели»: цифры за 7 игровых дней → site/weekly.json (scripts/weekly.py). Сеть — только за пропущенные дни."""
+    try:
+        fill_goalie_lines()
+    except Exception as ex:
+        LOG["fail"].append(f"вратари недели: {ex!r}"[:200])
     try:
         import weekly
         weekly.run(LOG, SITE, ROOT)
