@@ -1,34 +1,34 @@
 {
- "t": "2026-12-23T01:02:56Z",
- "mode": "check",
+ "t": "2026-12-23T08:09:26Z",
+ "mode": "batch",
  "ok": [
-  "бот @nhlstatsru_bot, канал @nhlstatsru, публикация: True"
+  "story:original-six-expansion-1967"
  ],
  "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-21",
-   "due": "22.12 09:45",
+   "key": "am:2026-12-22",
+   "due": "23.12 09:45",
    "done": false
   },
   {
-   "key": "stars:2026-12-21",
-   "due": "22.12 10:45",
+   "key": "stars:2026-12-22",
+   "due": "23.12 10:45",
    "done": false
   },
   {
-   "key": "rus:2026-12-21",
-   "due": "22.12 11:30",
+   "key": "rus:2026-12-22",
+   "due": "23.12 11:30",
    "done": false
   },
   {
-   "key": "number:2026-12-21",
-   "due": "22.12 12:00",
+   "key": "number:2026-12-22",
+   "due": "23.12 12:00",
    "done": false
   },
   {
    "key": "news:https://www.prohockeyrumors.com/2026/12/mammoth-activate-mikhail-sergachev-off-ir.html",
-   "due": "22.12 13:30",
+   "due": "23.12 13:30",
    "done": false
   },
   {
@@ -42,33 +42,38 @@
    "done": false
   },
   {
-   "key": "gl:2026-12-22:0",
-   "due": "22.12 19:00",
+   "key": "gl:2026-12-26:0",
+   "due": "26.12 19:00",
    "done": false
   },
   {
-   "key": "gl:2026-12-22:1",
-   "due": "22.12 19:30",
+   "key": "gl:2026-12-26:1",
+   "due": "26.12 19:30",
    "done": false
   },
   {
-   "key": "gl:2026-12-22:2",
-   "due": "22.12 20:00",
+   "key": "gl:2026-12-26:2",
+   "due": "26.12 20:00",
    "done": false
   },
   {
-   "key": "vsm:2026-12-22",
-   "due": "22.12 20:30",
+   "key": "vsm:2026-12-26",
+   "due": "26.12 20:30",
    "done": false
   },
   {
-   "key": "video:2026-12-21:ot_winner:6410019294112",
-   "due": "22.12 11:00",
+   "key": "video:2026-12-22:hattrick:6410067586112",
+   "due": "23.12 11:00",
    "done": false
   },
   {
-   "key": "video:2026-12-21:russian_goal:6410013629112",
-   "due": "22.12 14:30",
+   "key": "video:2026-12-22:ot_winner:6410072135112",
+   "due": "23.12 14:30",
+   "done": false
+  },
+  {
+   "key": "video:2026-12-22:late_equalizer:6410072757112",
+   "due": "23.12 17:30",
    "done": false
   }
  ]
