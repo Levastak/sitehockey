@@ -136,6 +136,16 @@
    матчей), уровень из самих рейтингов без прошлых прогнозов (слабее).
    Имена: Matthew и Matt, Gabriel и Gabe, буквы с диакритикой — один игрок (имена в травмах и статистике расходились,
    и травмы Савуа и Перро модель не видела). Травмированный без матчей в НХЛ больше не «неполные данные».
+19. Версия 4.6 (24.12.2026): слой «давление + усталость + вратарь» поверх п. 1–12. Итоговый логит победы хозяев =
+   0,044 (не на нейтральном льду) + 0,533 × логит п. 1–12 + 0,766 × ΔLD + 0,804 × ΔMD − 0,175 × (бэк-ту-бэк хозяев −
+   бэк-ту-бэк гостей) + 0,833 × (класс вратаря хозяев − гостей). LD и MD — сила команды по xG с дальних и средних позиций:
+   атака минус пропускаемое, с поправкой на соперника, полураспад 45 дней (scripts/danger.py, data.danger, prior.json → danger).
+   Верные моменты поверх п. 1 ничего не добавляют; усталость и вратарь в п. 2 и 4 были недооценены.
+   Бэктест, 10 381 матч 2018–2026, веса с других сезонов: лог-лосс −0,0037 ± 0,0008, лучше во всех 9 сезонах, угадано
+   59,5% → 60,1%. Обучение только на прошлом, 2021–2026: −0,0033 ± 0,0009, 60,4% → 61,0%. Веса — по 2018–2025.
+   Модель сравнялась с закрывающей линией. Проверено и НЕ используется: xG_W 0,85 и 1,0, составы и форма вратарей по
+   игрокам, броски, Корси и ещё ~50 показателей поверх слоя, бустинг, линии прошлых матчей. Нет данных слоя — прогноз
+   считается по п. 1–12 (missing: danger). Тоталы и п. 18 слой не меняет.
 """
 import json, math, os, sys, datetime, unicodedata
 from collections import defaultdict
@@ -167,6 +177,7 @@ SH_L = 0.852
 SH_C = 0.025
 SH_K = 20          # прошлый сезон весит как 20 матчей
 PO_TOT = 0.97      # плей-офф: голов на 3% меньше, без добавки хозяевам (п. 11)
+LAYER = (0.044, 0.533, 0.766, 0.804, -0.175, 0.833)   # слой п. 19: свободный член, логит п. 1–12, ld, md, бэк-ту-бэк, вратарь
 SV_K = 1000        # «виртуальные» броски среднего уровня в оценке вратаря
 SV_LAST_W = 0.7    # вес бросков прошлого сезона
 SV_ROOKIE = 0.890  # уровень вратаря без истории
@@ -184,7 +195,7 @@ D_TOI_BASE = 16.0
 PRIOR_GP = 20      # прошлые сезоны весят не больше 20 матчей
 LEVEL_K = 600      # уровень голов для тотала (п. 18): «запас» в матчах, притягивает множитель к 1
 LEVEL_GOALS = 6.2  # средний тотал матча для этого запаса
-BT_LABEL = "v4.4"  # прогон бэктеста этой версии: backtest/results/<BT_LABEL>/summary.json
+BT_LABEL = "v4.6"  # прогон бэктеста этой версии: backtest/results/<BT_LABEL>/summary.json
 
 
 def pois(k, l):
@@ -566,7 +577,14 @@ def main(ap, dp, pp, gp_=None):
         sh_h, sh_a = shares(h), shares(a); sh_adj = 0.0
         if sh_h and sh_a:
             sh_adj = max(-0.4, min(0.4, SH_C + SH_LDX * (sh_h[0] - sh_a[0]) + SH_CF * (sh_h[1] - sh_a[1]) + (SH_L - 1) * zz))
-        ph = 1 / (1 + math.exp(-(zz + sh_adj))); pa = 1 - ph
+        z_base = zz + sh_adj; z_fin = z_base
+        dg = D.get("danger") or {}; dg = dg.get("teams") or {}
+        dg_ok = len(dg) >= 30
+        if dg_ok:   # v4.6 (п. 19)
+            dh, da = dg.get(h) or [0.0, 0.0], dg.get(a) or [0.0, 0.0]
+            z_fin = ((0.0 if neutral else LAYER[0]) + LAYER[1] * z_base + LAYER[2] * (dh[0] - da[0]) + LAYER[3] * (dh[1] - da[1])
+                     + LAYER[4] * (int(b2b_h) - int(b2b_a)) + LAYER[5] * (gh_ - ga_))
+        ph = 1 / (1 + math.exp(-z_fin)); pa = 1 - ph
         phr_raw, q_raw = phr, q_ot
         phr, par, q_ot = split_reg(ph, tie, q_ot)   # v4.3: разбивка согласована с итоговой p_home
         # матрица счёта для тотала: с поправкой на уровень голов сезона (п. 18); P — для победителя
@@ -585,6 +603,7 @@ def main(ap, dp, pp, gp_=None):
                  p_over=round(p_over, 3), p_under=round(1 - p_over, 3),
                  fair_home=round(1 / ph, 2), fair_away=round(1 / pa, 2),
                  b2b_away=b2b_a, b2b_home=b2b_h, pacific_home=pac, playoff=is_po, neutral=neutral, out_home=out_h, out_away=out_a, new_coach_home=nc_h, new_coach_away=nc_a, p_ot_home=round(q_ot, 3), shares_home=[round(v, 3) for v in sh_h] if sh_h else None, shares_away=[round(v, 3) for v in sh_a] if sh_a else None, shares_adj=round(sh_adj, 3),
+                 p_home_base=round(1 / (1 + math.exp(-z_base)), 4), danger_home=dg.get(h) if dg_ok else None, danger_away=dg.get(a) if dg_ok else None,
                  goalie_away=dict(name=gl[0], gsax_rate=round(ga_, 4), basis=gbase_a, talent=round(ta, 4), team_level=round(mix_a, 4), factor=round(fa, 3), sv=ca.get("sv"), gp=ca.get("gp"), last=la_),
                  goalie_home=dict(name=gl[1], gsax_rate=round(gh_, 4), basis=gbase_h, talent=round(th, 4), team_level=round(mix_h, 4), factor=round(fh, 3), sv=ch.get("sv"), gp=ch.get("gp"), last=lh_),
                  inj_away=inj_a, inj_home=inj_h, inj_adj_away=round(ia, 3), inj_adj_home=round(ih, 3), inj_def_away=round(ja, 3), inj_def_home=round(jh, 3),
@@ -659,6 +678,7 @@ def main(ap, dp, pp, gp_=None):
         miss = []
         if not xg_ok: miss.append("xg")             # нет командного xG MoneyPuck — сила только по голам
         if not (sh_h and sh_a): miss.append("shares")
+        if not dg_ok: miss.append("danger")         # нет слоя п. 19 — прогноз по п. 1–12
         for side, nm_g in (("away", gl[0]), ("home", gl[1])):
             if not nm_g or nkey(nm_g) == nkey("не объявлен"): miss.append(f"goalie_{side}")
             elif nkey(nm_g) not in gsx_n and nkey(nm_g) not in cur_n: miss.append(f"goalie_{side}_unknown")
@@ -667,7 +687,7 @@ def main(ap, dp, pp, gp_=None):
         if "mkt_home" not in r: miss.append("odds")
         r["missing"] = miss
         # «неполные данные»: модель считала без существенного входа; неподтверждённый вратарь, кэфы и травмированный без матчей в НХЛ — не в счёт
-        r["incomplete"] = any(x in ("xg", "shares", "goalie_away", "goalie_home") or x.endswith("_unknown") for x in miss)
+        r["incomplete"] = any(x in ("xg", "shares", "danger", "goalie_away", "goalie_home") or x.endswith("_unknown") for x in miss)
         r["verdict"] = verdict(r, odds)
         (horizon if m.get("horizon") else out).append(r)
 
@@ -687,7 +707,7 @@ def main(ap, dp, pp, gp_=None):
                         sf_pg=round(t["sf"] / max(t["sgp"], 1), 1), sa_pg=round(t["sa"] / max(t["sgp"], 1), 1),
                         ppg=t["ppg"], ppga=t["ppga"], att=round(math.exp(att[k]), 3), dfn=round(math.exp(dfn[k]), 3),
                         power=round(math.exp(att[k] - dfn[k]), 3))
-    json.dump(dict(version=4.5, xg_used=bool(D.get("team_xg")), generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+    json.dump(dict(version=4.6, xg_used=bool(D.get("team_xg")), generated=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                    league=dict(goals_pg=round(math.exp(mu), 3), home_adv=round(math.exp(ha) ** 2 - 1, 3), sv=round(sv_lg, 4), games=len(games)),
                    backtest=backtest_summary(),
                    games=out, horizon=horizon, teams=teams, unmatched={k: sorted(set(v)) for k, v in unmatched.items()}), sys.stdout, ensure_ascii=False, indent=1)

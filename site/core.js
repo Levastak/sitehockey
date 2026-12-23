@@ -179,7 +179,9 @@ function modelWhy(m,p){const out=[];const ra=p.rating_away,rh=p.rating_home;cons
     if(who)out.push(`${who} по сейвам сверх ожидаемого ${g.factor>1?"ниже":"выше"} среднего уровня лиги: ожидаемые голы ${RU[o]} ${g.factor>1?"+":"−"}${Math.round(Math.abs(1-g.factor)*100)}%.`);
   }
   for(const [t,l,adj,def] of [[m.away,p.inj_away,p.inj_adj_away,p.inj_def_away],[m.home,p.inj_home,p.inj_adj_home,p.inj_def_home]])if(l&&l.length)out.push(`Без ${l.map(x=>x.name).join(", ")}: атака ${RU[t]} −${Math.round((adj||0)*100)}%${def?`, соперник забивает +${Math.round(def*100)}%`:""}.`);
-  if(p.b2b_away||p.b2b_home)out.push(`Второй матч за два дня: ${[p.b2b_away&&RU[m.away],p.b2b_home&&RU[m.home]].filter(Boolean).join(" и ")}. Самый надёжный фактор на истории: модель снимает уставшей команде 5% голов.`);
+  if(p.b2b_away||p.b2b_home)out.push(`Второй матч за два дня: ${[p.b2b_away&&RU[m.away],p.b2b_home&&RU[m.home]].filter(Boolean).join(" и ")}. Самый надёжный фактор на истории: модель снимает уставшей команде 5% голов и ещё немного снижает её шанс на победу.`);
+  if(p.danger_away&&p.danger_home){const e=.766*(p.danger_home[0]-p.danger_away[0])+.804*(p.danger_home[1]-p.danger_away[1]);const pp=Math.round(Math.abs(e)*p.p_home*(1-p.p_home)*100);
+    if(pp>=2)out.push(`Давление в последние недели: по качеству бросков с дальних и средних позиций сильнее ${RU[e>0?m.home:m.away]}, это примерно +${pp} п.п. к шансу на победу.`)}
   for(const [t,f] of [[m.away,p.new_coach_away],[m.home,p.new_coach_home]])if(f)out.push(`У ${RU[t]} новый главный тренер: первые 10 матчей после смены обычно лучше ожиданий, модель добавляет 5%.`);
   if(p.p_ot_home!=null&&p.p_ot>=.2)out.push(`Шанс ничьей в основное время ${pct(p.p_ot)}. После ничьей модель даёт ${RU[m.home]} ${pct(p.p_ot_home)}.`);
   return out.map(esc)}

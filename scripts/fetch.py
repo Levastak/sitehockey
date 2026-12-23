@@ -467,7 +467,8 @@ def moneypuck():
         xp = f(a.get("xGoalsPercentage"), f"{t} xg_pct")
         x = dict(gp=int(gp), xgf=round(xgf, 2), xga=round(xga, 2), xg_pct=None if xp is None else round(xp * 100, 1),
                  gf=num(f(a.get("goalsFor"), f"{t} gf")), ga=num(f(a.get("goalsAgainst"), f"{t} ga")),
-                 ld_xgf=rnd(f(a.get("lowDangerxGoalsFor"), f"{t} ld_xgf")), ld_xga=rnd(f(a.get("lowDangerxGoalsAgainst"), f"{t} ld_xga")))
+                 ld_xgf=rnd(f(a.get("lowDangerxGoalsFor"), f"{t} ld_xgf")), ld_xga=rnd(f(a.get("lowDangerxGoalsAgainst"), f"{t} ld_xga")),
+                 md_xgf=rnd(f(a.get("mediumDangerxGoalsFor"), f"{t} md_xgf")), md_xga=rnd(f(a.get("mediumDangerxGoalsAgainst"), f"{t} md_xga")))
         if e:
             xp5 = f(e.get("xGoalsPercentage"), f"{t} xg_pct_5v5")
             x.update(xgf_5v5=rnd(f(e.get("xGoalsFor"), f"{t} xgf_5v5")), xga_5v5=rnd(f(e.get("xGoalsAgainst"), f"{t} xga_5v5")),
@@ -626,6 +627,29 @@ def tot_level(archive):
     return dict(n=len(got), goals=sum(a for a, _ in got), exp=round(sum(b for _, b in got), 1))
 
 
+def danger_run(data, archive):
+    """Давление с дальних и средних позиций для модели (scripts/danger.py, model.py п. 19): дописать матчи, силу команд — в data.danger."""
+    p = f"{ROOT}/history/danger.json"
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import danger
+        store = load(p, {})
+        season = max((str(g["id"])[:4] for g in archive.get("games", [])), default="")
+        if store.get("season") != season:      # новый сезон: прошлый остаётся в prior.json
+            store = dict(season=season, games=[], cum={})
+        n, wait = danger.update(store, archive, data.get("team_xg"))
+        prior = load(f"{ROOT}/scripts/prior.json", {}).get("danger")
+        day = data.get("upcoming_date") or now_utc().date().isoformat()
+        data["danger"] = dict(day=day, teams=danger.strength(store["games"], day, prior))
+        if n:
+            save(p, store)
+        LOG["ok"].append(f"давление: +{n}")
+        if wait:
+            LOG["fail"].append(f"давление: у {wait} команд MoneyPuck впереди архива")
+    except Exception as e:
+        LOG["fail"].append(f"давление: {e!r}"[:200])
+
+
 def save_expected():
     """После расчёта модели: ожидания на ещё не начавшиеся матчи. Для начавшихся остаётся последняя запись до матча."""
     exp, t = load(TOT_EXP, {}), iso()
@@ -778,6 +802,7 @@ def am():
     data["generated"] = iso()
     data["fetch"] = dict(mode="am", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
     data["tot_level"] = tot_level(archive)
+    danger_run(data, archive)
     save(f"{SITE}/archive.json", archive)
     save(f"{SITE}/data.json", data)
     run_model(frozen_ids)
@@ -963,7 +988,9 @@ def pm():
         LOG["ok"].append(f"late odds {len(m)}, осталось {rem}")
     data["lines_updated"] = iso()
     data["fetch"] = dict(mode="pm", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
-    data["tot_level"] = tot_level(load(f"{SITE}/archive.json", {"games": []}))
+    arc = load(f"{SITE}/archive.json", {"games": []})
+    data["tot_level"] = tot_level(arc)
+    danger_run(data, arc)
     save(f"{SITE}/lines.json", lines)
     save(f"{SITE}/data.json", data)
     run_model({u["id"] for u in upcoming if u not in pending})
@@ -1003,7 +1030,7 @@ def auto_texts(data, evening=False):
 
 
 SNAP_KEYS = ("upcoming", "upcoming_date", "week", "standings", "skaters", "goalies", "teams", "team_stats", "team_xg",
-             "goalie_xg", "skater_xg", "coach_changes", "odds_updated", "tot_level")
+             "goalie_xg", "skater_xg", "coach_changes", "odds_updated", "tot_level", "danger")
 
 
 def snapshot(mode):

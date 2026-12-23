@@ -25,6 +25,8 @@ import argparse, contextlib, csv, datetime as dt, glob, gzip, importlib.util, io
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import danger
 G = {}   # данные воркера
 
 
@@ -67,7 +69,7 @@ def build_prior(packs, s, fit):
     # рейтинги прошлого сезона: та же регрессия, что в модели, цель 0,7·xG + 0,3·голы, без притяжения
     txg = defaultdict(lambda: dict(gp=0, xgf=0.0, xga=0.0)); sh = defaultdict(lambda: [0.0, 0.0, 0.0, 0.0])
     for r in prev["team"]:
-        d, t, xgf, xga, ldf, lda, cf, ca = r
+        d, t, xgf, xga, ldf, lda, cf, ca = r[:8]
         if xgf is not None and xga is not None:
             x = txg[t]; x["gp"] += 1; x["xgf"] += xgf; x["xga"] += xga
         if None not in (ldf, lda, cf, ca):
@@ -111,17 +113,48 @@ def build_prior(packs, s, fit):
         for r in pk["skater"]:
             x = pi[r[3]]; x[0] += w; x[1] += w * r[6]
     P["players_ixg"] = {n: [round(v[0], 1), round(v[1], 2)] for n, v in pi.items()}
+    P["danger"] = danger_prior(packs, s)
     return P
 
 
+# ------------------------------------------------------------------ давление с дальних и средних позиций (модель 4.6, scripts/danger.py)
+def danger_rows(pk):
+    """Строки danger.py: [id, дата, команда, соперник, дома, ld, md]."""
+    side = {}
+    for g in pk["games"]:
+        side[(g[1], g[2])] = (g[0], g[3], 0); side[(g[1], g[3])] = (g[0], g[2], 1)
+    out = []
+    for r in pk["team"]:
+        x = side.get((r[0], r[1]))
+        if x and len(r) >= 10 and r[4] is not None and r[8] is not None:
+            out.append([x[0], r[0], r[1], x[1], x[2], r[4], r[8]])
+    return sorted(out, key=lambda r: (r[1], r[0], r[2]))
+
+
+def danger_prior(packs, s):
+    """Рейтинги конца прошлых сезонов цепочкой, как в prior.json сайта."""
+    pr = None
+    for k in sorted(x for x in packs if x < s and packs[x]):
+        rows = danger_rows(packs[k])
+        if not rows: continue
+        f = danger.fit(rows, "2999-01-01", pr, final=True)
+        f["mu"] = [sum(r[5 + q] for r in rows) / len(rows) for q in (0, 1)]
+        cur = {g[2] for g in (packs.get(k + 1) or {"games": []})["games"]}
+        if "ARI" in f["att"] and "UTA" in cur and "UTA" not in f["att"]:
+            for z in ("att", "def"): f[z]["UTA"] = f[z].pop("ARI")
+        pr = dict(mu=[round(v, 4) for v in f["mu"]], home=[round(v, 4) for v in f["home"]],
+                  **{z: {t: [round(q, 4) for q in v] for t, v in f[z].items()} for z in ("att", "def")})
+    return pr
+
+
 # ------------------------------------------------------------------ data.json на день
-def build_day(pk, day, gmode="actual", odds=None):
+def build_day(pk, day, gmode="actual", odds=None, dprior=None):
     games = pk["games"]
     before = [g for g in games if g[1] < day]; today = [g for g in games if g[1] == day]
     A = dict(games=[gdict(g) for g in before])
     # командный xG с начала сезона
     tx = {}
-    for d, t, xgf, xga, ldf, lda, cf, ca in pk["team"]:
+    for d, t, xgf, xga, ldf, lda, cf, ca, *_ in pk["team"]:
         if d >= day or xgf is None or xga is None: continue
         x = tx.setdefault(t, dict(gp=0, xgf=0.0, xga=0.0, ld_xgf=0.0, ld_xga=0.0, cf_5v5=0, ca_5v5=0, _ld=0, _cf=0))
         x["gp"] += 1; x["xgf"] += xgf; x["xga"] += xga
@@ -184,6 +217,9 @@ def build_day(pk, day, gmode="actual", odds=None):
     D = dict(upcoming_date=day, week=[], coach_changes=[], standings=[dict(abbr=t, **v) for t, v in st.items()],
              skaters=skaters, goalies=goalies, teams=teams, team_xg=team_xg, goalie_xg=goalie_xg, skater_xg=skater_xg,
              upcoming=[])
+    if dprior:
+        if "_danger" not in pk: pk["_danger"] = danger_rows(pk)
+        D["danger"] = dict(teams=danger.strength(pk["_danger"], day, dprior))
     miss = {}
     for g in today:
         act = [(start.get(g[2]) or (None,))[0], (start.get(g[3]) or (None,))[0]]
@@ -230,7 +266,7 @@ def init(data, seasons, models, prior_dir):
             if not hasattr(m, k): raise SystemExit(f"{lab}: в модели нет параметра {k}")
             setattr(m, k, type(getattr(m, k))(float(v)) if isinstance(getattr(m, k), (int, float)) and not isinstance(getattr(m, k), bool) else v)
         G["models"].append((lab, m, opt))
-    G["prior_dir"] = prior_dir
+    G["prior_dir"] = prior_dir; G["dprior"] = {}
     G["tmp"] = tempfile.mkdtemp(prefix="bt_")
 
 
@@ -240,7 +276,8 @@ def run_day(task):
     for lab, mod, opt in G["models"]:
         gm = opt.get("goalies", "actual")
         if gm not in built:
-            A, D, today, miss = build_day(G["packs"][s], day, gm, G["odds"].get(s))
+            if s not in G["dprior"]: G["dprior"][s] = json.load(open(pp)).get("danger")
+            A, D, today, miss = build_day(G["packs"][s], day, gm, G["odds"].get(s), G["dprior"][s])
             ap, dp = os.path.join(G["tmp"], f"a_{gm}.json"), os.path.join(G["tmp"], f"d_{gm}.json")
             json.dump(A, open(ap, "w")); json.dump(D, open(dp, "w"))
             built[gm] = (ap, dp, {g[0]: g for g in today}, miss)
@@ -258,8 +295,11 @@ def run_day(task):
             if r["id"] in miss: row["proj_miss"] = miss[r["id"]]
             for k in ("p_home", "p_away", "p_home_reg", "p_away_reg", "p_ot", "p_ot_home", "lam_home", "lam_away",
                       "exp_total", "p_over", "line", "shares_adj", "b2b_home", "b2b_away", "inj_adj_home", "inj_adj_away",
-                      "p_home_reg_raw", "p_ot_home_raw", "incomplete", "tot_scale"):
+                      "p_home_reg_raw", "p_ot_home_raw", "incomplete", "tot_scale", "p_home_base"):
                 if k in r: row[k] = r[k]
+            for sd in ("home", "away"):
+                row[f"gsax_{sd}"] = (r.get(f"goalie_{sd}") or {}).get("gsax_rate")
+                if r.get(f"danger_{sd}"): row[f"ld_{sd}"], row[f"md_{sd}"] = r[f"danger_{sd}"]
             if "missing" in r: row["missing"] = "|".join(r["missing"])
             row["goalie_away"] = (r.get("goalie_away") or {}).get("name"); row["goalie_home"] = (r.get("goalie_home") or {}).get("name")
             if "mkt_home" in r:

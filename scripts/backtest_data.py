@@ -14,7 +14,7 @@
 
 На выходе по файлу на сезон: <out>/season_<год>.json.gz
   games:  [id, дата, гости, хозяева, голы гостей, голы хозяев, REG|OT|SO]   (только регулярка)
-  team:   [дата, команда, xGF, xGA, xGF неопасные, xGA неопасные, попытки 5на5 за, против]
+  team:   [дата, команда, xGF, xGA, xGF неопасные, xGA неопасные, попытки 5на5 за, против, xGF средние, xGA средние]
   goalie: [дата, команда, id, имя, секунд на льду, xG против, голы, броски в створ]
   skater: [дата, команда, id, имя, позиция, секунд на льду, личный xG, очки]
 и <out>/report.json — сколько чего собрано и где не сошлось.
@@ -110,7 +110,8 @@ def mp_teams(path, seasons):
         rd = csv.DictReader(fh)
         hdr = rd.fieldnames or []
         need(hdr, ["season", "gameId", "gameDate", "situation", "xGoalsFor", "xGoalsAgainst",
-                   "lowDangerxGoalsFor", "lowDangerxGoalsAgainst", "shotAttemptsFor", "shotAttemptsAgainst"], "all_teams.csv")
+                   "lowDangerxGoalsFor", "lowDangerxGoalsAgainst", "mediumDangerxGoalsFor", "mediumDangerxGoalsAgainst",
+                   "shotAttemptsFor", "shotAttemptsAgainst"], "all_teams.csv")
         tcol = "playerTeam" if "playerTeam" in hdr else "team"
         for r in rd:
             try:
@@ -125,10 +126,11 @@ def mp_teams(path, seasons):
             if str(r.get("playoffGame", "0")) not in ("0", "", "0.0"):
                 continue
             k = (s, mp_date(r["gameDate"]), code(r[tcol]))
-            x = by.setdefault(k, [None] * 6)
+            x = by.setdefault(k, [None] * 8)
             if r["situation"] == "all":
                 x[0], x[1] = num(r["xGoalsFor"]), num(r["xGoalsAgainst"])
                 x[2], x[3] = num(r["lowDangerxGoalsFor"]), num(r["lowDangerxGoalsAgainst"])
+                x[6], x[7] = num(r["mediumDangerxGoalsFor"]), num(r["mediumDangerxGoalsAgainst"])   # с 24.12.2026, модель 4.6
             else:
                 x[4], x[5] = num(r["shotAttemptsFor"]), num(r["shotAttemptsAgainst"])
     res = {}

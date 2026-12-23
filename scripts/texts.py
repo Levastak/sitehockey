@@ -205,9 +205,17 @@ def model_paras(u, g):
     if extra:
         p1 += " " + "; ".join(extra).capitalize() + "."
     lf = "home" if g["lam_home"] > g["lam_away"] else "away"
-    if lf != fav and abs(g.get("shares_adj") or 0) >= 0.05:
-        p1 += (f" По ожидаемым голам чуть впереди {q(u[lf])}, но поправка на игру в равных составах "
-               f"(доли бросков и опасных моментов 5 на 5) переворачивает оценку.")
+    da, dh = g.get("danger_away"), g.get("danger_home")
+    press = 0.766 * (dh[0] - da[0]) + 0.804 * (dh[1] - da[1]) if da and dh else 0.0   # model.py п. 19, плюс — в пользу хозяев
+    if lf != fav:
+        if abs(press) >= 0.05 and (press > 0) == (fav == "home"):
+            p1 += (f" По ожидаемым голам чуть впереди {q(u[lf])}, но {q(u[fav])} в последние недели сильнее давит "
+                   f"с дальних и средних позиций, и это переворачивает оценку.")
+        elif abs(g.get("shares_adj") or 0) >= 0.05:
+            p1 += (f" По ожидаемым голам чуть впереди {q(u[lf])}, но поправка на игру в равных составах "
+                   f"(доли бросков и опасных моментов 5 на 5) переворачивает оценку.")
+    elif abs(press) >= 0.12:
+        p1 += f" В последние недели с дальних и средних позиций сильнее давит {q(u['home' if press > 0 else 'away'])}, модель это учитывает."
     p1 += f" Итог — {q(u[fav])}, {pct(side_p(g, fav))}."
     tv = tot_v(g)
     word = "больше" if tv.get("side") == "over" else "меньше"

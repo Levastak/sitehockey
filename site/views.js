@@ -77,7 +77,7 @@ const INJ_RU={LTIR:"долго вне игры",IR:"в лазарете",OUT:"н
 function injList(a){const m=new Map();for(const x of (((D.teams||{})[a]||{}).injuries||[])){const st=String(x.status||"").trim().toUpperCase();if(!INJ_W[st]||!x.name)continue;const k=nrm(x.name),o=m.get(k);if(!o||INJ_W[st]>INJ_W[o.st])m.set(k,{...x,st,ru:INJ_RU[st]})}
   return [...m.values()].sort((x,y)=>INJ_W[y.st]-INJ_W[x.st])}
 function injOut(a){return injList(a)}
-const MISS={xg:"нет xG команд (сила только по голам)",shares:"нет долей игры 5 на 5",goalie_away:"вратарь гостей неизвестен",goalie_home:"вратарь хозяев неизвестен",goalie_away_unknown:"вратаря гостей нет в данных",goalie_home_unknown:"вратаря хозяев нет в данных",injuries_unmatched:"травмированный игрок не найден в данных"};
+const MISS={xg:"нет xG команд (сила только по голам)",shares:"нет долей игры 5 на 5",danger:"нет данных о давлении команд",goalie_away:"вратарь гостей неизвестен",goalie_home:"вратарь хозяев неизвестен",goalie_away_unknown:"вратаря гостей нет в данных",goalie_home_unknown:"вратаря хозяев нет в данных",injuries_unmatched:"травмированный игрок не найден в данных"};
 function incNote(p){if(!p.incomplete)return"";const w=(p.missing||[]).map(k=>MISS[k]).filter(Boolean);return `<p class="note">Неполные данные${w.length?": "+w.join("; "):""} — оценка менее надёжна.</p>`}
 function modelBlk(p,m,openIt){if(!p)return"";const es=essayOf(p);const h2h=p.h2h||[];
   return `<details class="more"${openIt?" open":""}><summary>Как считала модель</summary><div class="in">
