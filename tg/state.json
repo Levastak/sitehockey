@@ -440,7 +440,9 @@
   "am:2026-12-22": "2026-12-23T08:42:09Z",
   "stars:2026-12-22": "2026-12-23T08:42:09Z",
   "video:2026-12-22:hattrick:6410067586112": "2026-12-23T09:04:21Z",
-  "rus:2026-12-22": "2026-12-23T09:04:21Z"
+  "rus:2026-12-22": "2026-12-23T09:04:21Z",
+  "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise": "2026-12-23T14:45:45Z",
+  "number:2026-12-22": "2026-12-23T14:45:45Z"
  },
  "messages": {
   "result:2026020375": [
@@ -1765,9 +1767,15 @@
   ],
   "rus:2026-12-22": [
    1093
+  ],
+  "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise": [
+   1094
+  ],
+  "number:2026-12-22": [
+   1095
   ]
  },
- "last_post": "2026-12-23T09:06:07.061112+00:00",
+ "last_post": "2026-12-23T14:46:15.550688+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1789,10 +1797,6 @@
   "fetch_fail:2026-12-18T11:40:17Z": "2026-12-18"
  },
  "num_hist": [
-  [
-   "russian_top",
-   "CAR"
-  ],
   [
    "bursts",
    "EDM"
@@ -1816,6 +1820,10 @@
   [
    "goals_no_shots",
    "SEA"
+  ],
+  [
+   "pressure_no_goals",
+   "TBL"
   ]
  ],
  "video_clips": {
