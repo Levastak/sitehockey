@@ -7,6 +7,6 @@
 3. Иначе прочитай шаги 2–5 из `content/prompts/tg-news.md` и выбери до трёх новостей. Приоритет: россияне, травмы и обмены звёзд, вратари сегодняшних матчей.
 4. Факты только из поля article или открытой статьи, до 4 открытых страниц. Без субагентов.
 5. `python3 scripts/news_live.py`, `python3 scripts/check_site.py`, один коммит, один push.
-6. Файлы в `.github/` не меняй, сборы не запускай.
+6. Файлы в `.github/` не меняй, сборы не запускай, кроме случая из пункта 8.
 7. Итог одной строкой.
 8. Перед завершением, даже если новостей нет: если за последние 3 часа нет запуска «Анонсы» с событием schedule (`gh run list -R Levastak/sitehockey -L 20 --json event,workflowName,createdAt`), один раз запусти `gh workflow run channel.yml -R Levastak/sitehockey --ref main`. Если нет и запуска «Сайт» по расписанию за сегодня, запусти `gh workflow run site.yml -R Levastak/sitehockey --ref main -f mode=pm`, но только если сегодня вечером есть матчи.
