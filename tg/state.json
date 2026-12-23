@@ -446,7 +446,8 @@
   "video:2026-12-22:ot_winner:6410072135112": "2026-12-23T15:56:03Z",
   "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?": "2026-12-23T15:56:03Z",
   "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026": "2026-12-23T17:32:00Z",
-  "video:2026-12-22:late_equalizer:6410072757112": "2026-12-23T17:32:00Z"
+  "video:2026-12-22:late_equalizer:6410072757112": "2026-12-23T17:32:00Z",
+  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": "2026-12-23T19:41:44Z"
  },
  "messages": {
   "result:2026020375": [
@@ -1789,9 +1790,12 @@
   ],
   "video:2026-12-22:late_equalizer:6410072757112": [
    1099
+  ],
+  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": [
+   1100
   ]
  },
- "last_post": "2026-12-23T17:32:46.761110+00:00",
+ "last_post": "2026-12-23T19:41:54.998278+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

@@ -1,10 +1,9 @@
 {
- "t": "2026-12-23T17:32:00Z",
+ "t": "2026-12-23T19:41:44Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 22; Sportsnet 76, NHL.com 60, Daily Faceoff 30, ProHockeyRumors 25, The Hockey News 16, RMNB 13, ESPN 10, sports.yahoo.com 3",
-  "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
-  "video:2026-12-22:late_equalizer:6410072757112"
+  "лента: 250 историй, новых 12; Sportsnet 74, NHL.com 61, Daily Faceoff 30, ProHockeyRumors 26, The Hockey News 15, RMNB 12, ESPN 10, covers.com 3",
+  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
@@ -78,7 +77,7 @@
   {
    "key": "video:2026-12-22:late_equalizer:6410072757112",
    "due": "23.12 17:30",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise",
@@ -88,7 +87,7 @@
   {
    "key": "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
    "due": "23.12 12:35",
-   "done": false
+   "done": true
   }
  ]
 }
