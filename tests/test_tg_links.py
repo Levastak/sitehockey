@@ -10,9 +10,10 @@ import tg
 
 
 class LinkUpdates(unittest.TestCase):
-    def test_site_footer_uses_custom_domain(self):
+    def test_site_footer_links_to_current_site(self):
+        self.assertTrue(tg.URL.startswith('https://') and tg.URL.endswith('/'))
         self.assertIn(f'href="{tg.URL}"', tg.FOOT)
-        self.assertNotIn('github.io', tg.FOOT)
+        self.assertNotIn('nhl-svodka', tg.FOOT)
 
     def test_caption_only_update_is_silent_and_keeps_message_id(self):
         with tempfile.TemporaryDirectory() as directory:
