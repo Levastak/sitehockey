@@ -1,6 +1,236 @@
 {
-"t": "2026-12-22T22:10:19Z",
+"t": "2026-12-23T00:58:09Z",
 "items": [
+{
+"id": "sportsnet:hockey-nhl-games-2f48f5c8-283b-4ff1-8065-94bf11dda285",
+"source": "Sportsnet",
+"title": "Jets Live Tracker: Winnipeg vs. Nashville",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-2-8.jpg",
+"url": "https://www.sportsnet.ca/hockey/nhl/games/2f48f5c8-283b-4ff1-8065-94bf11dda285",
+"time": "2026-12-23T00:46:58Z",
+"kind": "story",
+"tags": [],
+"body": null
+},
+{
+"id": "sportsnet:hockey-nhl-games-30327b68-c002-468a-9904-1d41cc20dd1a",
+"source": "Sportsnet",
+"title": "Flames on Sportsnet: Calgary vs. Dallas",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/CP177094543.jpg",
+"url": "https://www.sportsnet.ca/hockey/nhl/games/30327b68-c002-468a-9904-1d41cc20dd1a",
+"time": "2026-12-23T00:46:24Z",
+"kind": "story",
+"tags": [],
+"body": null
+},
+{
+"id": "sportsnet:chaefer-makes-history-again-with-most-five-game-point-streaks-by-teen-defenceman",
+"source": "Sportsnet",
+"title": "Schaefer makes history again with most five-game point streaks by teen defenceman",
+"summary": "Matthew Schaefer has added another NHL record to his resume.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/matthew-schaefer.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/schaefer-makes-history-again-with-most-five-game-point-streaks-by-teen-defenceman/",
+"time": "2026-12-23T00:40:34Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "The young phenom now has the most five-game point streaks by a teen defenceman in NHL history, after scoring two goals in the New York Islanders ' Tuesday night match against the Boston Bruins. This comes a mere two days after Matthew Schaefer set the NHL record for most overtime goals by a teenager in Sunday's win against the New York Rangers, passing four other players headlined by superstar Sidney Crosby. He also became the first player to skate an entire five-minute overtime period on Oct. 27, when the Islanders eventually bested the Nashville Predators in the shootout. That's not even considering his already historic 2025-26 Calder-winning campaign, in which he set single-season marks for goals and points by an 18-year-old defender, as well as becoming the youngest defenceman to hit 50 points."
+},
+{
+"id": "sportsnet:-video-gotta-see-it-matthews-springs-roslovic-for-maple-leafs-goal-35-seconds-in",
+"source": "Sportsnet",
+"title": "Gotta See It: Matthews springs Roslovic for Maple Leafs goal 35 seconds in",
+"summary": "Watch as Auston Matthews fires the puck from the Maple Leafs’ zone to the stick of Jack Roslovic, who makes no mistake on the breakaway, opening festivities vs. the Red Wings just 35 seconds in.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410066000112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-matthews-springs-roslovic-for-maple-leafs-goal-35-seconds-in/",
+"time": "2026-12-23T00:32:45Z",
+"kind": "story",
+"tags": [
+"molson32"
+],
+"body": "Watch as Auston Matthews fires the puck from the Maple Leafs’ zone to the stick of Jack Roslovic, who makes no mistake on the breakaway, opening festivities vs. the Red Wings just 35 seconds in."
+},
+{
+"id": "nhl:st-louis-blues-tampa-bay-lightning-video-review",
+"source": "NHL.com",
+"title": "Video Review: STL @ TBL – 2:37 of the First Period",
+"summary": "Type of Review: Distinct Kicking Motion\nResult: Call on the ice is overturned – No goal Tampa Bay\nExplanation: Video review determined Tampa Bay’s Lucas Mercuri kicked the puck into the St. Louis net. According to Rule 37.4: “A ‘distinct kicking motion,’ for purposes of Video Review, is one where",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1707155318/prd/zydqpoaq7hfgzf7qcuji",
+"url": "https://www.nhl.com/news/st-louis-blues-tampa-bay-lightning-video-review",
+"time": "2026-12-23T00:31:36.2Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"situation-room"
+],
+"body": "Explanation: Video review determined Tampa Bay’s Lucas Mercuri kicked the puck into the St. Louis net. According to Rule 37.4: “A ‘distinct kicking motion,’ for purposes of Video Review, is one where the video makes clear that an attacking Player has deliberately propelled the puck with a kick of his foot or skate and the puck subsequently enters the net. A goal cannot be scored on a play where an attacking Player propels the puck with his skate into the net (even by means of a subsequent deflection off of another Player) using a ‘distinct kicking motion.’”"
+},
+{
+"id": "sportsnet:nhl-article-maple-leafs-ekman-larsson-scratched-vs-red-wings",
+"source": "Sportsnet",
+"title": "Maple Leafs’ Ekman-Larsson scratched vs. Red Wings",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/10/Toronto-Maple-Leafs-Oliver-Ekman-Larsson.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/maple-leafs-ekman-larsson-scratched-vs-red-wings/",
+"time": "2026-12-23T00:04:01Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "The Toronto Maple Leafs were missing a veteran presence on the blue line on Tuesday. Oliver Ekman-Larsson was not on the ice for the Maple Leafs' warm-ups ahead of their game against the Detroit Red Wings and was ultimately scratched from the contest, the team announced. It is unclear what caused Ekman-Larsson to sit out, but he had recently returned to action on Dec. 15 after missing three games with an upper-body injury. Ekman-Larsson has just three assists in 34 games this season, has averaged 18:43 of ice time and is a minus-13. Dakota Mermis drew into the Maple Leafs' lineup in Ekman-Larsson's absence, slotting in alongside rookie Ben Danford on the third defensive pairing."
+},
+{
+"id": "thehockeynews:iihf-responds-to-hockey-canada-amid-jersey-dispute-for-world-junior-championship",
+"source": "The Hockey News",
+"title": "IIHF Responds To Hockey Canada Amid Jersey Dispute For World Junior Championship",
+"summary": "The IIHF has released a statement in response to Hockey Canada after failing to reach a resolution over national team jersey rights.",
+"image": "https://deweb-519a7.b-cdn.net/post-images/31c1ca04-c88b-4981-89cb-8d4433d180b1.webp",
+"url": "https://thehockeynews.com/news/latest-news/iihf-responds-to-hockey-canada-amid-jersey-dispute-for-world-junior-championship",
+"time": "2026-12-22T23:52:27Z",
+"kind": "story",
+"tags": [],
+"body": "Tom Szczerbowski-USA TODAY Sports IIHF Responds To Hockey Canada Amid Jersey Dispute For World Junior Championship Eric Cruikshank Partner Dec 22, 2026 11:52 PM Published Dec 22, 2026 11:52 PM The IIHF has released a statement in response to Hockey Canada after failing to reach a resolution over national team jersey rights. The International Ice Hockey Federation has released a statement in response to Hockey Canada's announcement that its men's team at the World Junior Championship will not wear its traditional Maple Leaf jersey. The IIHF claimed that Hockey Canada is responsible for the jersey that will be worn at the upcoming tournament, as a result of the organization's decision to not engage in the design process. \"This is a commercial dispute,\" The IIHF said in a statement. \"It is not, and has never been, about preventing Canadian athletes from wearing the Maple Leaf or representing their country with pride. \"The jerseys that will be worn by the Canadian teams at the upcoming IIHF Championships are a direct result of Hockey Canada's decision not to engage in the process, not a refusal by the IIHF to respect Canada's national identity or hockey heritage.\" This news comes after Hockey Canada issued a statement on social media earlier on Tuesday, which revealed that the team would not be sporting its traditional jersey when the world juniors begin on Boxing Day. \"Our national team jerseys have always brought Canadians together from coast to coast to coast and we know that this holiday season,\" Hockey Canada wrote in the statement. \"Team Canada fans will be wearing their jerseys with our Maple Leaf crest proudly at the World Juniors and throughout the country.\" Hockey Canada's Scott Salmond informed players, management, coaches, and trainers of the decision Tuesday mo"
+},
+{
+"id": "sportsnet:hockey-nhl-games-cf6e2b9e-d3ea-4380-856f-c3708ae5cdb5",
+"source": "Sportsnet",
+"title": "Maple Leafs on Sportsnet: Toronto vs. Detroit",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-5-7.jpg",
+"url": "https://www.sportsnet.ca/hockey/nhl/games/cf6e2b9e-d3ea-4380-856f-c3708ae5cdb5",
+"time": "2026-12-22T23:47:54Z",
+"kind": "story",
+"tags": [],
+"body": null
+},
+{
+"id": "sportsnet:hockey-nhl-games-6d204adb-32b0-4a2c-99a3-21c1ec9c7bde",
+"source": "Sportsnet",
+"title": "Canadiens Live Tracker: Montreal vs. Columbus",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-2-2.jpg",
+"url": "https://www.sportsnet.ca/hockey/nhl/games/6d204adb-32b0-4a2c-99a3-21c1ec9c7bde",
+"time": "2026-12-22T23:47:45Z",
+"kind": "story",
+"tags": [],
+"body": null
+},
+{
+"id": "prohockeyrumors:2026-12-injury-notes-stars-sabres-fantilli-html",
+"source": "ProHockeyRumors",
+"title": "Injury Notes: Stars, Sabres, Fantilli",
+"summary": "On Sunday, the Dallas Stars placed forward Mikko Rantanen on injured reserve with a hand injury. It came a day after the Stars placed forward Tyler Seguin on injured reserve with a lower-body ailment. However, their recovery timelines were previously unknown until today. According to radio analyst Bruce LeVine, both Rantanen and Seguin will miss […]",
+"image": "https://cdn.prohockeyrumors.com/files/2026/12/2026-10-23T014341Z_1125788566_MT1USATODAY30161240_RTRMADP_3_NHL-WINNIPEG-JETS-AT-DALLAS-STARS-1-1024x640.jpg",
+"url": "https://www.prohockeyrumors.com/2026/12/injury-notes-stars-sabres-fantilli.html",
+"time": "2026-12-22T23:30:24Z",
+"kind": "insider",
+"tags": [
+"Buffalo Sabres",
+"Columbus Blue Jackets",
+"Dallas Stars",
+"Injury",
+"Adam Fantilli",
+"Jiri Kulich",
+"Mikko Rantanen",
+"Tyler Seguin",
+"Ukko-Pekka Luukkonen"
+],
+"body": "Register Login Injury Notes: Stars, Sabres, Fantilli By Brennan McClain | at December 22, 2026 5:30 pm On Sunday, the Dallas Stars placed forward Mikko Rantanen on injured reserve with a hand injury. It came a day after the Stars placed forward Tyler Seguin on injured reserve with a lower-body ailment. However, their recovery timelines were previously unknown until today. According to radio analyst Bruce LeVine , both Rantanen and Seguin will miss multiple weeks with their respective injuries. In a further update from General Manager Jim Hill ( per NHL’s Robert Tiffin ), Seguin is out for two to four more weeks, while Rantanen is expected to miss at least a month. Obviously, Rantanen is a huge loss for Dallas. By their standards, the Stars have struggled in December, and it won’t get any easier after losing a forward who has scored 17 goals and 42 points in 34 games this season for the foreseeable future.",
+"og_tried": true
+},
+{
+"id": "rmnb:2026-12-22-brandon-duhaime-explains-why-capitals-did-not-re-sign-him",
+"source": "RMNB",
+"title": "Brandon Duhaime explains why he didn’t fit into the Capitals’ offseason roster plans",
+"summary": "Brandon Duhaime caught up with some old friends this week as the Washington Capitals made their first visit to Toronto since the rugged checking-line forward signed a three-year, $7.8 million contract with the Maple Leafs over the summer. Duhaime, a beloved prankster and chirper during his two seasons with the Capitals, shed light on why",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/12/brandon-duhaime-maple-leafs.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2026/12/22/brandon-duhaime-explains-why-capitals-did-not-re-sign-him/",
+"time": "2026-12-22T23:25:59Z",
+"kind": "story",
+"tags": [
+"News",
+"Brandon Duhaime",
+"featured",
+"Toronto Maple Leafs",
+"Washington Capitals",
+"Washington Capitals at Toronto Maple Leafs – 21 Dec 2026"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google Brandon Duhaime caught up with some old friends this week as the Washington Capitals made their first visit to Toronto since the rugged checking-line forward signed a three-year, $7.8 million contract with the Maple Leafs over the summer. Duhaime, a beloved prankster and chirper during his two seasons with the Capitals, shed light on why his tenure in Washington came to an end in an interview with Sportsnet’s Luke Fox ahead of Monday’s game . The 29-year-old winger pointed to the Capitals’ aggressive offseason, which included the additions of Alex Tuch , Jordan Kyrou , and Boone Jenner , and the number of bottom-six forwards the team already had under contract. “Just went a different route,” Duhaime said to Fox . “They brought in some big pieces when they were making all those moves. To lock me up, I don’t think it made sense for them. In their bottom six, they had a lot of guys signed. It was pretty full down there.” While he landed a multi-year contract, Duhaime called his free-agent experience as a depth player “not fun” to go through. “I mean, it’s nice to talk to teams and see the interest, but just a little bit hectic when you’re a couple hours away from signing, and you’re not too sure what’s going to go down,” Duhaime said. “Fun, stressful, exciting — a little bit of everything.” While Duhaime’s time in Washington was relatively short — he spent just two seasons in the District — the winger endeared himself to his teammates and Capitals fans alike with his physical play, willingness to stand up for others, and seemingly endless supply of locker-room shenanigans. Speaking to Toronto media on Sunday , Duhaime revealed that he planned to grab dinner with some of his former teammates ",
+"og_tried": true
+},
+{
+"id": "thehockeynews:news-latest-news-should-the-boston-bruins-be-buyers-or-sellers",
+"source": "The Hockey News",
+"title": "Should The Boston Bruins Be Buyers Or Sellers?",
+"summary": "The Boston Bruins have been in a slump for more than a month now, and the team's path to the playoffs is growing more difficult each day. Which direction should GM Don Sweeney take his team in?",
+"image": "https://deweb-519a7.b-cdn.net/post-images/575d8287-69f1-4dbe-8778-64967345a22d.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/should-the-boston-bruins-be-buyers-or-sellers",
+"time": "2026-12-22T23:07:35Z",
+"kind": "story",
+"tags": [],
+"body": "James Guillory-Imagn Images Should The Boston Bruins Be Buyers Or Sellers? Adam Proteau Partner Dec 22, 2026 11:07 PM Published Dec 22, 2026 11:07 PM The Boston Bruins have been in a slump for more than a month now, and the team's path to the playoffs is growing more difficult each day. Which direction should GM Don Sweeney take his team in? The Boston Bruins started out the season similarly to recent years, surprising the rest of the league with their dominance. In their first 18 games leading up to Nov. 8, the Bruins had the second-best record in the Eastern Conference, going 13-4-1 and sitting three points back of the Carolina Hurricanes as the league's top team in the standings. Since then, things have gone sideways for the Bruins, who rank 30th in points percentage with a 7-12-0 record after their hot start. David Pastrnak hasn't scored in his last seven games and has only registered three points in his last five appearances since returning from injury. Meanwhile, goaltender Jeremy Swayman has suffered a significant drop-off as of late, posting an .854 save percentage and 4.57 goals-against average in seven December appearances. More Videos After a remarkable start, it's clear that things have crashed pretty hard for the Bruins. Things can change quickly in the Atlantic Division and the Bruins could still wind up being a Stanley Cup playoff team. But is it time to commit to being sellers before this year's March 1 trade deadline? Or should GM Don Sweeney search for immediate improvements? Certainly, the Bruins have players other teams have interest in on the trade market. Pavel Zacha's name has been in trade rumors all season long, and the 29-year-old will be an unrestricted free-agent this coming summer. Zacha does have a modified no-trade clause allowing him to v"
+},
+{
+"id": "prohockeyrumors:2026-12-international-notes-love-hartley-lemieux-lucchini-html",
+"source": "ProHockeyRumors",
+"title": "International Notes: Love, Hartley, Lemieux, Lucchini",
+"summary": "Earlier today, the Shanghai Dragons in the KHL announced they fired head coach Mitch Love and promoted former NHLer Vyacheslav “Slava” Kozlov to the team’s interim head coach. A separate report from Réseau des Sports, where he is a regular hockey analyst, suggests that Bob Hartley will come out of retirement to coach the Dragons […]",
+"image": "https://cdn.prohockeyrumors.com/files/2016/12/Bob-Hartley-1024x683.jpg",
+"url": "https://www.prohockeyrumors.com/2026/12/international-notes-love-hartley-lemieux-lucchini.html",
+"time": "2026-12-22T22:30:11Z",
+"kind": "story",
+"tags": [
+"Czech Extraliga",
+"DEL",
+"KHL",
+"Transactions",
+"Bob Hartley",
+"Brendan Lemieux",
+"Jake Lucchini",
+"Mitch Love",
+"Spengler Cup"
+],
+"body": "Register Login International Notes: Love, Hartley, Lemieux, Lucchini By Brennan McClain | at December 22, 2026 4:30 pm Earlier today, the Shanghai Dragons in the KHL announced they fired head coach Mitch Love and promoted former NHLer Vyacheslav “Slava” Kozlov to the team’s interim head coach. A separate report from Réseau des Sports , where he is a regular hockey analyst, suggests that Bob Hartley will come out of retirement to coach the Dragons in January. Unlike his tenure as an assistant coach with the Washington Capitals, the Dragons’ dismissal of Love appears to be hockey-related. In September 2025, the NHL suspended Love for the 2025-26 season for “conduct detrimental to the league”. The Capitals fired him the same day, and he landed with the Dragons a few months later. It was never confirmed, but reporting at the time alleged domestic abuse. Shanghai won only 19 of 52 contests under Love in his year-and-a-half as head coach. In Hartley, the Dragons will have a two-time Gagarin Cup winner. Last year, as head coach of the Lokomotiv Yaroslavl, Hartley guided the organization to its second consecutive championship.",
+"og_tried": true
+},
+{
+"id": "rmnb:rseys-without-maple-leaf-crest-home-world-juniors-iihf-commercial-rights-dispute",
+"source": "RMNB",
+"title": "Canada forced to wear generic jerseys without Maple Leaf crest at home World Juniors after IIHF commercial rights dispute",
+"summary": "Team Canada will have a new look at the 2027 World Junior Championship, but not because they want to. The IIHF has declared that Canada will not be permitted to wear its national team jerseys at the upcoming World Juniors in Alberta and the under-18 women’s world championship next month in Czechia because of a",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/12/canada-generic-jersey.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2026/12/22/canada-generic-jerseys-without-maple-leaf-crest-home-world-juniors-iihf-commercial-rights-dispute/",
+"time": "2026-12-22T22:19:10Z",
+"kind": "story",
+"tags": [
+"News",
+"2027 World Junior Championship",
+"Canada",
+"featured",
+"Hockey Canada",
+"IIHF",
+"Team Canada"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google Team Canada will have a new look at the 2027 World Junior Championship, but not because they want to. The IIHF has declared that Canada will not be permitted to wear its national team jerseys at the upcoming World Juniors in Alberta and the under-18 women’s world championship next month in Czechia because of a commercial rights dispute. Hockey Canada released a statement on the decision, condemning it and expressing their “tremendous disappointment” that players will not be allowed to wear their signature Maple Leaf crest. Wearing the Maple Leaf at IIHF competitions has always been a significant — and often once-in-a-lifetime — honour for our athletes, coaches and staff, as it symbolizes the pride they have representing Canada on the international stage. Hockey Canada, our 22 National Junior Team athletes and millions of our passionate Team Canada fans were hopeful that the IIHF would allow us to wear our national team jerseys during the IIHF World Junior Championship 2027, just like Canada has done for more than 50 years at the tournament. Yesterday, the IIHF informed Hockey Canada that our National Junior Team and National Women’s Under-18 Team will not be allowed to wear our national team jerseys at the upcoming World Juniors and IIHF U18 Women’s World Championship unless Hockey Canada permits the IIHF to commercialize any jersey Canadian teams wear at IIHF events moving forward. We are tremendously disappointed for our athletes, some of whom will be representing Canada in their first — and potentially only — IIHF event, and their families, friends and communities across the country who have helped them achieve their dreams of playing for Team Canada. Our national team jerseys have alw",
+"og_tried": true
+},
+{
+"id": "sportsnet:nhl-video-how-maple-leafs-can-reap-best-possible-return-on-trade-market",
+"source": "Sportsnet",
+"title": "How Maple Leafs can reap best possible return on trade market",
+"summary": "Jason Bukala joins Real Kyper & Bourne to discuss where the Toronto Maple Leafs stand at the roster freeze, and how they can maximize their returns on the trade market over the rest of the season.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410059588112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/how-maple-leafs-can-reap-best-possible-return-on-trade-market/",
+"time": "2026-12-22T22:17:58Z",
+"kind": "story",
+"tags": [],
+"body": "Jason Bukala joins Real Kyper & Bourne to discuss where the Toronto Maple Leafs stand at the roster freeze, and how they can maximize their returns on the trade market over the rest of the season."
+},
 {
 "id": "dailyfaceoff:es-hot-streak-saves-2027-season-atlantic-division-playoffs-benson-doan-upl-quinn",
 "source": "Daily Faceoff",
@@ -710,7 +940,7 @@
 {
 "id": "nhl:nhl-status-report-news-and-notes-december-22-2026",
 "source": "NHL.com",
-"title": "NHL Status Report: Kreider to return for Canadiens",
+"title": "NHL Status Report: Kreider returns for Canadiens",
 "summary": "Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL.",
 "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/l40unu9m9yl5tmsvfasr",
 "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
@@ -3600,23 +3830,6 @@
 "body": "NHL Network will provide coverage of the 2027 IIHF World Junior Championship, airing 19 games in the preliminary round from Dec. 26 to Dec. 31, as well as the four quarterfinal games Jan. 2, the two semifinal matches Jan. 4 and the bronze medal and championship games Jan. 5. It’s gold or bust for Team Canada at the 2027 IIHF World Junior Championship. Expectations will again be high for the hosts at the 10-team event for under-20 players in Edmonton and Red Deer, Alberta. “It’s going to be fun,” Canada forward Jack Nesbitt said. “Obviously having home-ice advantage is unreal. I’ve already heard a lot of people say that being in Edmonton is going to be amazing. Even in warmups it’s going to be pretty much full and really loud, so I’m really excited for that.” Canada has won gold 20 times in the 50-year history of the tournament but has fallen short each of the past three years. It won bronze in Minneapolis and St. Paul, Minnesota, last year and failed to medal in Ottawa in 2025 and Gothenburg, Sweden, in 2024. “I wouldn’t say there is extra pressure on us, I think everyone on the team expects us to win too,” Canada defenseman Ryan Lin said. “That’s the standard when you’re Canadian and playing in these tournaments. I don’t think it’s added pressure, but this is our dreams to play in this tournament and win, so we’re going to do everything we can and we’re all really excited to have that opportunity to end the slump.” Canada has eight returning players from the team that lost 6-4 to Czechia in the semifinal last year and defeated Finland 6-3 in the bronze medal game. The other players are competing in their first World Junior tournament, including 17-year-old defenseman Landon DuPont, who is projected to go No. 1 in the 2027 NHL Draft. Canada also features 16-year-old for"
 },
 {
-"id": "nhl:nhl-on-tap-news-and-notes-december-21-2026",
-"source": "NHL.com",
-"title": "NHL On Tap: Hurricanes face Golden Knights in Cup Final rematch ahead of break",
-"summary": "There are five games on the NHL schedule Monday, including one televised nationally in the United States and Canada and two televised nationally in Canada. Here are five things to watch today, along with the complete game schedule.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/mt6dbld9ozje8tjblump",
-"url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-21-2026",
-"time": "2026-12-21T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news"
-],
-"body": "Calder contenders Hutson, McKenna clash in Toronto; Flyers seek sixth win in row There are five games on the NHL schedule Monday, including one televised nationally in the United States and Canada and two televised nationally in Canada. Here are five things to watch today, along with the complete game schedule. The Carolina Hurricanes and Vegas Golden Knights will meet at T-Mobile Arena (10 p.m. ET; HHN, CARNHL, SCRIPPS, TVAS) for the first time since the Hurricanes captured their second championship with a 3-0 victory in Game 6 of the 2026 Stanley Cup Final. With Sebastian Aho leading the way with 47 points (19 goals, 28 assists) in 35 games, Carolina (27-5-3) has demonstrated no signs of a Cup hangover this season, leading the NHL in goals per game (4.06) and goals against per game (2.06). Vegas (19-8-9) will try to end a four-game skid (0-1-3). Washington Capitals defenseman Cole Hutson and Toronto Maple Leafs forward Gavin McKenna , two of the League’s top rookies, will go head-to-head on the NHL “Monday Night Hockey” primetime in Europe game at Scotiabank Arena (2 p.m. ET; SN+, NHLN, ESPN+, MNMT). Hutson who was selected in the second round (No. 43) of the 2024 NHL Draft, has emerged as one of the favorites to win the Calder Trophy as the League’s top rookie with 18 points (nine goals, nine assists) in his past 12 games and leads all rookies with 33 points (14 goals, 19 assists) in 33 games. McKenna, the No. 1 pick in the 2026 NHL Draft, is sixth among rookies with 21 points (nine goals, 12 assists) in 35 games. Washington (18-15-0) has lost two in a row following a five-game winning streak. Toronto (12-19-6) is 0-3-1 in its past four. WSH@DAL: Hutson wires in a shot to stretch point streak to 10 games Brady Tkachuk (230 goals, 268 assists) needs two points to reac"
-},
-{
 "id": "nhl:gavin-mckenna-watch-first-pick-looks-to-end-point-drought",
 "source": "NHL.com",
 "title": "Gavin McKenna Watch: No. 1 pick in 2026 Draft looks to end point drought",
@@ -3813,226 +4026,6 @@
 "kind": "story",
 "tags": [],
 "body": "Nathan MacKinnon scored twice, Cale Makar dished out three assists and Nazem Kadri buried the overtime winner as the Colorado Avalanche defeated the Seattle Kraken 5-4."
-},
-{
-"id": "prohockeyrumors:2026-12-five-key-stories-12-14-26-12-20-26-html",
-"source": "ProHockeyRumors",
-"title": "Five Key Stories: 12/14/26 – 12/20/26",
-"summary": "A rundown of the key stories around the hockey world from December 14-20, 2026.",
-"image": "https://cdn.prohockeyrumors.com/files/2026/12/justin-brazeau-edmonton-oilers-1024x683.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/five-key-stories-12-14-26-12-20-26.html",
-"time": "2026-12-21T04:00:06Z",
-"kind": "story",
-"tags": [
-"NHL",
-"Week In Review"
-],
-"body": "Register Login Five Key Stories: 12/14/26 – 12/20/26 By Brian La Rose | at December 20, 2026 10:00 pm The annual holiday roster freeze is now in effect. While there wasn’t a flurry of pre-freeze activity, there was still some news of note around the hockey world, which is recapped in our key stories. MacKinnon Back Very Early: When Avalanche center Nathan MacKinnon was initially sidelined with a lower-body injury, he was expected to miss four weeks. That timeline was then amended to 12 after further testing. It turns out the initial report was much closer as after less than six weeks after being sidelined, MacKinnon was back in the lineup for Colorado. He still wound up missing 15 games but it could have easily been more than double that, which is a big boost for the Avs, a team that hasn’t given up hope yet on taking the Central Division title. Despite the extended absence, he entered Sunday’s action still fourth on the team in scoring, with 30 points in 20 games. Oilers Make A Move: The Oilers got several players back in recent weeks, taking them out of LTIR while allowing them to bank some cap space. They used some of that extra spending room to acquire winger Justin Brazeau from Pittsburgh in exchange for minor leaguer Brady Stonehouse . Brazeau had a breakout performance last season in his first year with the Penguins, notching 17 goals and 17 assists in 64 games. However, this year hasn’t gone as well. Brazeau missed more than a month with a lower-body issue and had trouble simply getting in the lineup, tallying just one goal in 10 games before the swap. Stonehouse, meanwhile, has spent the bulk of his brief pro career at the AHL level. Both players are pending free agents after the season, Brazeau unrestricted and Stonehouse restricted (though seemingly unlikely ",
-"og_tried": true
-},
-{
-"id": "sportsnet:nhl-video-avalanches-mackinnon-buries-late-equalizer-to-force-ot-vs-kraken",
-"source": "Sportsnet",
-"title": "Avalanche’s MacKinnon buries late equalizer to force OT vs. Kraken",
-"summary": "Watch as Colorado Avalanche’s Nathan MacKinnon fires home his second goal of the game with just 23 seconds remaining in regulation to force overtime against the Seattle Kraken.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409976566112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/avalanches-mackinnon-buries-late-equalizer-to-force-ot-vs-kraken/",
-"time": "2026-12-21T03:54:37Z",
-"kind": "story",
-"tags": [],
-"body": "Watch as Colorado Avalanche’s Nathan MacKinnon fires home his second goal of the game with just 23 seconds remaining in regulation to force overtime against the Seattle Kraken."
-},
-{
-"id": "nhl:los-angeles-kings-buffalo-sabres-game-recap-december-20-2026",
-"source": "NHL.com",
-"title": "Benson has three points, Sabres top Kings to win fifth straight",
-"summary": "BUFFALO -- Zach Benson had two goals and an assist, and the Buffalo Sabres won their fifth straight game, 5-2 against the Los Angeles Kings at KeyBank Center on Sunday.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797817702/prd/qamfhv389bue9whisizy",
-"url": "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-recap-december-20-2026",
-"time": "2026-12-21T03:54:00Z",
-"kind": "recap",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news",
-"game-recap",
-"teamid-26",
-"teamid-7",
-"gameid-2026020579"
-]
-},
-{
-"id": "sportsnet:nhl-video-they-took-a-chance-on-me-kapanen-on-oilers-revitalizing-his-career",
-"source": "Sportsnet",
-"title": "‘They took a chance on me’: Kapanen on Oilers revitalizing his career",
-"summary": "Gene Principe speaks with Kasperi Kapanen after the Oilers’ 3-2 win over the Anaheim Ducks, discussing his role with the team and how they have revitalized his career since joining.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409976338112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/they-took-a-chance-on-me-kapanen-on-oilers-revitalizing-his-career/",
-"time": "2026-12-21T03:23:02Z",
-"kind": "story",
-"tags": [],
-"body": "Gene Principe speaks with Kasperi Kapanen after the Oilers’ 3-2 win over the Anaheim Ducks, discussing his role with the team and how they have revitalized his career since joining."
-},
-{
-"id": "espn:50844885",
-"source": "ESPN",
-"title": "McDavid, Draisaitl roll on as Oilers beat Ducks to take NHL points lead",
-"summary": "— Connor McDavid and Leon Draisaitl each had a goal and an assist and the Edmonton Oilers took the NHL points lead, beating the Anaheim Ducks 3-2 on Sunday night for their third straight victory.",
-"image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892976.png?templateId=espn.all.awayhome.16x9.2",
-"url": "http://www.espn.com/nhl/recap?gameId=401892976",
-"time": "2026-12-21T03:18:33Z",
-"kind": "recap",
-"tags": [
-"NHL",
-"Edmonton Oilers",
-"Anaheim Ducks",
-"Anaheim Ducks @ Edmonton Oilers"
-]
-},
-{
-"id": "sportsnet:nhl-video-nhl-highlights-oilers-3-ducks-2-2",
-"source": "Sportsnet",
-"title": "NHL Highlights: Oilers 3, Ducks 2",
-"summary": "Connor McDavid and Leon Draisaitl each recorded a goal and an assist, while Devon Levi made 34 saves as the Edmonton Oilers beat the Anaheim Ducks 3-2.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409974780112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-oilers-3-ducks-2-2/",
-"time": "2026-12-21T03:07:47Z",
-"kind": "story",
-"tags": [],
-"body": "Connor McDavid and Leon Draisaitl each recorded a goal and an assist, while Devon Levi made 34 saves as the Edmonton Oilers beat the Anaheim Ducks 3-2."
-},
-{
-"id": "nhl:anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x5159",
-"source": "NHL.com",
-"title": "McDavid pushes point streak to 15, Oilers hold off Ducks",
-"summary": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797822552/prd/ks3an75d1c6q5jd3kc95",
-"url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x5159",
-"time": "2026-12-21T03:06:00Z",
-"kind": "recap",
-"tags": [
-"2026-27",
-"nhl",
-"news",
-"game-recap",
-"teamid-24",
-"teamid-22",
-"gameid-2026020583",
-"edm-created"
-]
-},
-{
-"id": "nhl:anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063",
-"source": "NHL.com",
-"title": "Caulfield's Late Goal Not Enough as Ducks Fall to Oilers",
-"summary": "EDMONTON -- Connor McDavid had a goal and an assist to extend his point streak to 15 games, and the Edmonton Oilers held on for a 3-2 win against the Anaheim Ducks at Rogers Place on Sunday.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797822552/prd/ks3an75d1c6q5jd3kc95",
-"url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026-x7063",
-"time": "2026-12-21T03:06:00Z",
-"kind": "recap",
-"tags": [
-"2026-27",
-"nhl",
-"news",
-"game-recap",
-"teamid-24",
-"teamid-22",
-"gameid-2026020583",
-"ana-created"
-]
-},
-{
-"id": "sportsnet:nhl-video-islanders-schaefer-buries-loose-puck-for-overtime-winner-vs-rangers",
-"source": "Sportsnet",
-"title": "Islanders’ Schaefer buries loose puck for overtime winner vs. Rangers",
-"summary": "Watch as New York Islanders defenceman Matthew Schaefer pounces on the loose puck in front of the net for the overtime winner against the New York Rangers.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409975546112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/islanders-schaefer-buries-loose-puck-for-overtime-winner-vs-rangers/",
-"time": "2026-12-21T03:05:31Z",
-"kind": "story",
-"tags": [],
-"body": "Watch as New York Islanders defenceman Matthew Schaefer pounces on the loose puck in front of the net for the overtime winner against the New York Rangers."
-},
-{
-"id": "sportsnet:nhl-video-nhl-highlights-islanders-4-rangers-3-ot",
-"source": "Sportsnet",
-"title": "NHL Highlights: Islanders 4, Rangers 3 (OT)",
-"summary": "Matthew Schaefer scored twice and Jean-Gabriel Pageau added a goal as the New York Islanders edged the New York Rangers 4-3 in overtime.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409975835112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-islanders-4-rangers-3-ot/",
-"time": "2026-12-21T03:04:38Z",
-"kind": "story",
-"tags": [],
-"body": "Matthew Schaefer scored twice and Jean-Gabriel Pageau added a goal as the New York Islanders edged the New York Rangers 4-3 in overtime."
-},
-{
-"id": "espn:50844761",
-"source": "ESPN",
-"title": "Matthew Schaefer scores twice, lifts Islanders past Rangers 4-3 in overtime",
-"summary": "— Matthew Schaefer scored his second goal of the game at 1:47 of overtime and the New York Islanders rallied to beat the New York Rangers 4-3 on Sunday bight.",
-"image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892975.png?templateId=espn.all.awayhome.16x9.2",
-"url": "http://www.espn.com/nhl/recap?gameId=401892975",
-"time": "2026-12-21T03:01:33Z",
-"kind": "recap",
-"tags": [
-"NHL",
-"New York Islanders",
-"New York Rangers",
-"New York Rangers @ New York Islanders"
-]
-},
-{
-"id": "espn:50844711",
-"source": "ESPN",
-"title": "Shane Wright scores a third-period goal to lift the Predators to a 3-2 win over the Devils",
-"summary": "— Shane Wright and Nils Hoglander scored third-period goals and backup Justus Annunen made 19 saves as the Nashville Predators rallied to beat the New Jersey Devils 3-2 on Sunday night.",
-"image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892974.png?templateId=espn.all.awayhome.16x9.2",
-"url": "http://www.espn.com/nhl/recap?gameId=401892974",
-"time": "2026-12-21T03:00:33Z",
-"kind": "recap",
-"tags": [
-"NHL",
-"New Jersey Devils",
-"Nashville Predators",
-"Nashville Predators @ New Jersey Devils"
-]
-},
-{
-"id": "sportsnet:nhl-video-nhl-highlights-predators-3-devils-2-2",
-"source": "Sportsnet",
-"title": "NHL Highlights: Predators 3, Devils 2",
-"summary": "Nils Hoglander, Adam Wilsby and Shane Wright each scored, while Roman Josi added two assists as the Nashville Predators beat the New Jersey Devils 3-2.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6409975336112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-predators-3-devils-2-2/",
-"time": "2026-12-21T02:58:35Z",
-"kind": "story",
-"tags": [],
-"body": "Nils Hoglander, Adam Wilsby and Shane Wright each scored, while Roman Josi added two assists as the Nashville Predators beat the New Jersey Devils 3-2."
-},
-{
-"id": "prohockeyrumors:2026-12-snapshots-tippett-draft-daws-martin-html",
-"source": "ProHockeyRumors",
-"title": "Snapshots: Tippett, Draft, Daws, Martin",
-"summary": "Notes from around the NHL including another injury for a Flyers winger, the Blackhawks made two goalie moves with the same player, and more.",
-"image": "https://cdn.prohockeyrumors.com/files/2026/08/2025-10-05T230807Z_1317225090_MT1USATODAY27255379_RTRMADP_3_NHL-2025-SEASON-PLAYER-HEADSHOTS-1024x1024.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/snapshots-tippett-draft-daws-martin.html",
-"time": "2026-12-21T02:56:53Z",
-"kind": "story",
-"tags": [
-"AHL",
-"Chicago Blackhawks",
-"Injury",
-"Philadelphia Flyers",
-"Snapshots",
-"Winnipeg Jets",
-"NHL Entry Draft",
-"Nico Daws",
-"Owen Tippett",
-"Spencer Martin"
-],
-"body": "Register Login Snapshots: Tippett, Draft, Daws, Martin By Brian La Rose | at December 20, 2026 8:56 pm Flyers winger Owen Tippett missed today’s game with a lower-body injury, notes Gabriela Carroll of the Philadelphia Inquirer . Head coach Rick Tocchet isn’t sure if the veteran will be available for Monday’s game against Columbus. Carroll adds that the team is waiting the results of testing before having a sense of when Tippett might be able to return. It has been a tough year for the 27-year-old, who has been limited to just a dozen points in 29 games so far, while also missing time with two separate injuries prior to this one. Hosting the draft is nice. Gonna be interesting to see where Toronto’s pick ends up. Looking like a lottery pick for sure now. How high can it go? & Who ends up with it? LGF!",
-"og_tried": true
 }
 ]
 }
