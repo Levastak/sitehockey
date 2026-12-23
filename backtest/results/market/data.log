@@ -1,0 +1,40 @@
+Собираю сезоны: [2026]
+MoneyPuck: команды по матчам (один большой файл)…
+Сезон 2026-27: результаты НХЛ…
+  матчей 107; вратари…
+  строк вратарей 227; полевые…
+  строк полевых 3851
+/home/runner/work/nhl-svodka/nhl-svodka/scripts/backtest_data.py:366: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  pack = dict(season=s, built=dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"), games=games, team=tm, goalie=goalies, skater=skaters)
+   {'games': 107, 'team_rows': 214, 'goalie_rows': 227, 'skater_rows': 3851, 'games_without_team_xg': 0, 'games_without_goalie': 0, 'examples_missing': []}
+Кэфы ESPN 2026-27: 107 матчей…
+   {'espn_events': 107, 'games_with_lines': 107, 'moneyline_both': 107, 'total_with_prices': 107, 'closing_moneyline': 0, 'providers': {'DraftKings': 107}}
+Кэфы ESPN core 2021-22: 1312 матчей…
+   1312 {'Caesars Sportsbook': 1168, 'Caesars Sportsbook (Colorado)': 138, 'Caesars Sportsbook (New Jersey)': 6}
+Кэфы ESPN core 2022-23: 1312 матчей…
+   1312 {'Caesars Sportsbook': 1246, 'Caesars Sportsbook (Colorado)': 66}
+Кэфы ESPN core 2023-24: 1312 матчей…
+   1312 {'Caesars Sportsbook (Colorado)': 1289, 'Caesars Sportsbook': 22, 'ESPN BET': 1}
+Кэфы ESPN core 2024-25: 1312 матчей…
+   1312 {'ESPN BET': 1312}
+Кэфы ESPN core 2025-26: 1312 матчей…
+   1312 {'ESPN BET': 376, 'DraftKings': 936}
+Кэфы ESPN core 2026-27: 107 матчей…
+   107 {'DraftKings': 107}
+Проверка кэфов 2021 odds Unibet: {'games': 1312, 'overround_median': 0.827, 'overround_sane_share': 0.0, 'favourite_won': 0.642, 'logloss': 0.6399}
+Проверка кэфов 2021 odds2 Caesars Sportsbook: {'games': 1168, 'overround_median': 1.035, 'overround_sane_share': 1.0, 'favourite_won': 0.649, 'logloss': 0.6459}
+Проверка кэфов 2021 odds2 Caesars Sportsbook (Colorado): {'games': 138, 'overround_median': 1.042, 'overround_sane_share': 1.0, 'favourite_won': 0.645, 'logloss': 0.6238}
+Проверка кэфов 2021 odds2 Caesars Sportsbook (New Jersey): {'games': 6, 'overround_median': 1.038, 'overround_sane_share': 1.0, 'favourite_won': 0.833, 'logloss': 0.5007}
+Проверка кэфов 2022 odds Unibet: {'games': 1311, 'overround_median': 0.828, 'overround_sane_share': 0.0, 'favourite_won': 0.617, 'logloss': 0.6517}
+Проверка кэфов 2022 odds2 Caesars Sportsbook: {'games': 1246, 'overround_median': 1.042, 'overround_sane_share': 1.0, 'favourite_won': 0.615, 'logloss': 0.655}
+Проверка кэфов 2022 odds2 Caesars Sportsbook (Colorado): {'games': 66, 'overround_median': 1.042, 'overround_sane_share': 1.0, 'favourite_won': 0.712, 'logloss': 0.6022}
+Проверка кэфов 2023 odds Unibet: {'games': 1312, 'overround_median': 0.822, 'overround_sane_share': 0.006, 'favourite_won': 0.621, 'logloss': 0.6428}
+Проверка кэфов 2023 odds2 Caesars Sportsbook: {'games': 22, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.727, 'logloss': 0.6254}
+Проверка кэфов 2023 odds2 Caesars Sportsbook (Colorado): {'games': 1289, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.616, 'logloss': 0.6555}
+Проверка кэфов 2023 odds2 ESPN BET: {'games': 1, 'overround_median': 1.039, 'overround_sane_share': 1.0, 'favourite_won': 0.0, 'logloss': 1.1369}
+Проверка кэфов 2024 odds2 ESPN BET: {'games': 1312, 'overround_median': 1.039, 'overround_sane_share': 1.0, 'favourite_won': 0.613, 'logloss': 0.6582}
+Проверка кэфов 2025 odds DraftKings: {'games': 936, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.557, 'logloss': 0.6806}
+Проверка кэфов 2025 odds2 DraftKings: {'games': 936, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.557, 'logloss': 0.6806}
+Проверка кэфов 2025 odds2 ESPN BET: {'games': 376, 'overround_median': 1.04, 'overround_sane_share': 1.0, 'favourite_won': 0.543, 'logloss': 0.6842}
+Проверка кэфов 2026 odds DraftKings: {'games': 107, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.617, 'logloss': 0.653}
+Проверка кэфов 2026 odds2 DraftKings: {'games': 107, 'overround_median': 1.043, 'overround_sane_share': 1.0, 'favourite_won': 0.617, 'logloss': 0.653}

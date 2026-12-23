@@ -1,0 +1,792 @@
+{
+ "generated": "2026-10-15 19:20 UTC",
+ "seasons": [
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "models": {
+  "v4.4": {
+   "path": "scripts/model.py",
+   "options": {},
+   "all": {
+    "games": 6560,
+    "accuracy": 0.6052,
+    "logloss": 0.6589,
+    "brier": 0.2335,
+    "reg3_logloss": 1.0321,
+    "reg3_brier": 0.6203,
+    "ot_share": {
+     "actual": 0.2224,
+     "predicted": 0.216
+    },
+    "ot_home": {
+     "games": 1459,
+     "actual": 0.5243,
+     "predicted": 0.5344,
+     "logloss": 0.6906
+    },
+    "totals": {
+     "5.5": {
+      "logloss": 0.6812,
+      "accuracy": 0.5684,
+      "over_predicted": 0.5817,
+      "over_actual": 0.5716
+     },
+     "6.5": {
+      "logloss": 0.689,
+      "accuracy": 0.5448,
+      "over_predicted": 0.4711,
+      "over_actual": 0.4617
+     }
+    },
+    "goals": {
+     "predicted": 6.343,
+     "actual": 6.242
+    },
+    "calibration": [
+     {
+      "range": "50-55%",
+      "games": 1829,
+      "predicted": 0.525,
+      "actual": 0.533
+     },
+     {
+      "range": "55-60%",
+      "games": 1606,
+      "predicted": 0.573,
+      "actual": 0.567
+     },
+     {
+      "range": "60-65%",
+      "games": 1299,
+      "predicted": 0.624,
+      "actual": 0.613
+     },
+     {
+      "range": "65-70%",
+      "games": 881,
+      "predicted": 0.673,
+      "actual": 0.657
+     },
+     {
+      "range": "70-75%",
+      "games": 507,
+      "predicted": 0.722,
+      "actual": 0.734
+     },
+     {
+      "range": "75-80%",
+      "games": 275,
+      "predicted": 0.771,
+      "actual": 0.735
+     },
+     {
+      "range": "80-85%",
+      "games": 141,
+      "predicted": 0.82,
+      "actual": 0.816
+     },
+     {
+      "range": "85-90%",
+      "games": 21,
+      "predicted": 0.865,
+      "actual": 0.905
+     },
+     {
+      "range": "90-95%",
+      "games": 1,
+      "predicted": 0.91,
+      "actual": 1.0
+     }
+    ],
+    "incomplete_share": 0.0262
+   },
+   "goalie_miss": null,
+   "market": {
+    "games": 6560,
+    "logloss_model": 0.6589,
+    "logloss_market": 0.6581,
+    "logloss_blend60": 0.6565,
+    "accuracy_model": 0.6052,
+    "accuracy_market": 0.6104,
+    "vs_market": {
+     "games": 968,
+     "model_right": 0.4824
+    },
+    "bets_bet": {
+     "bets": 2901,
+     "won": 1560,
+     "profit": 92.12,
+     "roi": 0.0318
+    },
+    "bets_lean": {
+     "bets": 1230,
+     "won": 633,
+     "profit": 13.48,
+     "roi": 0.011
+    },
+    "bets_all_model_fav": {
+     "bets": 6560,
+     "won": 3970,
+     "profit": -68.44,
+     "roi": -0.0104
+    },
+    "totals_value": {
+     "bets": 1195,
+     "won": 623,
+     "profit": 17.41,
+     "roi": 0.0146
+    },
+    "by_source": [
+     "ESPN Caesars Sportsbook",
+     "ESPN Caesars Sportsbook (Colorado)",
+     "ESPN Caesars Sportsbook (New Jersey)",
+     "ESPN DraftKings",
+     "ESPN ESPN BET"
+    ]
+   },
+   "market_by_season": {
+    "2021-22": {
+     "games": 1312,
+     "logloss_model": 0.646,
+     "logloss_market": 0.6429,
+     "logloss_blend60": 0.6419,
+     "accuracy_model": 0.6357,
+     "accuracy_market": 0.6494,
+     "vs_market": {
+      "games": 180,
+      "model_right": 0.45
+     },
+     "bets_bet": {
+      "bets": 562,
+      "won": 292,
+      "profit": 9.89,
+      "roi": 0.0176
+     },
+     "bets_lean": {
+      "bets": 245,
+      "won": 135,
+      "profit": 21.18,
+      "roi": 0.0865
+     },
+     "bets_all_model_fav": {
+      "bets": 1312,
+      "won": 834,
+      "profit": 35.96,
+      "roi": 0.0274
+     },
+     "totals_value": {
+      "bets": 283,
+      "won": 144,
+      "profit": -0.79,
+      "roi": -0.0028
+     },
+     "by_source": [
+      "ESPN Caesars Sportsbook",
+      "ESPN Caesars Sportsbook (Colorado)",
+      "ESPN Caesars Sportsbook (New Jersey)"
+     ]
+    },
+    "2022-23": {
+     "games": 1312,
+     "logloss_model": 0.6513,
+     "logloss_market": 0.6523,
+     "logloss_blend60": 0.65,
+     "accuracy_model": 0.6113,
+     "accuracy_market": 0.6197,
+     "vs_market": {
+      "games": 161,
+      "model_right": 0.4658
+     },
+     "bets_bet": {
+      "bets": 595,
+      "won": 330,
+      "profit": 20.27,
+      "roi": 0.0341
+     },
+     "bets_lean": {
+      "bets": 235,
+      "won": 129,
+      "profit": 15.27,
+      "roi": 0.065
+     },
+     "bets_all_model_fav": {
+      "bets": 1312,
+      "won": 802,
+      "profit": -36.7,
+      "roi": -0.028
+     },
+     "totals_value": {
+      "bets": 346,
+      "won": 179,
+      "profit": 2.61,
+      "roi": 0.0075
+     },
+     "by_source": [
+      "ESPN Caesars Sportsbook",
+      "ESPN Caesars Sportsbook (Colorado)"
+     ]
+    },
+    "2023-24": {
+     "games": 1312,
+     "logloss_model": 0.6554,
+     "logloss_market": 0.6554,
+     "logloss_blend60": 0.6535,
+     "accuracy_model": 0.612,
+     "accuracy_market": 0.6174,
+     "vs_market": {
+      "games": 179,
+      "model_right": 0.4804
+     },
+     "bets_bet": {
+      "bets": 582,
+      "won": 325,
+      "profit": 19.07,
+      "roi": 0.0328
+     },
+     "bets_lean": {
+      "bets": 244,
+      "won": 129,
+      "profit": -1.72,
+      "roi": -0.007
+     },
+     "bets_all_model_fav": {
+      "bets": 1312,
+      "won": 803,
+      "profit": -6.7,
+      "roi": -0.0051
+     },
+     "totals_value": {
+      "bets": 155,
+      "won": 93,
+      "profit": 25.16,
+      "roi": 0.1623
+     },
+     "by_source": [
+      "ESPN Caesars Sportsbook",
+      "ESPN Caesars Sportsbook (Colorado)",
+      "ESPN ESPN BET"
+     ]
+    },
+    "2024-25": {
+     "games": 1312,
+     "logloss_model": 0.6617,
+     "logloss_market": 0.6582,
+     "logloss_blend60": 0.6578,
+     "accuracy_model": 0.5998,
+     "accuracy_market": 0.6128,
+     "vs_market": {
+      "games": 195,
+      "model_right": 0.4564
+     },
+     "bets_bet": {
+      "bets": 584,
+      "won": 285,
+      "profit": -7.53,
+      "roi": -0.0129
+     },
+     "bets_lean": {
+      "bets": 240,
+      "won": 112,
+      "profit": -1.21,
+      "roi": -0.0051
+     },
+     "bets_all_model_fav": {
+      "bets": 1312,
+      "won": 787,
+      "profit": -27.36,
+      "roi": -0.0209
+     },
+     "totals_value": {
+      "bets": 283,
+      "won": 135,
+      "profit": -21.25,
+      "roi": -0.0751
+     },
+     "by_source": [
+      "ESPN ESPN BET"
+     ]
+    },
+    "2025-26": {
+     "games": 1312,
+     "logloss_model": 0.6802,
+     "logloss_market": 0.6817,
+     "logloss_blend60": 0.6791,
+     "accuracy_model": 0.5671,
+     "accuracy_market": 0.5526,
+     "vs_market": {
+      "games": 253,
+      "model_right": 0.5375
+     },
+     "bets_bet": {
+      "bets": 578,
+      "won": 328,
+      "profit": 50.43,
+      "roi": 0.0872
+     },
+     "bets_lean": {
+      "bets": 266,
+      "won": 128,
+      "profit": -20.05,
+      "roi": -0.0754
+     },
+     "bets_all_model_fav": {
+      "bets": 1312,
+      "won": 744,
+      "profit": -33.64,
+      "roi": -0.0256
+     },
+     "totals_value": {
+      "bets": 128,
+      "won": 72,
+      "profit": 11.68,
+      "roi": 0.0912
+     },
+     "by_source": [
+      "ESPN DraftKings",
+      "ESPN ESPN BET"
+     ]
+    }
+   },
+   "by_season": {
+    "2021-22": {
+     "games": 1312,
+     "accuracy": 0.6357,
+     "logloss": 0.646,
+     "brier": 0.2271,
+     "reg3_logloss": 1.0174,
+     "reg3_brier": 0.6098,
+     "ot_share": {
+      "actual": 0.2195,
+      "predicted": 0.2178
+     },
+     "ot_home": {
+      "games": 288,
+      "actual": 0.5278,
+      "predicted": 0.5437,
+      "logloss": 0.6863
+     },
+     "totals": {
+      "5.5": {
+       "logloss": 0.6822,
+       "accuracy": 0.5648,
+       "over_predicted": 0.5578,
+       "over_actual": 0.577
+      },
+      "6.5": {
+       "logloss": 0.6928,
+       "accuracy": 0.5274,
+       "over_predicted": 0.4465,
+       "over_actual": 0.4726
+      }
+     },
+     "goals": {
+      "predicted": 6.192,
+      "actual": 6.29
+     },
+     "calibration": [
+      {
+       "range": "50-55%",
+       "games": 335,
+       "predicted": 0.526,
+       "actual": 0.555
+      },
+      {
+       "range": "55-60%",
+       "games": 291,
+       "predicted": 0.574,
+       "actual": 0.598
+      },
+      {
+       "range": "60-65%",
+       "games": 276,
+       "predicted": 0.625,
+       "actual": 0.649
+      },
+      {
+       "range": "65-70%",
+       "games": 192,
+       "predicted": 0.673,
+       "actual": 0.677
+      },
+      {
+       "range": "70-75%",
+       "games": 116,
+       "predicted": 0.722,
+       "actual": 0.741
+      },
+      {
+       "range": "75-80%",
+       "games": 63,
+       "predicted": 0.77,
+       "actual": 0.778
+      },
+      {
+       "range": "80-85%",
+       "games": 34,
+       "predicted": 0.818,
+       "actual": 0.735
+      },
+      {
+       "range": "85-90%",
+       "games": 5,
+       "predicted": 0.873,
+       "actual": 1.0
+      }
+     ],
+     "incomplete_share": 0.0366
+    },
+    "2022-23": {
+     "games": 1312,
+     "accuracy": 0.6113,
+     "logloss": 0.6513,
+     "brier": 0.23,
+     "reg3_logloss": 1.0263,
+     "reg3_brier": 0.6148,
+     "ot_share": {
+      "actual": 0.2302,
+      "predicted": 0.211
+     },
+     "ot_home": {
+      "games": 302,
+      "actual": 0.5199,
+      "predicted": 0.5338,
+      "logloss": 0.6953
+     },
+     "totals": {
+      "5.5": {
+       "logloss": 0.668,
+       "accuracy": 0.5945,
+       "over_predicted": 0.6119,
+       "over_actual": 0.5976
+      },
+      "6.5": {
+       "logloss": 0.6891,
+       "accuracy": 0.545,
+       "over_predicted": 0.5017,
+       "over_actual": 0.4878
+      }
+     },
+     "goals": {
+      "predicted": 6.536,
+      "actual": 6.359
+     },
+     "calibration": [
+      {
+       "range": "50-55%",
+       "games": 324,
+       "predicted": 0.525,
+       "actual": 0.528
+      },
+      {
+       "range": "55-60%",
+       "games": 285,
+       "predicted": 0.573,
+       "actual": 0.551
+      },
+      {
+       "range": "60-65%",
+       "games": 231,
+       "predicted": 0.624,
+       "actual": 0.584
+      },
+      {
+       "range": "65-70%",
+       "games": 205,
+       "predicted": 0.675,
+       "actual": 0.654
+      },
+      {
+       "range": "70-75%",
+       "games": 128,
+       "predicted": 0.725,
+       "actual": 0.781
+      },
+      {
+       "range": "75-80%",
+       "games": 80,
+       "predicted": 0.77,
+       "actual": 0.713
+      },
+      {
+       "range": "80-85%",
+       "games": 51,
+       "predicted": 0.82,
+       "actual": 0.784
+      },
+      {
+       "range": "85-90%",
+       "games": 7,
+       "predicted": 0.859,
+       "actual": 1.0
+      },
+      {
+       "range": "90-95%",
+       "games": 1,
+       "predicted": 0.91,
+       "actual": 1.0
+      }
+     ],
+     "incomplete_share": 0.0267
+    },
+    "2023-24": {
+     "games": 1312,
+     "accuracy": 0.612,
+     "logloss": 0.6554,
+     "brier": 0.2318,
+     "reg3_logloss": 1.022,
+     "reg3_brier": 0.6138,
+     "ot_share": {
+      "actual": 0.2073,
+      "predicted": 0.2135
+     },
+     "ot_home": {
+      "games": 272,
+      "actual": 0.5515,
+      "predicted": 0.5363,
+      "logloss": 0.681
+     },
+     "totals": {
+      "5.5": {
+       "logloss": 0.6817,
+       "accuracy": 0.5762,
+       "over_predicted": 0.5987,
+       "over_actual": 0.5732
+      },
+      "6.5": {
+       "logloss": 0.6885,
+       "accuracy": 0.5343,
+       "over_predicted": 0.4882,
+       "over_actual": 0.4566
+      }
+     },
+     "goals": {
+      "predicted": 6.45,
+      "actual": 6.226
+     },
+     "calibration": [
+      {
+       "range": "50-55%",
+       "games": 349,
+       "predicted": 0.525,
+       "actual": 0.513
+      },
+      {
+       "range": "55-60%",
+       "games": 307,
+       "predicted": 0.573,
+       "actual": 0.59
+      },
+      {
+       "range": "60-65%",
+       "games": 265,
+       "predicted": 0.623,
+       "actual": 0.645
+      },
+      {
+       "range": "65-70%",
+       "games": 165,
+       "predicted": 0.673,
+       "actual": 0.636
+      },
+      {
+       "range": "70-75%",
+       "games": 107,
+       "predicted": 0.721,
+       "actual": 0.71
+      },
+      {
+       "range": "75-80%",
+       "games": 70,
+       "predicted": 0.774,
+       "actual": 0.686
+      },
+      {
+       "range": "80-85%",
+       "games": 40,
+       "predicted": 0.821,
+       "actual": 0.9
+      },
+      {
+       "range": "85-90%",
+       "games": 9,
+       "predicted": 0.864,
+       "actual": 0.778
+      }
+     ],
+     "incomplete_share": 0.0183
+    },
+    "2024-25": {
+     "games": 1312,
+     "accuracy": 0.5998,
+     "logloss": 0.6617,
+     "brier": 0.2348,
+     "reg3_logloss": 1.0278,
+     "reg3_brier": 0.6185,
+     "ot_share": {
+      "actual": 0.2066,
+      "predicted": 0.2183
+     },
+     "ot_home": {
+      "games": 271,
+      "actual": 0.5387,
+      "predicted": 0.5344,
+      "logloss": 0.6888
+     },
+     "totals": {
+      "5.5": {
+       "logloss": 0.6935,
+       "accuracy": 0.5328,
+       "over_predicted": 0.5737,
+       "over_actual": 0.5373
+      },
+      "6.5": {
+       "logloss": 0.6852,
+       "accuracy": 0.577,
+       "over_predicted": 0.463,
+       "over_actual": 0.423
+      }
+     },
+     "goals": {
+      "predicted": 6.29,
+      "actual": 6.081
+     },
+     "calibration": [
+      {
+       "range": "50-55%",
+       "games": 383,
+       "predicted": 0.525,
+       "actual": 0.53
+      },
+      {
+       "range": "55-60%",
+       "games": 367,
+       "predicted": 0.574,
+       "actual": 0.586
+      },
+      {
+       "range": "60-65%",
+       "games": 269,
+       "predicted": 0.623,
+       "actual": 0.587
+      },
+      {
+       "range": "65-70%",
+       "games": 166,
+       "predicted": 0.672,
+       "actual": 0.687
+      },
+      {
+       "range": "70-75%",
+       "games": 86,
+       "predicted": 0.722,
+       "actual": 0.756
+      },
+      {
+       "range": "75-80%",
+       "games": 34,
+       "predicted": 0.769,
+       "actual": 0.765
+      },
+      {
+       "range": "80-85%",
+       "games": 7,
+       "predicted": 0.823,
+       "actual": 0.857
+      }
+     ],
+     "incomplete_share": 0.0267
+    },
+    "2025-26": {
+     "games": 1312,
+     "accuracy": 0.5671,
+     "logloss": 0.6802,
+     "brier": 0.2437,
+     "reg3_logloss": 1.0672,
+     "reg3_brier": 0.6448,
+     "ot_share": {
+      "actual": 0.2485,
+      "predicted": 0.2196
+     },
+     "ot_home": {
+      "games": 326,
+      "actual": 0.4908,
+      "predicted": 0.5252,
+      "logloss": 0.6994
+     },
+     "totals": {
+      "5.5": {
+       "logloss": 0.6808,
+       "accuracy": 0.5739,
+       "over_predicted": 0.5667,
+       "over_actual": 0.5732
+      },
+      "6.5": {
+       "logloss": 0.6895,
+       "accuracy": 0.5404,
+       "over_predicted": 0.456,
+       "over_actual": 0.4688
+      }
+     },
+     "goals": {
+      "predicted": 6.246,
+      "actual": 6.254
+     },
+     "calibration": [
+      {
+       "range": "50-55%",
+       "games": 438,
+       "predicted": 0.523,
+       "actual": 0.539
+      },
+      {
+       "range": "55-60%",
+       "games": 356,
+       "predicted": 0.572,
+       "actual": 0.517
+      },
+      {
+       "range": "60-65%",
+       "games": 258,
+       "predicted": 0.623,
+       "actual": 0.593
+      },
+      {
+       "range": "65-70%",
+       "games": 153,
+       "predicted": 0.67,
+       "actual": 0.627
+      },
+      {
+       "range": "70-75%",
+       "games": 70,
+       "predicted": 0.719,
+       "actual": 0.643
+      },
+      {
+       "range": "75-80%",
+       "games": 28,
+       "predicted": 0.771,
+       "actual": 0.786
+      },
+      {
+       "range": "80-85%",
+       "games": 9,
+       "predicted": 0.82,
+       "actual": 0.889
+      }
+     ],
+     "incomplete_share": 0.0229
+    }
+   }
+  }
+ },
+ "pairs": {},
+ "site_check": {
+  "v4.4": null
+ },
+ "seconds": 35
+}

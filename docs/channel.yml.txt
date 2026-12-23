@@ -1,0 +1,45 @@
+name: Анонсы
+
+# Анонсы обновлений сайта в Telegram-канале. Шесть коротких запусков в день, до двух постов за раз.
+on:
+  schedule:
+    - cron: "4 7 * * *"     # 10:04 МСК
+    - cron: "34 8 * * *"    # 11:34
+    - cron: "34 10 * * *"   # 13:34
+    - cron: "34 13 * * *"   # 16:34
+    - cron: "4 16 * * *"    # 19:04
+    - cron: "4 18 * * *"    # 21:04
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: channel
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Посты
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 scripts/tg.py batch
+      - name: Сохранить отметки
+        if: always()
+        run: |
+          git config user.name "svodka-bot"
+          git config user.email "svodka-bot@users.noreply.github.com"
+          git add tg
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Канал: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
+          exit 1

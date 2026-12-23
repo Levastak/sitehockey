@@ -1,0 +1,106 @@
+name: Сайт
+run-name: "Сайт: ${{ inputs.mode || github.event_name }}"
+
+# Собирает данные и публикует сайт короткими запусками. Постоянно работающих заданий здесь нет:
+# счёт во время матчей обновляет сама страница в браузере посетителя.
+on:
+  schedule:
+    - cron: "52 5 * * *"    # 08:52 МСК: итоги ночи, статистика, модель
+    - cron: "8 7 * * *"     # 10:08 МСК: только если утром матчи не закончились или тексты не вышли
+    - cron: "38 15 * * *"   # 18:38 МСК: только если первые матчи начнутся раньше 23:30
+    - cron: "19 20 * * *"   # 23:19 МСК: вратари, травмы, финальные прогнозы
+    - cron: "41 7 * * 1"    # понедельник 10:41 МСК: истории клубов и карьеры
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "am, pm, auto, week, weekly, hist или deploy"
+        default: deploy
+  push:
+    branches: [main]
+    paths: ["site/**", "trigger/mode", "trigger/hist"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Что делать
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          INPUT: ${{ github.event.inputs.mode }}
+        run: |
+          case "$EVENT" in
+            schedule)
+              case "$CRON" in
+                "52 5 * * *") M=am;; "8 7 * * *") M=second;; "38 15 * * *") M=early;;
+                "19 20 * * *") M=pm;; "41 7 * * 1") M=weekly;; *) M=skip;;
+              esac;;
+            workflow_dispatch) M="$INPUT";;
+            *) if git diff --name-only HEAD~1 HEAD | grep -qx 'trigger/hist'; then M=hist
+               elif git diff --name-only HEAD~1 HEAD | grep -qx 'trigger/mode'; then M=$(head -n1 trigger/mode | tr -d '[:space:]')
+               else M=deploy; fi;;
+          esac
+          echo "mode=$(python3 scripts/plan_run.py "$M")" >> "$GITHUB_OUTPUT"
+      - name: Сбор данных и модель
+        if: steps.plan.outputs.mode != 'deploy' && steps.plan.outputs.mode != 'skip'
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          MODE: ${{ steps.plan.outputs.mode }}
+        run: python3 scripts/fetch.py "$MODE"
+      - name: Проверка данных
+        if: steps.plan.outputs.mode != 'skip'
+        run: python3 scripts/check_site.py
+      - name: Сохранить
+        if: steps.plan.outputs.mode != 'deploy' && steps.plan.outputs.mode != 'skip'
+        env:
+          MODE: ${{ steps.plan.outputs.mode }}
+        run: |
+          git config user.name "svodka-bot"
+          git config user.email "svodka-bot@users.noreply.github.com"
+          git add site history
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Данные: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
+          exit 1
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.mode != 'skip'
+        with:
+          path: .cache/nhl-assets
+          key: nhl-site-assets-v2-${{ github.run_id }}
+          restore-keys: nhl-site-assets-v2-
+      - name: Собрать страницу
+        if: steps.plan.outputs.mode != 'skip'
+        run: |
+          python3 scripts/cache_site_assets.py
+          python3 scripts/check_site.py _public
+          echo "$GITHUB_RUN_ID" > _public/version.txt
+      - uses: actions/configure-pages@v5
+        if: steps.plan.outputs.mode != 'skip'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.plan.outputs.mode != 'skip'
+        with:
+          path: _public
+      - uses: actions/deploy-pages@v4
+        if: steps.plan.outputs.mode != 'skip'
+        id: deploy

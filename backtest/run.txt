@@ -1,0 +1,11 @@
+# Запуск бэктеста: правка этого файла и пуш в main запускает .github/workflows/backtest.yml.
+# Результаты — backtest/results/<label>/ (report.md, summary.json, preds_<версия>.csv.gz).
+# Первая модель — база, с ней сравниваются остальные на одних и тех же матчах.
+# Формат версии: метка=путь?ПАРАМЕТР=значение&goalies=projected (projected — вратарь не подтверждён, берётся ожидаемый)
+# Прогон с меткой версии (v4.4) — эталон: его цифры модель показывает в model.json (backtest).
+label: clv-early
+seasons: 2023-2025
+model: v4.4=scripts/model.py
+model: early=scripts/model.py?goalies=projected&INJ_FOR=0&INJ_AGAINST=0&D_TOI_K=0
+model: lam45=scripts/model.py?LAM=45
+model: lam90=scripts/model.py?LAM=90
