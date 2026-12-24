@@ -418,7 +418,37 @@ def card_vsmarket(spec, logos):
     return page(f'<div class="vm" style="--hf:{hf}px;--bf:{bf}px;{"justify-content:center" if n == 1 else ""}{";--gp:12px" if n >= 3 else ""}">{rc}{"".join(out)}</div>', "Модель против <b>рынка</b>", spec.get("date", ""))
 
 
-KINDS = {"russians": card_russians, "scores": card_scores, "stars": card_stars, "number": card_number, "match": card_match,
+def card_top(spec, logos):
+    """Список сезона: место, фото или логотипы пары, имя, главная цифра. До 11 строк."""
+    rows = spec["rows"][:11]
+    n = len(rows)
+    hh = min(92, int((800 if spec.get("lead") else 840) / max(n, 1)) - 8)
+    out = []
+    for i, r in enumerate(rows):
+        if r.get("logos"):
+            pic = "".join(logo(t, logos, int(hh * .72)) for t in r["logos"])
+            sub = ""
+        else:
+            pic = f'<i class="n">{i + 1}</i>' + head(r.get("head_path"), r["team"], int(hh * .86))
+            sub = f'<span>{logo(r["team"], logos, int(hh * .34))}{e(RU.get(r["team"], r["team"]))}</span>'
+        out.append(f'<div class="tr" style="height:{hh}px">{pic}<div class="w"><b>{e(r["name"])}</b>{sub}</div>'
+                   f'<small>{e(r["small"])}</small><strong>{e(r["big"])}</strong></div>')
+    lead = f'<div class="tl">{e(spec["lead"])}</div>' if spec.get("lead") else ""
+    css = ("<style>.tt{display:flex;flex-direction:column;gap:8px;height:100%;justify-content:center}"
+           ".tl{font-size:32px;font-weight:600;color:#EDEFF2;margin-bottom:6px}"
+           ".tr{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.055);border-radius:14px;padding:0 22px 0 14px}"
+           ".tr:first-child{background:rgba(255,74,85,.2)}.tr.p:first-child{background:rgba(255,255,255,.055)}"
+           ".tr .n{font-family:F;font-style:normal;font-weight:800;font-size:34px;width:40px;text-align:center;color:#A9AFB8}"
+           ".tr .hs{border-width:2px}.tr .w{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}"
+           ".tr .w b{font-size:30px;font-weight:700;line-height:1.1;white-space:nowrap}.tr .w span{display:flex;align-items:center;gap:8px;font-size:20px;color:#A9AFB8}"
+           ".tr small{font-size:22px;color:#A9AFB8;white-space:nowrap}.tr strong{font-family:F;font-weight:800;font-size:52px;line-height:1;min-width:76px;text-align:right}</style>")
+    body = "".join(out)
+    if rows and rows[0].get("logos"):
+        body = body.replace('class="tr"', 'class="tr p"')
+    return page(f'{css}<div class="tt">{lead}<div style="display:flex;flex-direction:column;gap:8px">{body}</div></div>', spec["title"], spec.get("date", ""))
+
+
+KINDS = {"top": card_top, "russians": card_russians, "scores": card_scores, "stars": card_stars, "number": card_number, "match": card_match,
          "column": card_column, "changes": card_changes, "modelweek": card_modelweek, "vsmarket": card_vsmarket}
 
 

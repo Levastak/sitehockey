@@ -951,6 +951,11 @@ def main(mode, arg=None):
         if mode == "feed":
             return
     items = build(D, A, M, E, S, N, reuse_number=(mode == "recard"))
+    try:
+        import pause
+        items += [dict(x, text=x["text"] + FOOT) for x in pause.posts(D, N, MSK, URL, now, dict(e=e, T=T, RU=RU, plural=plural, ru_date=ru_date, head_path=head_path))]
+    except Exception as ex:
+        LOG["fail"].append(f"пауза: {ex!r}"[:200])
     if mode in ("auto", "batch"):
         items.extend(x for x in recent_match_posts(A, N, now) if f"am:{x['results_date']}" not in P)
     LOG["plan"] = [dict(key=x["key"], due=x["due"].astimezone(MSK).strftime("%d.%m %H:%M"), done=x["key"] in P) for x in items]
