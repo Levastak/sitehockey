@@ -1,19 +1,13 @@
 {
- "t": "2026-12-24T14:46:13Z",
+ "t": "2026-12-24T15:50:35Z",
  "mode": "batch",
- "ok": [
-  "лента: 194 историй, новых 3; Sportsnet 51, NHL.com 50, Daily Faceoff 30, ProHockeyRumors 23, The Hockey News 15, RMNB 9, nhl.com 3, ESPN 3",
-  "number:2026-12-23",
-  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint"
- ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "ok": [],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-23",
    "due": "24.12 12:00",
-   "done": false
+   "done": true
   },
   {
    "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
@@ -68,11 +62,16 @@
   {
    "key": "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint",
    "due": "24.12 13:23",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes",
    "due": "24.12 14:43",
+   "done": false
+  },
+  {
+   "key": "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick",
+   "due": "24.12 18:11",
    "done": false
   }
  ]
