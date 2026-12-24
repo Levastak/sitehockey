@@ -29,7 +29,7 @@ class Pause(unittest.TestCase):
         self.assertEqual(keys(data("2026-12-22", "2026-12-24"), 2026, 12, 24, 14), [])
 
     def test_text(self):
-        x = pause.posts(data("2027-02-01", "2027-02-05"), tg.Names(), tg.MSK, tg.URL, dt.datetime(2027, 2, 3, 11, tzinfo=tg.MSK), H)
+        x = pause.posts(data("2027-02-01", "2027-02-05"), tg.Names(), tg.MSK, tg.URL, dt.datetime(2027, 2, 3, 14, tzinfo=tg.MSK), H)
         self.assertIn("в субботу, 6 февраля, в 02:00 мск", x[0]["text"]); self.assertIn("1 матч", x[0]["text"]); self.assertIn("50 очков", x[1]["text"])
 
     def test_rookie(self):
