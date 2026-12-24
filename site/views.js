@@ -10,7 +10,7 @@ function render(){if(!D)return;renderChrome();const f=VIEWS[VIEW]||vHome;$("#app
 let PUCK_IO=null;
 /* один раз за визит шайба уходит с центральной точки туда, куда её посылает модель */
 function puckDrop(){const p=$("[data-puck]");if(!p||window._dropped||!("IntersectionObserver" in window))return;PUCK_IO&&PUCK_IO.disconnect();PUCK_IO=new IntersectionObserver(e=>{if(e[0].isIntersecting){p.classList.add("go");window._dropped=1;PUCK_IO.disconnect()}},{threshold:.9});PUCK_IO.observe(p)}
-function afterRender(){puckDrop();const dc=$(".dch");if(dc){const on=dc.querySelector('[aria-pressed="true"]');on&&on.scrollIntoView({inline:"center",block:"nearest"})}}
+function afterRender(){puckDrop();const tb=$(".pf .tabs"),ta=tb&&tb.querySelector('[aria-pressed="true"]');if(ta)tb.scrollLeft=ta.offsetLeft-tb.offsetLeft-(tb.clientWidth-ta.offsetWidth)/2;const dc=$(".dch");if(dc){const on=dc.querySelector('[aria-pressed="true"]');on&&on.scrollIntoView({inline:"center",block:"nearest"})}}
 
 /* лента счетов */
 /* ===================== матчи: строка и разбор ===================== */
@@ -375,13 +375,13 @@ function midIce(m,p){const ph=pB(p,"home");if(ph==null)return `<span class="mid"
 function gRow(m,{mo=false,rep=false}={}){const key=`${m.away}-${m.home}`,open=OPEN.has(key);const p=modelOf(m);const L=liveOf(m);
   const pickT=m.pick_side?sideTeam(m,m.pick_side):(p?fcOf(p,m).t:null);const tp=m.total_pick;const po=oddsOf(m,m.pick_side);const vs=vsOf(p,m);
   const lv=L&&L.state!=="pre",post=lv&&L.state==="post",aw=lv&&L.as>L.hs;const sure=p&&p.verdict&&p.verdict.sure&&!lv;
-  const tags=[sure?`<span class="tag blue">Уверенный фаворит</span>`:"",vs&&!lv&&(vs.win||vs.tot)?`<span class="tag red">Против рынка${vs.win?"":" по голам"}</span>`:"",lv?liveChips(m,L):""].join("");
+  const tags=[sure?`<span class="tag blue">Уверенный фаворит</span>`:"",vs&&!lv&&(vs.win||vs.tot)?`<span class="tag gold">Против рынка${vs.win?"":" по голам"}</span>`:"",lv?liveChips(m,L):""].join("");
   return `<div class="g${mo?" mo":""}${rep?" rep":""}${L&&L.flash?" flash":""}" id="g-${key}" style="--fc:${L&&L.flash?tcol(L.flash):"transparent"}"><button class="gr${L&&L.state!=="pre"?" lv":""}" data-tog="${key}" aria-expanded="${open}">${timeCell(m,L)}
     ${side_(m.home,"h",post&&aw)}${lv?`<span class="mid sc"><b>${L.hs}</b><i>:</i><b>${L.as}</b></span>`:midIce(m,p)}${side_(m.away,"a",post&&!aw)}
     <span class="pk">${pickT?`<span class="k"><small>Победа</small>${RU[pickT]}${po?` <em>${f2(po)}</em>`:""}</span>`:""}${tp?`<span class="k"><small>Голы</small>${tp.side==="over"?"Больше":"Меньше"} ${esc(dc(tp.line))}${tp.odds?` <em>${f2(tp.odds)}</em>`:""}</span>`:""}${tags?`<span class="tags">${tags}</span>`:""}</span>${IC.chev}
     ${mo&&D.motd&&D.motd.text?`<span class="mo-t"><b>Матч дня.</b> ${T(D.motd.text)}</span>`:""}</button>${open?gDetail(m,p,L):""}</div>`}
 function liveChips(m,L){const out=[];const ps=m.pick_side;const tp=m.total_pick;
-  const st=(r,fin,lab)=>`<span class="tag ${r==="hit"?"blue":r==="miss"?"red":""}">${lab} ${r==="hit"?(fin?"угадан":"заходит"):r==="miss"?(fin?"мимо":"не заходит"):"пока ничья"}</span>`;
+  const st=(r,fin,lab)=>`<span class="tag ${r==="hit"?"ok":r==="miss"?"red":""}">${lab} ${r==="hit"?(fin?"угадан":"заходит"):r==="miss"?(fin?"мимо":"не заходит"):"пока ничья"}</span>`;
   if(ps){const x=legLive(m.away,m.home,ps);if(x)out.push(st(x.r,x.fin,"Исход"))}
   if(tp){const x=liveRes({type:"total",away:m.away,home:m.home,side:tp.side,line:tp.line});if(x)out.push(st(x.r,x.fin,"Тотал"))}
   return out.join("")}
@@ -491,13 +491,9 @@ function vNews(){const arts=articles(),news=arts.filter(x=>x.kind==="news"),col=
    ${storiesList()}</div>`}
 function storiesList(){const s=articles().filter(x=>x.kind==="story");if(s.length<2)return"";return `<section class="sec">${hd("История","Все материалы рубрики")}<div class="stg">${s.slice(1).map(x=>leadCard(x)).join("")}</div></section>`}
 /* правая колонка */
-const ACC={win:["Победители","Кто победит, с овертаймом и буллитами"],total:["Голы","Больше или меньше голов, чем линия"],sure:["Уверенный фаворит","Модель даёт 65% и больше, рынок заметно меньше"],express:["Уверенные исходы","Несколько команд сразу, должны победить все"]};
 const settled=t=>jAll().filter(x=>(t==="all"?(x.type||"win")!=="sure":(x.type||"win")===t)&&x.result&&x.result!=="void");
 function accLine(lab,xs,why){if(!xs.length)return"";const h=xs.filter(x=>x.result==="hit").length,p=h/xs.length;return `<div class="al"><span>${lab}</span><b>${Math.round(p*100)}%</b><i style="--p:${(p*100).toFixed(1)}%"></i><small>${why?why+". ":""}Угадано ${h} из ${xs.length}</small></div>`}
 function accW(){const w=settled("win");if(!w.length)return"";const d0=w.map(x=>x.date).sort()[0];return `<section class="wg">${hd("Точность модели","",more_("picks","Журнал"),"h3")}${accLine("Победители",w)}${accLine("Голы",settled("total"))}<p class="note">Сколько прогнозов сбылось с ${dmLong(d0)}. Монетка угадала бы 50%.</p></section>`}
-const MONTH=["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"];
-function accBlock(){if(JF==="all")return ["win","total","sure","express"].map(t=>accLine(ACC[t][0],settled(t),ACC[t][1])).join("");
-  const by={};settled(JF).forEach(x=>(by[x.date.slice(0,7)]=by[x.date.slice(0,7)]||[]).push(x));return Object.keys(by).sort().map(k=>accLine(MONTH[+k.slice(5)-1],by[k])).join("")}
 function standW(){const list=ALL.filter(a=>CONF_OF[a]===RAIL_CONF).map(a=>TEAMS[a]).sort(cmp);
   return `<section class="wg">${hd("Таблица","",more_("table","Полностью"),"h3")}<div class="tabs sm">${["Восток","Запад"].map(c=>`<button data-rconf="${c}" aria-pressed="${RAIL_CONF===c}">${c}</button>`).join("")}</div>
    <table class="st w"><thead><tr><th></th><th class="l">Команда</th><th>И</th><th>О</th></tr></thead><tbody>${list.map((t,i)=>`<tr class="${i===8?"cut":""}" data-team="${t.abbr}"><td class="n">${i+1}</td><td class="l"><span class="tn">${logo(t.abbr,26)}${EN[t.abbr]}</span></td><td>${t.gp}</td><td class="p">${t.pts}</td></tr>`).join("")}</tbody></table></section>`}
@@ -572,31 +568,70 @@ function vTable(){const modes=[["div","Дивизионы"],["conf","Конфе�
   return `<div class="page"><section class="sec">${hd("Таблица",plural(A.games.length,"матч сыгран","матча сыграно","матчей сыграно"),"","h1")}<div class="tabs">${modes.map(([k,l])=>`<button data-tm="${k}" aria-pressed="${TBL_MODE===k}">${l}</button>`).join("")}</div>${body}
    <p class="note">Красная линия отделяет зону плей-офф. И — игры, В — победы, П — поражения в основное время, ПО — в овертайме или по буллитам, О — очки. При равенстве очков выше команда с лучшим процентом очков, затем с большим числом побед в основное время. Форма: свежие матчи справа.</p></section></div>`}
 /* ===================== прогнозы ===================== */
-function jRow(x){const t=x.type||"win";const TY={win:"Победа",total:"Голы",express:"Уверенные исходы",sure:"Уверенный фаворит"};const lv=liveRes(x);const r=x.result||(lv&&lv.fin?lv.r:null);
-  const rs=r==="hit"?'<span class="res hit">угадан</span>':r==="miss"?'<span class="res miss">мимо</span>':x.cancelled?'<span class="res void">снят до матча</span>':r==="void"?'<span class="res void">возврат</span>':lv?`<span class="res ${lv.r||""}">${lv.r==="hit"?"заходит":lv.r==="miss"?"не заходит":esc(lv.txt||"идёт")}</span>`:'<span class="res void">ждём</span>';
-  return `<div class="jr"><div><b>${pickLabel(x)}${x.odds?` <em>${f2(x.odds)}</em>`:""}</b><small>${esc(matchLabel(x))}${x.score?`, ${esc(scH(x.score))}`:""}</small></div><span class="jy">${TY[t]||t}${x.mkt_side&&x.mkt_side!==x.side?', <i>против рынка</i>':""}${x.changed?", уточнён вечером":""}${x.restored?", восстановлен по записи до матча":""}</span>${rs}</div>`}
-const sum3=a=>`<div class="sum">${a.map(([v,l,c])=>`<div><b class="${c||""}">${v}</b><small>${l}</small></div>`).join("")}</div>`;
-const roiT=r=>r==null?"—":(r>0?"+":r<0?"−":"")+Math.abs(Math.round(r*100))+"%";
-function vsJournal(all){if(JF==="express"||JF==="sure")return"";const TYL={all:"исходы и голы",win:"только исходы",total:"только голы"};
-  const xs=all.filter(x=>x.mkt_side&&(x.type||"win")!=="express"&&x.type!=="sure"&&(JF==="all"||(x.type||"win")===JF)&&x.result&&x.result!=="void");if(!xs.length)return"";
-  const mh=xs.filter(x=>x.result==="hit").length,kh=xs.filter(x=>mRes(x)==="hit").length;const ag=xs.filter(x=>x.mkt_side!==x.side);const ah=ag.filter(x=>x.result==="hit").length;
-  return `<div class="pan"><h3>Модель против рынка<small>${TYL[JF]}</small></h3>${sum3([[mh,`угадала модель из ${xs.length}`],[kh,"угадал рынок"],[ag.length?`${ah}:${ag.length-ah}`:"—",ag.length?`счёт в ${ag.length} спорах`:"ещё не спорили"]])}<p class="note">С 13 октября. Последняя цифра — только матчи, где модель выбрала другую сторону: в них и видно, знает ли она больше рынка.</p></div>`}
-function sureJournal(all){const xs=all.filter(x=>x.type==="sure"&&!x.cancelled);const done=xs.filter(x=>x.result&&x.result!=="void");
-  const hit=done.filter(x=>x.result==="hit").length;const wo=done.filter(x=>x.odds);const roi=wo.length?wo.reduce((s,x)=>s+plOf(x.result,x.odds),0)/wo.length:null;
-  return `<div class="pan"><h3>Уверенный фаворит</h3>${done.length?sum3([[`${hit}/${done.length}`,"угадано"],[roiT(roi),"условная доходность",sgn(roi)],[xs.length-done.length,"ждут матча"]]):""}<p class="note">Модель даёт команде 65% и больше, и это минимум на 3 пункта выше рынка. На истории пяти сезонов (1008 матчей) условная доходность +4%. Правило найдено по истории, поэтому с 16 октября счёт ведётся вперёд.</p></div>`}
-function jDays(list){const by=new Map();for(const x of list.slice().reverse())(by.get(x.date)||by.set(x.date,[]).get(x.date)).push(x);
-  return [...by.entries()].map(([d,xs],k)=>{const done=xs.filter(x=>x.result&&x.result!=="void"),hit=done.filter(x=>x.result==="hit").length;
-    return `<details class="day"${k<2?" open":""}><summary>${esc(nightOf(d).replace(/^./,c=>c.toUpperCase()))}<small>${done.length?`угадано ${hit} из ${done.length}`:plural(xs.length,"прогноз","прогноза","прогнозов")}</small></summary><div class="list jl">${xs.map(x=>jRow((D.journal||[]).find(y=>y.date===x.date&&y.type===x.type&&y.pick===x.pick&&y.away===x.away)||x)).join("")}</div></details>`}).join("")}
-function vPicks(){const all=jAll();const list=all.filter(x=>JF==="all"?(x.type||"win")!=="sure":(x.type||"win")===JF);const done=list.filter(x=>x.result&&x.result!=="void");
-  const hit=done.filter(x=>x.result==="hit").length;const withOdds=done.filter(x=>x.odds);const roi=withOdds.length?withOdds.reduce((s,x)=>s+plOf(x.result,x.odds),0)/withOdds.length:null;
-  const ch=all.filter(x=>x.changed&&x.result&&x.result!=="void"&&(x.type||"win")!=="express");
-  const am=ch.length?`<div class="pan"><h3>Утро против вечера</h3>${sum3([[ch.length,"раз прогноз менялся вечером"],[ch.filter(x=>x.result==="hit").length,"угадал вечерний"],[ch.filter(x=>amRes(x)==="hit").length,"угадал бы утренний"]])}<p class="note">Прогноз фиксируется утром и уточняется перед матчами, когда известны вратари, травмы и поздняя линия.</p></div>`:"";
-  return `<div class="page"><section class="sec">${hd("Прогнозы","Что прогнозировали и что вышло",more_("power","Сила команд"),"h1")}
-   <div class="tabs">${[["all","Все"],["win","Победители"],["total","Голы"],["express","Уверенные исходы"],["sure","Уверенный фаворит"]].map(([k,l])=>`<button data-jf="${k}" aria-pressed="${JF===k}">${l}</button>`).join("")}</div>
-   <div class="pic"><div class="bigv"><b>${done.length?Math.round(hit/done.length*100)+"%":"—"}</b><p>${hit} из ${done.length} угадано${roi==null?"":`, условная доходность <b class="${sgn(roi)}">${roiT(roi)}</b>`}</p></div><div class="als">${accBlock()}</div></div>
-   <div class="pans">${sureJournal(all)}${vsJournal(all)}${am}</div>
-   ${list.length?jDays(list):'<p class="empty">Прогнозов этого вида пока нет.</p>'}
-   <p class="note">Прогноз фиксируется до начала матча и задним числом не меняется. Условная доходность: если бы на каждый прогноз шла одна и та же единица по коэффициенту линии-ориентира. Победа считается с овертаймом и буллитами, голы — с овертаймом; «уверенные исходы» засчитываются, только если сыграли все.</p></section></div>`}
+const JT=[["all","Все"],["win","Победители"],["total","Голы"],["vs","Против рынка"],["sure","Уверенный фаворит"],["express","Уверенные исходы"]];
+const ty=x=>x.type||"win",jEnd=x=>x.result==="hit"||x.result==="miss";
+const isVs=x=>!!x.mkt_side&&x.mkt_side!==x.side&&(ty(x)==="win"||ty(x)==="total");
+const inJ=(x,f)=>f==="all"?ty(x)!=="sure":f==="vs"?isVs(x):ty(x)===f;
+/* сводка по набору прогнозов: доходность только по тем, у кого записан кэф */
+function jStat(xs){const d=xs.filter(jEnd),h=d.filter(x=>x.result==="hit").length,o=d.filter(x=>x.odds),pl=o.reduce((s,x)=>s+plOf(x.result,x.odds),0);return {n:d.length,h,no:o.length,pl,roi:o.length?pl/o.length:null}}
+const sg=(v,d)=>{const r=+(+v).toFixed(d);return (r>0?"+":r<0?"−":"")+nz(Math.abs(r),d)};
+const cl=(v,d)=>sgn(+(+v).toFixed(d));
+const roiS=s=>s.roi==null?'<i class="m">—</i>':`<i class="${cl(s.roi*100,0)}">${sg(s.roi*100,0)}%</i>`;
+const accS=s=>s.n?Math.round(s.h/s.n*100)+"%":"—";
+const pfHead=(a,...c)=>`<div class="pf-r h"><span>${a}</span>${c.map(x=>`<i>${x}</i>`).join("")}</div>`;
+function pfRow(lab,xs,f,sub){const s=jStat(xs);if(!s.n)return"";const c=`<span>${lab}</span><i class="m">${s.h} из ${s.n}</i><i>${accS(s)}</i>${roiS(s)}`;
+  return f?`<button class="pf-r${sub?" s":""}" data-jf="${f}">${c}</button>`:`<div class="pf-r${sub?" s":""}">${c}</div>`}
+const PFC=["Угадано","Точность","Доходность"];
+const MONTH=["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"];
+const nightM=x=>nextDay(x.date).slice(0,7);
+function pfKinds(all){return `<div class="pf-t"><h3>По видам прогнозов</h3>${pfHead("Вид",...PFC)}${pfRow("Победители",all.filter(x=>inJ(x,"win")),"win")}${pfRow("Голы",all.filter(x=>inJ(x,"total")),"total")}${pfRow("Уверенные исходы",all.filter(x=>inJ(x,"express")),"express")}${pfRow("Уверенный фаворит",all.filter(x=>inJ(x,"sure")),"sure")}
+  <p class="note">«Уверенные исходы» — две-три команды сразу, победить должны все: сбываются реже, но кэф выше. «Уверенный фаворит» — часть победителей, в общий счёт второй раз не входит.</p></div>`}
+function pfMonths(xs){const by=new Map();for(const x of xs)(by.get(nightM(x))||by.set(nightM(x),[]).get(nightM(x))).push(x);
+  return `<div class="pf-t"><h3>По месяцам</h3>${pfHead("Месяц",...PFC)}${[...by.keys()].sort().map(k=>pfRow(MONTH[+k.slice(5)-1],by.get(k))).join("")}</div>`}
+/* спор с рынком: только прогнозы, рядом с которыми записан фаворит рынка */
+function pfVs(all,f){const xs=all.filter(x=>x.mkt_side&&(f==="win"||f==="total"?ty(x)===f:ty(x)==="win"||ty(x)==="total")&&jEnd(x));const ag=xs.filter(isVs);if(!ag.length)return"";
+  const a=ag.filter(x=>x.result==="hit").length,b=ag.length-a,one=f==="win"||f==="total";const d=a/ag.length-.5;
+  return `<div class="pf-t"><h3>Модель против рынка</h3><div class="pf-d"><span>Модель</span><span>Рынок</span><b class="${a>=b?"on":""}">${a}</b><i class="ln" role="img" aria-label="Модель права ${a} раз, рынок ${b}"><i style="flex:${a}"></i><i style="flex:${b}"></i></i><b class="${b>=a?"on":""}">${b}</b></div>
+  <p class="pf-s">${plural(ag.length,"раз","раза","раз")} модель выбрала не ту сторону, что рынок. ${!d?"Правы пока поровну.":Math.abs(d)<.03?"Правы пока почти поровну.":d>0?"Чаще права модель.":"Чаще прав рынок."}</p>
+  ${pfHead("Прогнозы",...PFC)}${pfRow("Заодно с рынком",xs.filter(x=>!isVs(x)))}${pfRow("Против рынка",ag,one||f==="vs"?"":"vs")}${one?"":pfRow("победители",ag.filter(x=>ty(x)==="win"),"",1)+pfRow("голы",ag.filter(x=>ty(x)==="total"),"",1)}
+  <p class="note">Считаем с 13 октября: с этого дня рядом с прогнозом записан выбор рынка.</p></div>`}
+const pfRule={sure:["Как отбираем","Модель даёт команде 65% и больше, и это минимум на 3 пункта выше, чем у рынка. На истории пяти сезонов (1008 матчей) такой отбор давал условную доходность +4%. Правило нашли по прошлым матчам, поэтому с 16 октября проверяем его на новых."],express:["Как считаем","Две-три самые надёжные команды ночи одним прогнозом. Он сбылся, только если победили все, поэтому угадывается реже половины. Зато кэфы перемножаются, и попадание приносит больше."]};
+
+/* журнал: одна строка на матч, в ней победа и голы рядом */
+const MK={hit:'<svg class="mk hit" viewBox="0 0 20 20" role="img" aria-label="угадан"><circle cx="10" cy="10" r="10"/><path d="M5.6 10.4l3 3 5.8-6.4"/></svg>',miss:'<svg class="mk miss" viewBox="0 0 20 20" role="img" aria-label="мимо"><circle cx="10" cy="10" r="9"/><path d="M6.8 6.8l6.4 6.4M13.2 6.8l-6.4 6.4"/></svg>',void:'<svg class="mk" viewBox="0 0 20 20" role="img" aria-label="не засчитан"><circle cx="10" cy="10" r="9"/><path d="M6 10h8"/></svg>',wait:'<svg class="mk" viewBox="0 0 20 20" role="img" aria-label="ждём матча"><circle cx="10" cy="10" r="9"/></svg>'};
+function pCell(x,f,sure){if(!x)return '<div class="pf-p"></div>';const lv=liveRes(x),r=x.result||(lv&&lv.fin?lv.r:null);
+  const nt=[];if(lv&&!lv.fin)nt.push(lv.r==="hit"?'<i class="pos">заходит</i>':lv.r==="miss"?'<i class="neg">не заходит</i>':esc(lv.txt||"идёт"));if(x.cancelled)nt.push("снят до матча");else if(r==="void")nt.push("возврат");
+  if(ty(x)==="sure"&&x.p)nt.push(`модель ${pct(x.p)}, рынок ${pct(x.mkt)}`);if(x.changed)nt.push("уточнён вечером");
+  if(f==="express"){const sc=String(x.score||"").split(";");nt.push((x.legs||[]).map((l,i)=>`${RU[l.home]} ${/\d:\d/.test(sc[i]||"")?esc(scH(sc[i].trim())).replace(/ /g," "):"—"} ${RU[l.away]}`).join(", "))}
+  const ch=(f!=="vs"&&isVs(x)?'<span class="chp">против рынка</span>':"")+(sure?'<span class="chp b">уверенный фаворит</span>':"");
+  return `<div class="pf-p ${r||""}">${MK[r]||MK.wait}<span><b>${pickLabel(x)}</b>${x.odds?` <em>${f2(x.odds)}</em>`:""}${ch}${nt.length?`<small>${nt.join(", ")}</small>`:""}</span></div>`}
+function jNight(d,xs,f){const ms=new Map(),ex=[];for(const x of xs){if(ty(x)==="express"){ex.push(x);continue}const k=x.away+"-"+x.home;(ms.get(k)||ms.set(k,{a:x.away,h:x.home}).get(k))[ty(x)]=x}
+  const up=d===D.upcoming_date?new Map(todayGames().map(m=>[m.away+"-"+m.home,m])):new Map();const two=(f==="all"||f==="vs")&&xs.some(x=>ty(x)==="total"),fv=f==="all"||f==="vs"?"win":f;
+  const S=[...ms.entries()];if(up.size){const o=[...up.keys()];S.sort((a,b)=>o.indexOf(a[0])-o.indexOf(b[0]))}
+  const mid=(k,m)=>{const sc=(m.win||m.total||m.sure||{}).score;if(sc){const q=scH(sc).match(/^(\d+:\d+)\s*(.*)$/);return q?`<b>${q[1]}</b>${q[2]?`<small>${esc(q[2])}</small>`:""}`:esc(sc)}const L=LIVE[k];if(L&&L.state!=="pre")return `<b class="${L.state==="in"?"live":""}">${L.hs}:${L.as}</b>`;const g=up.get(k);return g?kt(g.start):"—"};
+  const rest=xs.some(x=>x.restored);
+  return `<div class="pf-l${two?" two":""}">${S.length?`<div class="pf-m h"><span>Матч</span><span>${f==="total"?"Голы":f==="sure"?"Фаворит":"Победа"}</span>${two?"<span>Голы</span>":""}</div>`:""}${S.map(([k,m])=>`<div class="pf-m"><div class="pf-g">${logo(m.h,30)}<b>${RU[m.h]}</b><span>${mid(k,m)}</span><b>${RU[m.a]}</b>${logo(m.a,30)}</div>${pCell(m[fv],f,SURE.has(d+k)&&fv==="win")}${two?pCell(m.total,f):""}</div>`).join("")}
+  ${ex.map(x=>`<div class="pf-m x"><div class="pf-g"><b>Уверенные исходы</b></div>${pCell(x,f)}</div>`).join("")}${rest?'<p class="note">Прогнозы этой ночи восстановлены по записи до матчей. Кэфов в ней не было, поэтому в прибыль они не входят.</p>':""}</div>`}
+/* какие ночи и месяцы человек раскрыл: живой счёт перерисовывает страницу и не должен их закрывать */
+const wd=(d,w)=>new Date(d+"T12:00:00Z").toLocaleDateString("ru-RU",{weekday:w,timeZone:"UTC"});
+const JOPEN={};let SURE=new Set();
+document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.jd;if(k)JOPEN[k]=e.target.open},true);
+function jDays(list,f){const by=new Map();for(const x of list)(by.get(x.date)||by.set(x.date,[]).get(x.date)).push(x);const days=[...by.keys()].sort().reverse();
+  const wait=days.filter(d=>d>=(D.upcoming_date||"9")&&by.get(d).some(x=>!x.result)).reverse(),done=days.filter(d=>!wait.includes(d));const op=(k,def)=>`data-jd="${k}"${(JOPEN[k]??def)?" open":""}`;
+  const pl=s=>s.no?`<i class="${cl(s.pl,1)}">${sg(s.pl,1)}</i>`:'<i class="m">—</i>';
+  let h=wait.map(d=>`<section class="sec">${hd(d===D.upcoming_date&&Object.values(LIVE).some(L=>L&&L.state!=="pre")?"Сейчас":"Ждут матча",esc(nightOf(d)))}${jNight(d,by.get(d),f)}</section>`).join("");
+  if(done.length){const mm=new Map();for(const d of done){const k=nextDay(d).slice(0,7);(mm.get(k)||mm.set(k,[]).get(k)).push(d)}
+    h+=`<section class="sec">${hd("Что сбылось","Нажми на ночь, чтобы увидеть матчи. Прибыль в единицах")}<div class="pf-j"><div class="pf-n h"><span>Ночь на</span><i>Угадано</i><i>Прибыль</i></div>${[...mm.entries()].map(([k,ds],i)=>{const s=jStat(ds.flatMap(d=>by.get(d)));
+      return `<details class="pf-mo" ${op(f+k,i===0)}><summary class="pf-n"><span>${MONTH[+k.slice(5)-1]}</span><i class="m">${s.h} из ${s.n}</i>${pl(s)}</summary>${ds.map((d,j)=>{const t=jStat(by.get(d)),nx=nextDay(d);return `<details class="pf-da" ${op(f+d,i===0&&j===0)}><summary class="pf-n"><span>${dmLong(nx)}<small class="wd">${wd(nx,"long")}</small><small class="ws">${wd(nx,"short")}</small></span><i class="m">${t.h} из ${t.n}</i>${pl(t)}</summary>${jNight(d,by.get(d),f)}</details>`}).join("")}</details>`}).join("")}</div></section>`}
+  return h}
+function vPicks(){const all=jAll();SURE=new Set(all.filter(x=>ty(x)==="sure"&&!x.cancelled).map(x=>x.date+x.away+"-"+x.home));const list=all.filter(x=>inJ(x,JF)),s=jStat(list);
+  const ch=all.filter(x=>x.changed&&jEnd(x)&&ty(x)!=="express");const no=s.n-s.no,rl=pfRule[JF];
+  return `<div class="page pf"><section class="sec">${hd("Прогнозы","Что прогнозировали и что вышло",more_("power","Сила команд"),"h1")}
+   <div class="tabs">${JT.map(([k,l])=>`<button data-jf="${k}" aria-pressed="${JF===k}">${l}</button>`).join("")}</div>
+   ${s.n?`<div class="pf-k"><div><b>${roiS(s)}</b><small>условная доходность</small></div><div><b>${accS(s)}</b><small>точность</small></div><div><b>${s.h}</b><small>угадано из ${s.n}</small></div></div>
+   <div class="pf-2">${JF==="all"?pfKinds(all):pfMonths(list)}${rl?`<div class="pf-t"><h3>${rl[0]}</h3><p>${rl[1]}</p></div>`:pfVs(all,JF)}</div>`:""}</section>
+   ${list.length?jDays(list,JF):'<p class="empty">Прогнозов этого вида пока нет.</p>'}
+   <section class="sec pf-h"><h3>Как считаем</h3><p>Прогноз фиксируется до начала матча и задним числом не меняется. Доходность и прибыль условные: сколько вышло бы, если на каждый прогноз шла одна и та же единица по кэфу линии-ориентира.${no>0?` ${plural(no,"прогноз","прогноза","прогнозов")} без записанного кэфа в неё не ${no%10===1&&no%100!==11?"входит":"входят"}.`:""}</p><p>Победа считается с овертаймом и буллитами, голы с овертаймом.</p>${ch.length?`<p>Вечером, когда известны вратари, травмы и поздняя линия, прогноз менялся ${plural(ch.length,"раз","раза","раз")}. Вечерний вариант сбылся ${plural(ch.filter(x=>x.result==="hit").length,"раз","раза","раз")}, утренний сбылся бы ${plural(ch.filter(x=>amRes(x)==="hit").length,"раз","раза","раз")}.</p>`:""}</section></div>`}
 /* ===================== остальные разделы ===================== */
 const back=()=>`<button class="back" data-go="more">Все разделы</button>`;
 const MORE2=[["table","Таблица","дивизионы, конференции, плей-офф"],["picks","Прогнозы","журнал и точность модели"],["power","Сила команд","индекс модели по всем клубам"],["lead","Лидеры","очки, голы, вратари, форма"],["teams","Команды","составы, звенья, история"],["rus","Россияне","все наши в НХЛ"],["inj","Травмы","кто пропускает матчи"]];
