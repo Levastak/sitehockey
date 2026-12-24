@@ -26,7 +26,7 @@ def main():
     cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
     out = []
     for x in q:
-        t = str(x.get("ready") or x.get("written") or "")
+        t = min(filter(None, (str(x.get("ready") or ""), str(x.get("written") or ""))), default="")   # ready бывает в будущем: это очередь канала
         if not x.get("text") or not x.get("title") or t < cut:
             continue
         txt = f"{x['title']} {x['text']}"

@@ -129,7 +129,7 @@ function posterSec(){const mo=D.motd;if(!mo)return"";const m=(D.upcoming||[]).fi
     <div class="stars">${pl(m.away,"a")}${pl(m.home,"h")}</div>
     ${mo.text?`<p>${esc(mo.text)}</p>`:""}</div></section>`}
 function todaySec(){const u=todayGames();if(!u.length)return noGames();const mo=D.motd?u.find(x=>x.away===D.motd.away&&x.home===D.motd.home):null;
-  return `<section class="sec"><div class="hd"><h2>Сегодня<small>${esc(dLong(D.upcoming_date))}, время МСК</small></h2><button class="lnk" data-go="games">Все матчи</button></div>
+  return `<section class="sec"><div class="hd"><h2>${dayWord()}<small>${esc(dLong(D.upcoming_date))}, время МСК</small></h2><button class="lnk" data-go="games">Все матчи</button></div>
     <div class="box">${u.map(m=>gRow(m,{nav:true,mo:m===mo&&false})).join("")}</div>${confLine()}</section>`}
 function nightSec(){const d=lastDate();if(!d)return"";/* пока идёт игровой день, его финалы уже видны в «Сегодня» — блок «Ночь» не дублируем */if(D.upcoming_date&&d>=D.upcoming_date)return"";const gs=A.games.filter(g=>g.date===d);
   return `<section class="sec"><div class="hd"><h2>Ночь<small>${esc(dLong(d))}</small></h2><button class="lnk" data-go="results">Итоги и протоколы</button></div>
@@ -233,7 +233,25 @@ function numberDay(){const n=(D.daily||{}).number;const f=EDGE&&(EDGE.findings||
   return `<section class="sec"><div class="hd"><h2>Цифра дня<small>трекинг НХЛ EDGE${x.date?` · матчи по ${esc(dShort(x.date))}`:""}</small></h2></div><div class="box numd">
    <div class="nv"><b>${esc(x.big)}${x.unit?`<i>${esc(x.unit)}</i>`:""}</b>${x.sub?`<small>${esc(x.sub)}</small>`:""}</div>
    <div class="nt"><div class="nh">${pic}<span><h3>${esc(x.head||"Цифра дня")}</h3>${pl?`<span class="nm3">${plink(pl,tm)}${tm?` · ${esc(FULL[tm]||tm)}`:""}</span>`:tm?`<button class="plink" data-team="${tm}">${esc(FULL[tm]||tm)}</button>`:""}</span></div><p>${esc(x.text||"")}</p></div></div></section>`}
-function vHome(){return `${staleBanner()}<div class="home"><div class="col">${posterSec()}${todaySec()}${nightSec()}${heroesSec()}${numberDay()}${newsSec()}</div><aside class="col">${accW()}${standW()}${leadersW()}</aside></div>`}
+/* пауза: до ближайшего матча больше 30 часов и сейчас ничего не идёт. Новости и цифры сезона поднимаются наверх */
+function nextStart(){const u=todayGames();return u.length&&u.every(m=>state(m.start)==="pre")?u[0].start:null}
+function onPause(){const s=nextStart();return !!s&&new Date(s)-Date.now()>30*36e5}
+function dayWord(){const s=nextStart();if(!s)return"Сегодня";const n=Math.round((Date.parse(D.upcoming_date)-Date.parse(nhlDate(Date.now())))/864e5);return n<=0?"Сегодня":n===1?"Завтра":"Ближайшие матчи"}
+const PTABS=[["scorers","Бомбардиры"],["russians","Россияне"],["rookies","Новички"],["goalies","Вратари"],["snipers","Снайперы"],["defense","Защитники"]];
+function pauseRows(k){const all=leaderRows("points",9999),rus=new Set((D.russians||[]).map(x=>x.name)),rk=new Set((D.pause||{}).rookies||[]);
+  if(k==="russians")return all.filter(s=>rus.has(s.name)).slice(0,10);
+  if(k==="rookies")return all.filter(s=>rk.has(s.name)).slice(0,10);
+  if(k==="defense")return all.filter(s=>s.pos==="D").slice(0,10);
+  if(k==="snipers")return leaderRows("goals",10);
+  if(k==="goalies"){const mx=Math.max(0,...(D.goalies||[]).map(g=>g.gp));return leaderRows("gk",999).filter(g=>g.gp>=Math.floor(mx/2)).slice(0,10)}
+  return all.slice(0,10)}
+function pauseSec(){const s=nextStart(),u=todayGames();const tabs=PTABS.filter(([k])=>pauseRows(k).length>=5);if(!tabs.length)return"";
+  const k=tabs.some(t=>t[0]===PAUSE_TAB)?PAUSE_TAB:tabs[0][0],P=D.pause||{},txt=P.rd===D.results_date?(P.texts||{})[k]:"";
+  const day=new Date(s).toLocaleDateString("ru-RU",{timeZone:"Europe/Moscow",weekday:"long",day:"numeric",month:"long"});
+  return `<section class="sec"><div class="hd"><h2>Пауза в НХЛ<small>первый матч: ${esc(day)}, ${kt(s)} МСК</small></h2><button class="lnk" data-go="games">${plural(u.length,"матч","матча","матчей")}</button></div>
+   <div class="box"><div class="pills wg-pills psp">${tabs.map(([t,l])=>`<button data-ptab="${t}" aria-pressed="${t===k}">${l}</button>`).join("")}</div>${txt?`<p class="txt pst">${esc(txt)}</p>`:""}<div class="psl">${pauseRows(k).map((r,i)=>lrow(r,i,r.v,`${EN[r.team]} · ${r.sub}`)).join("")}</div></div></section>`}
+function vHome(){if(onPause())return `${staleBanner()}<div class="home"><div class="col">${pauseSec()}${newsSec()}${posterSec()}${todaySec()}${nightSec()}${heroesSec()}${numberDay()}</div><aside class="col">${accW()}${standW()}${leadersW()}</aside></div>`;
+  return `${staleBanner()}<div class="home"><div class="col">${posterSec()}${todaySec()}${nightSec()}${heroesSec()}${numberDay()}${newsSec()}</div><aside class="col">${accW()}${standW()}${leadersW()}</aside></div>`}
 
 /* ===================== итоги ===================== */
 /* голы: время · клуб · автор (ассистенты ниже) · счёт после гола */
@@ -511,6 +529,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,a,[data-t
   if(ds.jf){JF=ds.jf;render();return}
   if(ds.rconf){RAIL_CONF=ds.rconf;render();return}
   if(ds.rlead){RAIL_LEAD=ds.rlead;render();return}
+  if(ds.ptab){PAUSE_TAB=ds.ptab;render();return}
   if(ds.hot){HOT_MODE=ds.hot;render();return}
   if(ds.team){teamSheet(ds.team);return}
   if(ds.player){playerSheet(ds.player,ds.pteam);return}

@@ -81,6 +81,15 @@ def gap(D):
     return (dt.date.fromisoformat(rd) + dt.timedelta(days=1), n) if n >= 2 else None
 
 
+def to_site(D):
+    """Новички и подводки для блока паузы на главной: data.pause."""
+    s = max((str(u["id"])[:4] for u in D.get("week") or D.get("upcoming") or []), default="")
+    if not s:
+        return
+    own = load(f"{ROOT}/tg/pause.json", {})
+    D["pause"] = dict(rookies=[x["name"] for x in rookies(D, int(s) * 10000 + int(s) + 1)], rd=own.get("rd"), texts=own.get("texts") or {})
+
+
 def posts(D, N, tz, url, now, h):
     """h — помощники tg.py: e, T, plural, ru_date, head_path."""
     g = gap(D)
@@ -148,3 +157,13 @@ def posts(D, N, tz, url, now, h):
         txt = f"<b>{e(head_)}</b>\n\n{e(own.get(name) or body)}\n\n👉 <b><a href=\"{url}#{tab}\">{link}</a></b>"
         out.append(dict(key=f"pause:{rd}:{name}", due=due, expires=min(due + dt.timedelta(hours=11), start), text=txt, specs=[spec], hot=name == "break"))
     return out
+
+
+if __name__ == "__main__":      # дневная задача: перенести подводки из tg/pause.json на сайт
+    p = f"{ROOT}/site/data.json"
+    data = load(p, {})
+    if data:
+        to_site(data)
+        with open(p, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+        print("пауза на сайте:", len(data["pause"]["rookies"]), "новичков, подводок", len(data["pause"]["texts"]))

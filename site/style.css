@@ -633,3 +633,9 @@ table.st tbody tr:hover td{background:var(--soft);cursor:pointer}
 .numd .nm3{font-size:var(--fs-s);color:var(--mute)}
 .numd .nt p{font-size:var(--fs-s);color:var(--ink2);line-height:1.5}
 @media (max-width:520px){.numd{grid-template-columns:1fr}.numd .nv{max-width:none;flex-direction:row;align-items:baseline;gap:10px;flex-wrap:wrap}}
+/* блок паузы на главной */
+.psp{padding:14px 16px 10px}.pst{padding:0 16px 14px}
+@media (min-width:640px){.psl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column}.psl .lr:nth-child(n+6){border-left:1px solid var(--line)}}
+/* шапка не шире экрана на небольших ноутбуках */
+@media (min-width:1000px) and (max-width:1359px){.top .upd{display:none}.top .sbtn{min-width:0;flex:0 1 auto}}
+@media (min-width:1000px) and (max-width:1139px){.top .sbtn span,.top .sbtn kbd{display:none}}

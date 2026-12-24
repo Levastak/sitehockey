@@ -36,7 +36,7 @@ const MORE=[["teams","Команды","составы, звенья, кален�
 
 /* ---------- состояние ---------- */
 let D=null,A={games:[]},M={games:[],horizon:[],teams:{}},ST=[],RUN={},BOX=null,EDGE=null,NL=[];
-let VIEW="home",RES_DATE=null,TBL_MODE="div",JF="all",HERO_TAB="stars",RAIL_CONF="Восток",RAIL_LEAD="points",HOT_MODE="hot";
+let VIEW="home",RES_DATE=null,TBL_MODE="div",JF="all",HERO_TAB="stars",RAIL_CONF="Восток",RAIL_LEAD="points",PAUSE_TAB="scorers",HOT_MODE="hot";
 const OPEN=new Set();
 const $=s=>document.querySelector(s);
 

@@ -805,6 +805,11 @@ def am():
     grade_journal(data.get("journal", []), archive)
     data["generated"] = iso()
     data["fetch"] = dict(mode="am", t=iso(), ok=LOG["ok"], fail=LOG["fail"])
+    try:
+        import pause
+        pause.to_site(data)
+    except Exception as ex:
+        LOG["fail"].append(f"новички: {ex!r}"[:200])
     data["tot_level"] = tot_level(archive)
     danger_run(data, archive)
     save(f"{SITE}/archive.json", archive)
