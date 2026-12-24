@@ -246,10 +246,11 @@ function freshness(){if(!D||!D.generated)return {txt:"",old:false};const g=new D
 
 /* ---------- лёд ----------
    Прогноз — шайба на площадке: хозяева слева, гости справа. Чем выше шанс команды, тем дальше шайба в чужой зоне.
-   Кольцо — где шайбу видит рынок. Разметка в пропорциях НХЛ: 200 × 85 футов, углы 28, линии ворот в 11 футах от борта, синие в 75. */
+   Разметка в пропорциях НХЛ: 200 × 85 футов, углы 28, линии ворот в 11 футах от борта, синие в 75. */
 const clampP=v=>Math.max(4,Math.min(96,v*100));
-function iceBar(h,a,ph,mk,cls=""){if(ph==null)return"";const [cH,cA]=icePair(h,a);
-  return `<span class="ice ${cls} ${ph>=.5?"lh":"la"}" style="--p:${clampP(ph).toFixed(1)}%;--h:${cH};--a:${cA}" role="img" aria-label="Модель: ${EN[h]} ${pp2(ph)[0]}, ${EN[a]} ${pp2(ph)[1]}${mk!=null?`. Рынок: ${EN[h]} ${pct(mk)}`:""}"><i class="z"></i><i class="ln"></i>${mk!=null?`<i class="mk" style="left:${clampP(mk).toFixed(1)}%"></i>`:""}<i class="pk"></i></span>`}
+/* линия шансов: закрашена сторона фаворита, длина равна его проценту */
+function iceBar(h,a,ph,mk){if(ph==null)return"";const [cH,cA]=isDark()?tpair(h,a):icePair(h,a),H=ph>=.5,[x,y]=pp2(ph);
+  return `<span class="wl" style="--p:${(ph*100).toFixed(1)}%;--c:${H?cH:cA}" role="img" aria-label="${EN[h]} ${x}, ${EN[a]} ${y}"><i class="${H?"f":""}"></i><i class="${H?"":"f"}"></i></span>`}
 const RINK_LINES=(()=>{const c=(x,y,r,k="r")=>`<circle class="${k}" cx="${x}" cy="${y}" r="${r}"/>`,dot=(x,y)=>`<circle class="rf" cx="${x}" cy="${y}" r="1"/>`;
   const hash=(x,y)=>[[-6,-2.6,-2,-2.6],[-6,2.6,-2,2.6],[2,-2.6,6,-2.6],[2,2.6,6,2.6]].map(([a,b,d,e])=>`M${x+a} ${y+b*.6}H${x+d}`).join("")+[[-1.2,-15],[1.2,-15],[-1.2,15],[1.2,15]].map(([dx,dy])=>`M${x+dx*1.6} ${y+dy}v${dy>0?2:-2}`).join("");
   return `<path class="r" d="M11 5.4V79.6M189 5.4V79.6"/><path class="b" d="M75 0V85M125 0V85"/><path class="rc" d="M100 0V85"/><path class="rd" d="M100 0V85"/>
