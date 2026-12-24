@@ -1,13 +1,8 @@
 {
- "t": "2026-12-24T19:39:16Z",
+ "t": "2026-12-24T21:14:07Z",
  "mode": "batch",
- "ok": [
-  "лента: 162 историй, новых 5; Sportsnet 43, NHL.com 34, Daily Faceoff 26, ProHockeyRumors 21, The Hockey News 14, RMNB 10, nhl.com 3, sports.yahoo.com 2",
-  "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick"
- ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "ok": [],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-23",
@@ -77,7 +72,7 @@
   {
    "key": "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick",
    "due": "24.12 18:11",
-   "done": false
+   "done": true
   },
   {
    "key": "pause:2026-12-22:scorers",
