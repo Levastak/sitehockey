@@ -433,7 +433,9 @@
   "video:2026-12-22:late_equalizer:6410072757112": "2026-12-23T17:32:00Z",
   "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": "2026-12-23T19:41:44Z",
   "pause:2026-12-22:break": "2026-12-24T10:04:31Z",
-  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": "2026-12-24T10:04:31Z"
+  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": "2026-12-24T10:04:31Z",
+  "number:2026-12-23": "2026-12-24T14:46:13Z",
+  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": "2026-12-24T14:46:13Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": [
@@ -1737,9 +1739,15 @@
   ],
   "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": [
    1102
+  ],
+  "number:2026-12-23": [
+   1103
+  ],
+  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": [
+   1104
   ]
  },
- "last_post": "2026-12-24T10:05:17.688896+00:00",
+ "last_post": "2026-12-24T14:46:42.651670+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1761,10 +1769,6 @@
   "fetch_fail:2026-12-18T11:40:17Z": "2026-12-18"
  },
  "num_hist": [
-  [
-   "bursts",
-   "EDM"
-  ],
   [
    "goalie_hd",
    "OTT"
@@ -1788,6 +1792,10 @@
   [
    "pressure_no_goals",
    "TBL"
+  ],
+  [
+   "goals_no_shots",
+   "EDM"
   ]
  ],
  "video_clips": {

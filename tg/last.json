@@ -1,39 +1,24 @@
 {
- "t": "2026-12-24T10:04:31Z",
+ "t": "2026-12-24T14:46:13Z",
  "mode": "batch",
  "ok": [
-  "лента: 204 историй, новых 14; NHL.com 51, Sportsnet 50, Daily Faceoff 32, ProHockeyRumors 24, The Hockey News 16, RMNB 9, ESPN 4, nhl.com 3",
-  "pause:2026-12-22:break",
-  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover"
+  "лента: 194 историй, новых 3; Sportsnet 51, NHL.com 50, Daily Faceoff 30, ProHockeyRumors 23, The Hockey News 15, RMNB 9, nhl.com 3, ESPN 3",
+  "number:2026-12-23",
+  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
  ],
  "plan": [
   {
-   "key": "am:2026-12-22",
-   "due": "23.12 09:45",
-   "done": true
+   "key": "number:2026-12-23",
+   "due": "24.12 12:00",
+   "done": false
   },
   {
-   "key": "stars:2026-12-22",
-   "due": "23.12 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-22",
-   "due": "23.12 11:30",
-   "done": true
-  },
-  {
-   "key": "number:2026-12-22",
-   "due": "23.12 12:00",
-   "done": true
-  },
-  {
-   "key": "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames",
-   "due": "23.12 13:30",
-   "done": true
+   "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
+   "due": "24.12 13:30",
+   "done": false
   },
   {
    "key": "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?",
@@ -66,21 +51,6 @@
    "done": false
   },
   {
-   "key": "video:2026-12-22:hattrick:6410067586112",
-   "due": "23.12 11:00",
-   "done": true
-  },
-  {
-   "key": "video:2026-12-22:ot_winner:6410072135112",
-   "due": "23.12 14:30",
-   "done": true
-  },
-  {
-   "key": "video:2026-12-22:late_equalizer:6410072757112",
-   "due": "23.12 17:30",
-   "done": true
-  },
-  {
    "key": "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise",
    "due": "23.12 11:55",
    "done": true
@@ -93,7 +63,7 @@
   {
    "key": "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover",
    "due": "24.12 13:03",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint",
@@ -103,16 +73,6 @@
   {
    "key": "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes",
    "due": "24.12 14:43",
-   "done": false
-  },
-  {
-   "key": "pause:2026-12-22:break",
-   "due": "24.12 10:00",
-   "done": false
-  },
-  {
-   "key": "pause:2026-12-22:scorers",
-   "due": "24.12 16:00",
    "done": false
   }
  ]
