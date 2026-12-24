@@ -1,21 +1,5 @@
 {
  "posted": {
-  "result:2026020375": "2026-11-23T03:12:57Z",
-  "result:2026020377": "2026-11-23T04:03:06Z",
-  "am:2026-11-22": "2026-11-23T08:34:02Z",
-  "stars:2026-11-22": "2026-11-23T09:04:08Z",
-  "rus:2026-11-22": "2026-11-23T09:34:14Z",
-  "number:2026-11-22": "2026-11-23T10:04:45Z",
-  "feed:nhl:dylan-larkin-traded-to-montreal-canadiens-from-detroit-red-wings": "2026-11-23T15:54:56Z",
-  "video:2026-11-22:russian_goal:6408740433112": "2026-11-23T16:15:53Z",
-  "modelweek:2026-11-22": "2026-11-23T16:45:59Z",
-  "video:2026-11-22:russian_goal:6408744061112": "2026-11-23T17:16:06Z",
-  "gl:2026-11-23:0": "2026-11-23T17:46:13Z",
-  "gl:2026-11-23:1": "2026-11-23T18:16:20Z",
-  "vsm:2026-11-23": "2026-11-23T18:46:23Z",
-  "game:2026-11-23:2026020382": "2026-11-23T19:11:37Z",
-  "final:2026-11-23": "2026-11-23T23:23:23Z",
-  "feed:nhl:nhl-status-report-news-and-notes-november-23-2026": "2026-11-23T23:47:30Z",
   "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": "2026-11-24T01:07:43Z",
   "feed:prohockeyrumors:2026-11-mammoth-to-activate-dylan-guenther-place-artem-duda-on-ir-html": "2026-11-24T02:27:58Z",
   "result:2026020382": "2026-11-24T03:18:04Z",
@@ -447,57 +431,11 @@
   "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?": "2026-12-23T15:56:03Z",
   "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026": "2026-12-23T17:32:00Z",
   "video:2026-12-22:late_equalizer:6410072757112": "2026-12-23T17:32:00Z",
-  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": "2026-12-23T19:41:44Z"
+  "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": "2026-12-23T19:41:44Z",
+  "pause:2026-12-22:break": "2026-12-24T10:04:31Z",
+  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": "2026-12-24T10:04:31Z"
  },
  "messages": {
-  "result:2026020375": [
-   653
-  ],
-  "result:2026020377": [
-   654
-  ],
-  "am:2026-11-22": [
-   655
-  ],
-  "stars:2026-11-22": [
-   656
-  ],
-  "rus:2026-11-22": [
-   657
-  ],
-  "number:2026-11-22": [
-   658
-  ],
-  "feed:nhl:dylan-larkin-traded-to-montreal-canadiens-from-detroit-red-wings": [
-   659
-  ],
-  "video:2026-11-22:russian_goal:6408740433112": [
-   660
-  ],
-  "modelweek:2026-11-22": [
-   661
-  ],
-  "video:2026-11-22:russian_goal:6408744061112": [
-   662
-  ],
-  "gl:2026-11-23:0": [
-   663
-  ],
-  "gl:2026-11-23:1": [
-   664
-  ],
-  "vsm:2026-11-23": [
-   665
-  ],
-  "game:2026-11-23:2026020382": [
-   666
-  ],
-  "final:2026-11-23": [
-   667
-  ],
-  "feed:nhl:nhl-status-report-news-and-notes-november-23-2026": [
-   668
-  ],
   "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": [
    669
   ],
@@ -1793,9 +1731,15 @@
   ],
   "news:https://www.dailyfaceoff.com/news/jason-robertson-dallas-stars-lower-body-injury-nhl-news-calgary-flames": [
    1100
+  ],
+  "pause:2026-12-22:break": [
+   1101
+  ],
+  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": [
+   1102
   ]
  },
- "last_post": "2026-12-23T19:41:54.998278+00:00",
+ "last_post": "2026-12-24T10:05:17.688896+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1847,14 +1791,6 @@
   ]
  ],
  "video_clips": {
-  "6408749005112": "2026-11-23T03:12:57Z",
-  "6408749130112": "2026-11-23T03:12:57Z",
-  "6408749631112": "2026-11-23T03:12:57Z",
-  "6408748507112": "2026-11-23T04:03:06Z",
-  "6408750228112": "2026-11-23T04:03:06Z",
-  "6408750134112": "2026-11-23T04:03:06Z",
-  "6408740433112": "2026-11-23T16:15:53Z",
-  "6408744061112": "2026-11-23T17:16:06Z",
   "6408791393112": "2026-11-24T09:35:39Z",
   "6408791798112": "2026-11-24T09:35:39Z",
   "6408796538112": "2026-11-24T09:35:39Z",

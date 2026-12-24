@@ -1,8 +1,10 @@
 {
- "t": "2026-12-23T22:36:25Z",
+ "t": "2026-12-24T10:04:31Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 11; Sportsnet 69, NHL.com 61, Daily Faceoff 30, ProHockeyRumors 27, The Hockey News 17, RMNB 12, ESPN 9, nhl.com 3"
+  "лента: 204 историй, новых 14; NHL.com 51, Sportsnet 50, Daily Faceoff 32, ProHockeyRumors 24, The Hockey News 16, RMNB 9, ESPN 4, nhl.com 3",
+  "pause:2026-12-22:break",
+  "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
@@ -87,6 +89,31 @@
    "key": "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
    "due": "23.12 12:35",
    "done": true
+  },
+  {
+   "key": "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover",
+   "due": "24.12 13:03",
+   "done": false
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint",
+   "due": "24.12 13:23",
+   "done": false
+  },
+  {
+   "key": "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes",
+   "due": "24.12 14:43",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:break",
+   "due": "24.12 10:00",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:scorers",
+   "due": "24.12 16:00",
+   "done": false
   }
  ]
 }
