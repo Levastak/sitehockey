@@ -1,6 +1,6 @@
 /* NHL-STATS.RU — ядро: справочники, данные, утилиты, общие компоненты */
 "use strict";
-const DATA="./";
+const DATA=window.NS_DATA||"./",ASSETS=window.NS_ASSETS||"";
 /* названия: EN — интерфейс (английский), RU — прогнозы и тексты */
 const AB={"ANA": "АНА", "BOS": "БОС", "BUF": "БАФ", "CGY": "КАЛ", "CAR": "КАР", "CHI": "ЧИК", "COL": "КОЛ", "CBJ": "КЛМ", "DAL": "ДАЛ", "DET": "ДЕТ", "EDM": "ЭДМ", "FLA": "ФЛА", "LAK": "ЛАК", "MIN": "МИН", "MTL": "МОН", "NSH": "НЭШ", "NJD": "НДЖ", "NYI": "АЙЛ", "NYR": "РЕЙ", "OTT": "ОТТ", "PHI": "ФИЛ", "PIT": "ПИТ", "SJS": "САН", "SEA": "СИЭ", "STL": "СЕН", "TBL": "ТАМ", "TOR": "ТОР", "UTA": "ЮТА", "VAN": "ВАН", "VGK": "ВЕГ", "WSH": "ВАШ", "WPG": "ВИН"};
 const RU={ANA:"Анахайм",BOS:"Бостон",BUF:"Баффало",CGY:"Калгари",CAR:"Каролина",CHI:"Чикаго",COL:"Колорадо",CBJ:"Коламбус",DAL:"Даллас",DET:"Детройт",EDM:"Эдмонтон",FLA:"Флорида",LAK:"Лос-Анджелес",MIN:"Миннесота",MTL:"Монреаль",NSH:"Нэшвилл",NJD:"Нью-Джерси",NYI:"Айлендерс",NYR:"Рейнджерс",OTT:"Оттава",PHI:"Филадельфия",PIT:"Питтсбург",SJS:"Сан-Хосе",SEA:"Сиэтл",STL:"Сент-Луис",TBL:"Тампа",TOR:"Торонто",UTA:"Юта",VAN:"Ванкувер",VGK:"Вегас",WSH:"Вашингтон",WPG:"Виннипег"};
@@ -48,6 +48,13 @@ function tcol(a){const c=COLORS[a]||["#556070","#8892A0"];const ok=x=>{const l=l
 function tdeep(a){const c=COLORS[a]||["#2A2E35","#3A3F48"];return lum(c[0])<.5?c[0]:lum(c[1])<.5?c[1]:shade(c[0],.55)}
 function cdist(x,y){const p=h=>{const n=parseInt(String(h).slice(1),16);return [n>>16&255,n>>8&255,n&255]};const [a,b]=[p(x),p(y)];return Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])}
 /* цвета двух команд, которые не сливаются: при похожих хозяева берут второй цвет клуба */
+/* цвета клубов на льду: лёд светлый в обеих темах, поэтому тёмно-синие клубы остаются своими, а не голубыми */
+const ICEC={LAK:"#3B444C",PIT:"#FCB514",EDM:"#FF4C00",FLA:"#C8102E",SEA:"#2F6F7E",MIN:"#154734",NJD:"#CE1126",PHI:"#F74902",VAN:"#00843D",VGK:"#B4975A"};
+function icePair(h,a){const f=t=>ICEC[t]||(COLORS[t]||["#5A6B80"])[0],alt=t=>(COLORS[t]||[]).filter(x=>x!==f(t)&&lum(x)<.7);const H=f(h),A=f(a);if(cdist(H,A)>=110)return[H,A];
+  for(const x of alt(a))if(cdist(H,x)>=110)return[H,x];for(const x of alt(h))if(cdist(x,A)>=110)return[x,A];return[H,lum(H)>.18?"#3B444C":"#8E9BAA"]}
+/* короткие предлоги не остаются в конце строки */
+function nb(s){return String(s??"").replace(/(^|[\s«(])([А-Яа-яёЁ]{1,2}) (?=\S)/g,"$1$2\u00A0").replace(/(^|[\s«(])([А-Яа-яёЁ]{1,2}) (?=\S)/g,"$1$2\u00A0").replace(/ — /g,"\u00A0— ").replace(/([Ии]з)-(за|под)/g,"$1\u2060-\u2060$2").replace(/(\d) (?=[а-яё])/g,"$1\u00A0")}
+const T=s=>esc(nb(s));
 function tpair(a,h){const ca=tcol(a);let ch=tcol(h);if(cdist(ca,ch)<90){const alt=(COLORS[h]||[])[1];const ok=alt&&lum(alt)>.05&&lum(alt)<.85&&cdist(ca,alt)>=90;ch=ok?alt:"#9AA3AE"}return [ca,ch]}
 function pair(a,b){let x=tdeep(a),y=tdeep(b);if(Math.abs(lum(x)-lum(y))<.012&&x.toLowerCase()===y.toLowerCase())y=shade(y,.6);return [x,y]}
 const dc=x=>x==null?"":String(x).replace(".",",");
@@ -68,14 +75,22 @@ const endTag=e=>e==="OT"?"ОТ":e==="SO"?"Б":"";
 const endLong=e=>e==="OT"?"овертайм":e==="SO"?"буллиты":"";
 const sideTeam=(m,s)=>s==="home"?m.home:m.away;
 
+/* ---------- тема: «Лёд» (светлая) и «Арена» (тёмная); по умолчанию как в системе ---------- */
+let THEME=null;try{THEME=localStorage.getItem("ns-theme")}catch(e){}
+const sysDark=()=>!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);
+const isDark=()=>THEME?THEME==="dark":sysDark();
+function applyTheme(){const r=document.documentElement;if(r)r.dataset.theme=isDark()?"dark":"light"}
+function flipTheme(){THEME=isDark()?"light":"dark";try{localStorage.setItem("ns-theme",THEME)}catch(e){}applyTheme();const y=window.scrollY;render();window.scrollTo(0,y)}
+applyTheme();
+
 /* ---------- логотипы и фото ---------- */
-const LG="assets/logos/nhl/svg/",MG="assets/mugs/nhl/";
+const LG=ASSETS+"assets/logos/nhl/svg/",MG=ASSETS+"assets/mugs/nhl/";
 let LOGO={};
-function logoUrl(a,dark){let u=(LOGO[a]||`${LG}${a}_light.svg`).replace(/^https:\/\/assets\.nhle\.com\//,"assets/");if(dark)u=u.replace(/_light\.svg$/,"_dark.svg");return u}
-function puck(a){const c=COLORS[a]||["#556070","#8892A0"];const fg=lum(c[0])>.45?"#10131A":"#FFFFFF";return `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="${c[0]}"/><circle cx="20" cy="20" r="16" fill="none" stroke="${c[1]}" stroke-width="1.6"/><text x="20" y="24.5" text-anchor="middle" font-family="Arial Narrow,Arial,sans-serif" font-weight="700" font-size="12" fill="${fg}">${esc(AB[a]||a)}</text></svg>`}
+function logoUrl(a,dark){let u=(LOGO[a]||`${LG}${a}_light.svg`).replace(/^https:\/\/assets\.nhle\.com\//,ASSETS+"assets/");if(dark)u=u.replace(/_light\.svg$/,"_dark.svg");return u}
+function puck(a){const c=COLORS[a]||["#556070","#8892A0"];const fg=lum(c[0])>.45?"#10131A":"#FFFFFF";return `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="${c[0]}"/><circle cx="20" cy="20" r="16" fill="none" stroke="${c[1]}" stroke-width="1.6"/><text x="20" y="24.5" text-anchor="middle" font-family="Piazzolla,Georgia,serif" font-weight="700" font-size="12" fill="${fg}">${esc(AB[a]||a)}</text></svg>`}
 window._lgf=function(img){const s=img.closest(".lg");if(s)s.innerHTML=puck(s.dataset.a)};
 function logo(a,s=28){if(!COLORS[a])return `<span class="lg" style="--s:${s}px">${puck(a)}</span>`;
-  return `<span class="lg" data-a="${a}" style="--s:${typeof s==="number"?s+"px":s}" aria-hidden="true"><picture><source srcset="${logoUrl(a,true)}" media="(prefers-color-scheme: dark)"><img src="${logoUrl(a)}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></picture></span>`}
+  return `<span class="lg" data-a="${a}" style="--s:${typeof s==="number"?s+"px":s}" aria-hidden="true"><img src="${logoUrl(a,isDark())}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></span>`}
 /* логотип для всегда-тёмных зон (лента, матч дня): прозрачный, тёмная версия */
 function badge(a,s=36){if(!COLORS[a])return logo(a,s);return `<span class="lg lgd" data-a="${a}" style="--s:${s}px" aria-hidden="true"><img src="${logoUrl(a,true)}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></span>`}
 function initials(n){return String(n||"").split(/\s+/).map(w=>w[0]||"").join("").slice(0,2).toUpperCase()}
@@ -171,7 +186,7 @@ function srcOf(p){return (D.upcoming||[]).find(x=>x.away===p.away&&x.home===p.ho
 function mGames(){const seen=new Set();return [...(M.games||[]),...(M.horizon||[])].map(p=>{const m=srcOf(p);return {p,m,start:p.start||m.start}}).filter(({p,start})=>{const k=p.id||p.away+p.home+p.date;if(seen.has(k)||!start)return false;seen.add(k);return state(start)==="pre"}).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0)}
 function essayOf(p){const g=((D.model_tab||{}).games||{})[p.id];if(g)return Array.isArray(g)?g:String(g).split(/\n\n+/);return []}
 function modelWhy(m,p){const out=[];const ra=p.rating_away,rh=p.rating_home;const nm=x=>String(x||"").split("(")[0].trim();
-  if(ra&&rh)out.push(`Сила по матчам сезона с поправкой на прошлый: ${RU[m.away]} — атака ${Math.round(ra.att*100)}, оборона ${Math.round(100/ra.dfn)}; ${RU[m.home]} — атака ${Math.round(rh.att*100)}, оборона ${Math.round(100/rh.dfn)}. 100 — средний уровень лиги.`);
+  if(ra&&rh)out.push(`Сила по матчам сезона с поправкой на прошлый: ${RU[m.home]} — атака ${Math.round(rh.att*100)}, оборона ${Math.round(100/rh.dfn)}; ${RU[m.away]} — атака ${Math.round(ra.att*100)}, оборона ${Math.round(100/ra.dfn)}. 100 — средний уровень лиги.`);
   if(M.league&&M.league.home_adv!=null)out.push(`Своя площадка: в этом сезоне хозяева забивают в среднем на ${Math.round(M.league.home_adv*100)}% больше гостей.`);
   for(const [t,g,o] of [[m.away,p.goalie_away,m.home],[m.home,p.goalie_home,m.away]]){
     if(!g||!g.factor||Math.abs(g.factor-1)<.02)continue;
@@ -192,7 +207,9 @@ function pickLabel(j){const t=j.type||"win";
   if(t==="total")return `${(j.side==="over")?"Больше":"Меньше"} ${dc(j.line)}`;
   if(t==="express")return (j.legs||[]).map(l=>l.side?RU[sideTeam(l,l.side)]:l.pick).join(" + ");
   return esc(j.pick||"")}
-function matchLabel(j){if((j.type)==="express")return (j.legs||[]).map(l=>`${RU[l.away]} — ${RU[l.home]}`).join(" · ");return j.away?`${RU[j.away]} — ${RU[j.home]}`:""}
+function matchLabel(j){if((j.type)==="express")return (j.legs||[]).map(l=>`${RU[l.home]} — ${RU[l.away]}`).join(", ");return j.away?`${RU[j.home]} — ${RU[j.away]}`:""}
+/* в данных счёт записан «гости:хозяева», на экране хозяева первыми */
+const scH=x=>String(x||"").replace(/(\d+):(\d+)/g,"$2:$1");
 const plOf=(res,odds)=>res==="hit"?odds-1:res==="miss"?-1:res==="void"?0:null;
 function amRes(x){if(!x.changed||!x.result||x.result==="void")return x.result;const t=x.type||"win";
   if(t==="win")return (x.side_am||x.side)===x.side?x.result:(x.result==="hit"?"miss":"hit");
@@ -214,9 +231,30 @@ function coverHtml(x,cls="cover",withCap=true){const ts=(x.teams||[]).filter(t=>
   if(x.image)return `<div class="${cls}"><img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('art');this.remove()">${withCap?`<span class="cap">Фото: ${esc(x.image_src||x.source||"источник")}</span>`:""}</div>`;
   const [c1,c2]=ts.length===2?pair(ts[0],ts[1]):ts.length?[tdeep(ts[0]),shade(tdeep(ts[0]),.6)]:["#20242B","#30353E"];
   return `<div class="${cls} art" style="--c1:${c1};--c2:${c2}">${ts.map(t=>`<span class="lgw">${logo(t,"72%")}</span>`).join("")}</div>`}
-function metaHtml(x){return `<span class="meta">${x.kind==="column"?`<span class="k">${esc(x.kicker&&x.kicker!=="Колонка Claude"?x.kicker:"Колонка")}</span>`:x.kind==="story"?'<span class="k st">История</span>':""}${(x.teams||[]).slice(0,2).map(t=>logo(t,24)).join("")}${x.source&&x.kind!=="column"&&x.kind!=="story"?`<span>${esc(x.source)}</span>`:""}${x.time?`<span>${String(x.time).length>10?esc(kdt(x.time)):esc(dShort(String(x.time).slice(0,10)))}</span>`:""}</span>`}
+function metaHtml(x){const k=x.kind==="column"?(x.kicker&&x.kicker!=="Колонка Claude"?x.kicker:"Колонка"):x.kind==="story"?"История":"";
+  return `<span class="meta">${k?`<b>${esc(k)}</b>`:x.source?`<b>${esc(x.source)}</b>`:""}${x.time?`<time>${esc(ago(x.time))}</time>`:""}</span>`}
+/* «12 минут назад», «в 13:03», «вчера», «22 дек» */
+function ago(t){t=String(t);if(t.length<=10)return dShort(t.slice(0,10));const d=new Date(t),m=(Date.now()-d)/6e4;const day=x=>new Date(x).toLocaleDateString("en-CA",{timeZone:"Europe/Moscow"});
+  if(m<1)return"только что";if(m<60)return plural(Math.floor(m),"минуту","минуты","минут")+" назад";const td=day(Date.now()),yd=day(Date.now()-864e5),x=day(d);return x===td?"сегодня, "+kt(t):x===yd?"вчера, "+kt(t):kdt(t)}
 
 /* ---------- обновление данных ---------- */
 function freshness(){if(!D||!D.generated)return {txt:"",old:false};const g=new Date(D.generated);const h=(Date.now()-g)/36e5;
   const today=new Date().toLocaleDateString("ru-RU",{timeZone:"Europe/Moscow"})===g.toLocaleDateString("ru-RU",{timeZone:"Europe/Moscow"});
   return {txt:`обновлено <b>${today?"в "+kt(D.generated):kdt(D.generated)}</b>`,old:h>30}}
+
+/* ---------- лёд ----------
+   Прогноз — шайба на площадке: хозяева слева, гости справа. Чем выше шанс команды, тем дальше шайба в чужой зоне.
+   Кольцо — где шайбу видит рынок. Разметка в пропорциях НХЛ: 200 × 85 футов, углы 28, линии ворот в 11 футах от борта, синие в 75. */
+const clampP=v=>Math.max(4,Math.min(96,v*100));
+function iceBar(h,a,ph,mk,cls=""){if(ph==null)return"";const [cH,cA]=icePair(h,a);
+  return `<span class="ice ${cls} ${ph>=.5?"lh":"la"}" style="--p:${clampP(ph).toFixed(1)}%;--h:${cH};--a:${cA}" role="img" aria-label="Модель: ${EN[h]} ${pct(ph)}, ${EN[a]} ${pct(1-ph)}${mk!=null?`. Рынок: ${EN[h]} ${pct(mk)}`:""}"><i class="z"></i><i class="ln"></i>${mk!=null?`<i class="mk" style="left:${clampP(mk).toFixed(1)}%"></i>`:""}<i class="pk"></i></span>`}
+const RINK_LINES=(()=>{const c=(x,y,r,k="r")=>`<circle class="${k}" cx="${x}" cy="${y}" r="${r}"/>`,dot=(x,y)=>`<circle class="rf" cx="${x}" cy="${y}" r="1"/>`;
+  const hash=(x,y)=>[[-6,-2.6,-2,-2.6],[-6,2.6,-2,2.6],[2,-2.6,6,-2.6],[2,2.6,6,2.6]].map(([a,b,d,e])=>`M${x+a} ${y+b*.6}H${x+d}`).join("")+[[-1.2,-15],[1.2,-15],[-1.2,15],[1.2,15]].map(([dx,dy])=>`M${x+dx*1.6} ${y+dy}v${dy>0?2:-2}`).join("");
+  return `<path class="r" d="M11 5.4V79.6M189 5.4V79.6"/><path class="b" d="M75 0V85M125 0V85"/><path class="rc" d="M100 0V85"/><path class="rd" d="M100 0V85"/>
+  <circle class="bl" cx="100" cy="42.5" r="15"/><circle class="bf" cx="100" cy="42.5" r=".8"/><path class="r" d="M90 85a10 10 0 0 1 20 0"/>
+  ${[31,169].map(x=>[20.5,64.5].map(y=>c(x,y,15)+dot(x,y)+`<path class="r t" d="${hash(x,y)}"/>`).join("")).join("")}
+  ${[80,120].map(x=>[20.5,64.5].map(y=>dot(x,y)).join("")).join("")}
+  <path class="cr" d="M11 38.5h4.5a6 6 0 0 1 0 8H11zM189 38.5h-4.5a6 6 0 0 0 0 8h4.5z"/><path class="r t" d="M11 31.5L0 28.5M11 53.5L0 56.5M189 31.5L200 28.5M189 53.5L200 56.5"/><path class="net" d="M11 39.5H8.4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H11zM189 39.5h2.6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H189z"/>`})();
+/* следы коньков: постоянный узор, чтобы лёд не мигал при перерисовке */
+const RINK_CUTS=(()=>{let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;let d="";for(let i=0;i<64;i++){const x=R()*200,y=R()*85,l=14+R()*46,a=(R()-.5)*1.5+(R()>.5?Math.PI:0),b=(R()-.5)*22;d+=`M${x.toFixed(1)} ${y.toFixed(1)}q${(Math.cos(a)*l/2-Math.sin(a)*b).toFixed(1)} ${(Math.sin(a)*l/2+Math.cos(a)*b).toFixed(1)} ${(Math.cos(a)*l).toFixed(1)} ${(Math.sin(a)*l).toFixed(1)}`}return d})();
+function rinkSvg(ph){const x=clampP(ph)*2;return `<svg class="rink-s" viewBox="0 0 200 85" aria-hidden="true"><defs><clipPath id="rk"><rect width="200" height="85" rx="28"/></clipPath></defs><g clip-path="url(#rk)"><rect class="sheet-i" width="200" height="85"/><rect class="th" width="${x}" height="85"/><rect class="ta" x="${x}" width="${200-x}" height="85"/><path class="cuts" d="${RINK_CUTS}"/>${RINK_LINES}<g class="glow"><ellipse cx="52" cy="20" rx="34" ry="5"/><ellipse cx="150" cy="16" rx="30" ry="4"/><ellipse cx="104" cy="60" rx="42" ry="6"/></g></g><rect class="brd" x=".4" y=".4" width="199.2" height="84.2" rx="27.6"/></svg>`}

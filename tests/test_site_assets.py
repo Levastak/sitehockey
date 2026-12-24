@@ -34,6 +34,17 @@ class SiteAssets(unittest.TestCase):
         self.assertFalse(assets.valid_image(b'<html>Access denied</html>', '.png'))
         self.assertFalse(assets.valid_image(b'<html>Access denied</html>', '.svg'))
 
+    def test_fonts_named_in_styles_are_published(self):
+        import re
+        root = Path(__file__).resolve().parents[1]
+        spec2 = importlib.util.spec_from_file_location('check_site', root / 'scripts/check_site.py')
+        check = importlib.util.module_from_spec(spec2)
+        spec2.loader.exec_module(check)
+        files = check.build()
+        fonts = re.findall(r'url\((f/[^)]+)\)', files['style.css'].decode())
+        self.assertEqual(len(fonts), 4)
+        self.assertFalse([f for f in fonts if f not in files])
+
 
 if __name__ == '__main__':
     unittest.main()

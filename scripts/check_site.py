@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 
-TYPES = {".html", ".js", ".css", ".json", ".svg", ".png", ".txt", ".webmanifest"}
+TYPES = {".html", ".js", ".css", ".json", ".svg", ".png", ".txt", ".webmanifest", ".woff2"}
 PRIVATE = ("tg", "notes", "odds_remaining")               # служебные поля data.json
 SKIP_DIRS = {"next"}                                       # черновики
 SECRET = re.compile(rb"(?:\b[0-9]{8,12}:[A-Za-z0-9_-]{35}\b|gh[pousr]_[A-Za-z0-9]{36}|glpat-[\w-]{20}|-----BEGIN [A-Z ]*PRIVATE KEY)")

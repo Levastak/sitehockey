@@ -63,18 +63,18 @@ function parseSummary(s,L){const out={goals:[],teams:{},players:[],goalies:[]};
         if(/goal/i.test(grp.name||"")){const SA=+(v("shotsAgainst")??v("SA"))||0;if(SA>0)out.goalies.push({name:nm,team:a,sa:SA,sv:+(v("saves")??v("SV"))||0,pct:v("savePct")??v("SV%")})}
         else{const G=+(v("goals")??v("G"))||0,As=+(v("assists")??v("A"))||0;out.players.push({name:nm,team:a,g:G,a:As,pts:G+As,sog:+(v("shotsTotal")??v("S"))||0,pm:v("plusMinus"),toi:v("timeOnIce")})}}}}
   out.players.sort((x,y)=>y.pts-x.pts||y.g-x.g||y.sog-x.sog);return out}
-function liveBlock(m,L){const S=LSUM[L.id];const title=L.state==="in"?`<span class="dot"></span> Идёт: ${esc(L.per)}${L.clock?", "+esc(L.clock):""}`:`Финал${L.end?" ("+endLong(L.end)+")":""}`;
-  if(!S)return `<div class="blk full"><h4 style="display:flex;align-items:center;gap:8px">${title}</h4><p class="note">Загружаю статистику матча…</p></div>`;
+function liveBlock(m,L){const S=LSUM[L.id];const title=L.state==="in"?`Идёт ${esc(L.per)}${L.clock?", "+esc(L.clock):""}`:`Финал${L.end?" ("+endLong(L.end)+")":""}`;
+  if(!S)return `<div class="blk full"><h4>${title}</h4><p class="note">Загружаю статистику матча…</p></div>`;
   const ta=S.teams[m.away]||{},th=S.teams[m.home]||{};const pr=(x,y)=>[x,y];
   const rows=[["Броски в створ",pr(ta.sog,th.sog)],["Большинство",pr(ta.ppg!=null?`${ta.ppg}/${ta.ppo}`:null,th.ppg!=null?`${th.ppg}/${th.ppo}`:null)],["Вбрасывания, %",pr(ta.fo,th.fo)],["Силовые",pr(ta.hits,th.hits)],["Блок-шоты",pr(ta.blk,th.blk)],["Штрафные минуты",pr(ta.pim,th.pim)]].filter(r=>r[1][0]!=null&&r[1][1]!=null);
   const parse=v=>typeof v==="string"?parseFloat(v.split("/")[0])||0:+v||0;
   const per={};S.goals.forEach(g=>(per[g.per]=per[g.per]||[]).push(g));
   const top=S.players.filter(p=>p.pts>0).slice(0,3);
-  return `<div class="blk"><h4 style="display:flex;align-items:center;gap:8px;margin-top:0">${title}</h4>
+  return `<div class="blk"><h4 class="${L.state==="in"?"live":""}">${title}</h4>${goalLine(S.goals.map(g=>({per:g.per,time:g.clock,team:g.team})),m.home,m.away)}
      ${S.goals.length?goalList(S.goals.map(g=>({per:g.per,time:g.clock,team:g.team,who:g.who,kind:g.kind,as:g.as})),m.away,m.home):'<p class="note">Голов пока нет.</p>'}</div>
    <div class="blk">${rows.length?`<div class="sbars">${sbHead(m.away,m.home)}${rows.map(([l,v])=>sbar(l,v,m.away,m.home,parse)).join("")}</div>`:""}
      ${S.goalies.length?`<h4>Вратари</h4><ul class="ul">${S.goalies.map(g=>`<li><b>${pref(g.name,g.team)}</b> (${EN[g.team]||g.team}) — ${g.sv} из ${g.sa}${g.pct?`, ${esc(g.pct)}`:""}</li>`).join("")}</ul>`:""}
-     ${top.length?`<h4>Лучшие в матче</h4>${top.map(p=>`<div class="lr" style="padding:6px 0;border:0;grid-template-columns:minmax(0,1fr) auto"><span class="who">${photo(findP(p.name,p.team)||p.name,p.team,46)}<span class="nm2"><span>${pref(p.name,p.team)}${posTag(findP(p.name,p.team)||p.name)}</span><small>${EN[p.team]||p.team} · бросков ${p.sog}${p.toi?` · ${esc(p.toi)} на льду`:""}</small></span></span><span class="v">${gaHtml(p.g,p.a)}</span></div>`).join("")}`:""}</div>`}
+     ${top.length?`<h4>Лучшие в матче</h4>${top.map(p=>`<div class="lr nn">${photo(findP(p.name,p.team)||p.name,p.team,46)}<span class="nm2"><span>${pref(p.name,p.team)}${posTag(findP(p.name,p.team)||p.name)}</span><small>${EN[p.team]||p.team}, бросков ${p.sog}${p.toi?`, ${esc(p.toi)} на льду`:""}</small></span><span class="v">${gaHtml(p.g,p.a)}</span></div>`).join("")}`:""}</div>`}
 function liveLoop(){clearInterval(LTIMER);LTIMER=setInterval(()=>poll(false),25000);poll(false)}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){if(Date.now()-LAST_POLL>20000)poll(false);refreshSnapshot()}});
 
@@ -114,6 +114,7 @@ async function refreshSnapshot(){
   try{EDGE=await fetch(DATA+"edge.json"+v).then(r=>r.ok?r.json():null);if(EDGE&&VIEW==="home")rerenderKeep()}catch(e){EDGE=null}
   try{openFromHash()}catch(e){}
   liveLoop();
+  try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{if(!THEME){applyTheme();rerenderKeep()}})}catch(e){}
   refreshSnapshot();setInterval(refreshSnapshot,60000);
   setInterval(()=>{if(["home","games"].includes(VIEW)&&$("#sheet").hidden&&!needLive())rerenderKeep()},60000);
 })();
