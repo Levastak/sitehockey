@@ -37,7 +37,9 @@ function dayComplete(day,withBox=false){
   if(withBox){const protocols=new Set(BOX&&BOX.date===day?(BOX.games||[]).filter(g=>(g.players||[]).length).map(g=>g.id):[]);if([...ids].some(id=>!protocols.has(id)))return false}
   return true
 }
-function dailyReady(){const n=D.daily;if(!n||n.date!==D.results_date||!dayComplete(n.date,true))return false;
+/* после дня без игр results_date уходит вперёд: берём последнюю ночь, когда действительно играли */
+function playedDate(){const r=D.results_date||"",s=D.results_status||{};if(s.date!==r||(s.scheduled_ids||[]).length)return r;return A.games.reduce((m,g)=>g.date>m&&g.date<=r?g.date:m,"")||r}
+function dailyReady(){const n=D.daily,pd=playedDate();if(!n||n.date!==pd||(pd===D.results_date&&!dayComplete(n.date,true)))return false;
   if(n.auto){const used=new Set(n.game_ids||[]),done=A.games.filter(g=>g.date===n.date);if(used.size!==done.length||done.some(g=>!used.has(g.id)))return false}
   return true
 }
@@ -507,7 +509,7 @@ function numberDay(){const n=(D.daily||{}).number;const f=EDGE&&(EDGE.findings||
   return `<section class="numd"><div class="nv"><b>${esc(x.big)}${x.unit?`<i>${esc(x.unit)}</i>`:""}</b>${x.sub?`<p>${esc(x.sub)}</p>`:""}</div>
    <div class="nt"><small>Цифра дня</small><h3>${esc(x.head||"")}</h3><p>${esc(x.text||"")}</p><div class="nw2">${pl?`${photo(pl,tm,44)}${plink(pl,tm)}`:tm?`${logo(tm,40)}<button class="plink" data-team="${tm}">${esc(FULL[tm]||tm)}</button>`:""}<span class="note">Трекинг НХЛ EDGE${x.date?`, матчи по ${esc(dShort(x.date))}`:""}</span></div></div></section>`}
 function pauseSec(){const tabs=PTABS.filter(([k])=>pauseRows(k).length>=5);if(!tabs.length)return"";
-  const k=tabs.some(t=>t[0]===PAUSE_TAB)?PAUSE_TAB:tabs[0][0],P=D.pause||{},txt=P.rd===D.results_date?(P.texts||{})[k]:"";const rows=pauseRows(k),f=rows[0],n=pnum(f.name),h=headOf(f.name);
+  const k=tabs.some(t=>t[0]===PAUSE_TAB)?PAUSE_TAB:tabs[0][0],P=D.pause||{},txt=P.rd===playedDate()?(P.texts||{})[k]:"";const rows=pauseRows(k),f=rows[0],n=pnum(f.name),h=headOf(f.name);
   return `<section class="sec">${hd("Сезон в цифрах","Кто как провёл первую часть чемпионата",more_("lead","Все лидеры"))}<div class="tabs">${tabs.map(([t,l])=>`<button data-ptab="${t}" aria-pressed="${t===k}">${l}</button>`).join("")}</div>
    <div class="ssn"><button class="jb tall" style="--c:${tdeep(f.team)};--c2:${tsec(f.team)}" data-player="${esc(f.name)}" data-pteam="${f.team}">${jnum(n)}${h?`<img src="${MG}${h}.png" alt="" loading="lazy" onerror="this.remove()">`:""}<span class="jc">${badge(f.team,46)}<b>${esc(pn(f.name))}</b><i>${f.v}</i></span></button>
    <div>${txt?`<p class="say">${T(txt)}</p>`:""}<div class="cols2 list">${rows.map((r,i)=>lrow(r,i,r.v,`${EN[r.team]}, ${r.sub}`)).join("")}</div></div></div></section>`}

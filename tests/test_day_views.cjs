@@ -29,4 +29,8 @@ run('D.results_status.finished_ids=[1,2]');
 assert.match(run('heroesSec()'), /Герои ночи/, 'official slate survives rolling schedule');
 run('BOX.games.pop()');
 assert.equal(run('heroesSec()'), '', 'wait for the last protocol as well as the score');
+run(`D.results_date='2026-10-18';D.results_status={date:'2026-10-18',scheduled_ids:[],finished_ids:[]};BOX={date:'2026-10-18',games:[]};`);
+assert.match(run('heroesSec()'), /Герои ночи/, 'a day without games keeps the last played night');
+run(`D.results_status={date:'2026-10-18',scheduled_ids:[9],finished_ids:[]};`);
+assert.equal(run('heroesSec()'), '', 'a new slate hides the previous night');
 console.log('Day rendering checks passed');

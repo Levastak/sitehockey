@@ -1,8 +1,8 @@
 """Посты канала на паузе между матчами (с 24.12.2026, по просьбе Льва): канал не молчит, когда игровых дней нет.
 
-Пауза — два и больше календарных дня (по дате матча) без игр между results_date и upcoming_date. В день два поста:
+Пауза — два и больше календарных дня (по дате матча) без игр между последней игровой ночью (played) и upcoming_date. В день два поста:
   1-й день — объявление паузы и лучшие бомбардиры; 2-й — россияне и новички; 3-й — вратари и снайперы; 4-й — защитники.
-Цифры и карточки считаются из data.json. Подводку пишет дневная задача: tg/pause.json = {"rd": results_date, "texts": {имя поста: текст}};
+Цифры и карточки считаются из data.json. Подводку пишет дневная задача: tg/pause.json = {"rd": played(data), "texts": {имя поста: текст}};
 нет её — выходит короткий текст-шаблон. Новичок считается по правилу НХЛ, статус хранится в tg/rookies.json.
 """
 import datetime as dt
@@ -72,9 +72,18 @@ def top(D, key):
     return sorted(D.get("skaters") or [], key=lambda s: (-s[key], -s["g"], s["gp"], s["name"]))
 
 
+def played(D, games=None):
+    """Дата последней ночи, когда играли. results_date уходит вперёд и в дни без матчей, от него паузу считать нельзя."""
+    rd, s = D.get("results_date"), D.get("results_status") or {}
+    if not rd or s.get("date") != rd or s.get("scheduled_ids"):
+        return rd
+    games = games if games is not None else load(f"{ROOT}/site/archive.json", {}).get("games") or []
+    return max((g["date"] for g in games if g["date"] <= rd), default=rd)
+
+
 def gap(D):
     """(первый день паузы, число дней без игр) или None."""
-    rd, ud = D.get("results_date"), D.get("upcoming_date")
+    rd, ud = played(D), D.get("upcoming_date")
     if not rd or not ud:
         return None
     n = (dt.date.fromisoformat(ud) - dt.date.fromisoformat(rd)).days - 1
@@ -96,7 +105,7 @@ def posts(D, N, tz, url, now, h):
     if not g:
         return []
     first, n = g
-    rd = D["results_date"]
+    rd = played(D)
     own = load(f"{ROOT}/tg/pause.json", {})
     own = own.get("texts") or {} if own.get("rd") == rd else {}
     ups = sorted((u for u in D.get("upcoming") or [] if u.get("date") == D["upcoming_date"]), key=lambda u: u["start"])
