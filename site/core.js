@@ -92,7 +92,7 @@ window._lgf=function(img){const s=img.closest(".lg");if(s)s.innerHTML=puck(s.dat
 function logo(a,s=28){if(!COLORS[a])return `<span class="lg" style="--s:${s}px">${puck(a)}</span>`;
   return `<span class="lg" data-a="${a}" style="--s:${typeof s==="number"?s+"px":s}" aria-hidden="true"><img src="${logoUrl(a,isDark())}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></span>`}
 /* логотип для всегда-тёмных зон (лента, матч дня): прозрачный, тёмная версия */
-function badge(a,s=36){if(!COLORS[a])return logo(a,s);return `<span class="lg lgd" data-a="${a}" style="--s:${s}px" aria-hidden="true"><img src="${logoUrl(a,true)}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></span>`}
+function badge(a,s=36){if(!COLORS[a])return logo(a,s);return `<span class="lg lgd" data-a="${a}" style="--s:${typeof s==="number"?s+"px":s}" aria-hidden="true"><img src="${logoUrl(a,true)}" alt="" loading="lazy" decoding="async" onerror="_lgf(this)"></span>`}
 function initials(n){return String(n||"").split(/\s+/).map(w=>w[0]||"").join("").slice(0,2).toUpperCase()}
 let NUMN=null;const nrm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z]/g,"");
 function pnum(name,pos){const N=(D&&D.numbers)||{};let n=pos!=null?N[name+"|"+pos]:null;if(n==null)n=N[name];if(n==null){if(!NUMN){NUMN={};for(const k in N)NUMN[nrm(k)]=N[k]}n=NUMN[nrm(name)]}return n!=null?String(n):null}
@@ -228,9 +228,11 @@ function articles(){const out=[];const now=D.generated?Date.parse(D.generated):D
     out.push({k:"l"+String(x.id||"").replace(/[^a-z0-9]/gi,"").slice(-24),kind:"news",fresh:true,title:x.title,dek:ss[0],body:ss.length>1?[ss.slice(1).join(" ")]:[x.text],teams:x.teams||[],players:[],source:x.source,url:x.url,time:x.time,image:x.image,image_src:x.source})});
   return out.filter(x=>x.kind!=="news"||!x.time||Math.max(now,Date.now())-newsTime(x)<=3*864e5).sort((a,b)=>newsTime(b)-newsTime(a))}
 function coverHtml(x,cls="cover",withCap=true){const ts=(x.teams||[]).filter(t=>COLORS[t]).slice(0,2);
-  if(x.image)return `<div class="${cls}"><img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('art');this.remove()">${withCap?`<span class="cap">Фото: ${esc(x.image_src||x.source||"источник")}</span>`:""}</div>`;
-  const [c1,c2]=ts.length===2?pair(ts[0],ts[1]):ts.length?[tdeep(ts[0]),shade(tdeep(ts[0]),.6)]:["#20242B","#30353E"];
-  return `<div class="${cls} art" style="--c1:${c1};--c2:${c2}">${ts.map(t=>`<span class="lgw">${logo(t,"72%")}</span>`).join("")}</div>`}
+  /* запасная обложка лежит под фото: если фото не открылось, видны логотипы клубов или чистый лёд */
+  const [c1,c2]=ts.length===2?icePair(ts[0],ts[1]):ts.length?[tdeep(ts[0]),tdeep(ts[0])]:["",""];const st=ts.length?` style="--c1:${c1};--c2:${c2}"`:"",nt=ts.length?"":" nt";
+  const lg=ts.map(t=>`<span class="lgw${ts.length<2?" one":""}">${badge(t,"72%")}</span>`).join("");
+  if(x.image)return `<div class="${cls}${nt}"${st}>${lg}<img class="im" src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('art');this.remove()">${withCap?`<span class="cap">Фото: ${esc(x.image_src||x.source||"источник")}</span>`:""}</div>`;
+  return `<div class="${cls} art${nt}"${st}>${lg}</div>`}
 function metaHtml(x){const k=x.kind==="column"?(x.kicker&&x.kicker!=="Колонка Claude"?x.kicker:"Колонка"):x.kind==="story"?"История":"";
   return `<span class="meta">${k?`<b>${esc(k)}</b>`:x.source?`<b>${esc(x.source)}</b>`:""}${x.time?`<time>${esc(ago(x.time))}</time>`:""}</span>`}
 /* «12 минут назад», «в 13:03», «вчера», «22 дек» */
@@ -247,7 +249,7 @@ function freshness(){if(!D||!D.generated)return {txt:"",old:false};const g=new D
    Кольцо — где шайбу видит рынок. Разметка в пропорциях НХЛ: 200 × 85 футов, углы 28, линии ворот в 11 футах от борта, синие в 75. */
 const clampP=v=>Math.max(4,Math.min(96,v*100));
 function iceBar(h,a,ph,mk,cls=""){if(ph==null)return"";const [cH,cA]=icePair(h,a);
-  return `<span class="ice ${cls} ${ph>=.5?"lh":"la"}" style="--p:${clampP(ph).toFixed(1)}%;--h:${cH};--a:${cA}" role="img" aria-label="Модель: ${EN[h]} ${pct(ph)}, ${EN[a]} ${pct(1-ph)}${mk!=null?`. Рынок: ${EN[h]} ${pct(mk)}`:""}"><i class="z"></i><i class="ln"></i>${mk!=null?`<i class="mk" style="left:${clampP(mk).toFixed(1)}%"></i>`:""}<i class="pk"></i></span>`}
+  return `<span class="ice ${cls} ${ph>=.5?"lh":"la"}" style="--p:${clampP(ph).toFixed(1)}%;--h:${cH};--a:${cA}" role="img" aria-label="Модель: ${EN[h]} ${pp2(ph)[0]}, ${EN[a]} ${pp2(ph)[1]}${mk!=null?`. Рынок: ${EN[h]} ${pct(mk)}`:""}"><i class="z"></i><i class="ln"></i>${mk!=null?`<i class="mk" style="left:${clampP(mk).toFixed(1)}%"></i>`:""}<i class="pk"></i></span>`}
 const RINK_LINES=(()=>{const c=(x,y,r,k="r")=>`<circle class="${k}" cx="${x}" cy="${y}" r="${r}"/>`,dot=(x,y)=>`<circle class="rf" cx="${x}" cy="${y}" r="1"/>`;
   const hash=(x,y)=>[[-6,-2.6,-2,-2.6],[-6,2.6,-2,2.6],[2,-2.6,6,-2.6],[2,2.6,6,2.6]].map(([a,b,d,e])=>`M${x+a} ${y+b*.6}H${x+d}`).join("")+[[-1.2,-15],[1.2,-15],[-1.2,15],[1.2,15]].map(([dx,dy])=>`M${x+dx*1.6} ${y+dy}v${dy>0?2:-2}`).join("");
   return `<path class="r" d="M11 5.4V79.6M189 5.4V79.6"/><path class="b" d="M75 0V85M125 0V85"/><path class="rc" d="M100 0V85"/><path class="rd" d="M100 0V85"/>
