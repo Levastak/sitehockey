@@ -1,8 +1,14 @@
 {
- "t": "2026-12-24T15:50:35Z",
+ "t": "2026-12-24T17:25:42Z",
  "mode": "batch",
- "ok": [],
- "fail": [],
+ "ok": [
+  "лента: 179 историй, новых 7; Sportsnet 46, NHL.com 42, Daily Faceoff 30, ProHockeyRumors 22, The Hockey News 14, RMNB 9, nhl.com 3, sports.yahoo.com 2",
+  "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes",
+  "pause:2026-12-22:scorers"
+ ],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "number:2026-12-23",
@@ -72,6 +78,16 @@
   {
    "key": "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick",
    "due": "24.12 18:11",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:break",
+   "due": "24.12 10:00",
+   "done": true
+  },
+  {
+   "key": "pause:2026-12-22:scorers",
+   "due": "24.12 16:00",
    "done": false
   }
  ]

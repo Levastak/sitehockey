@@ -435,7 +435,9 @@
   "pause:2026-12-22:break": "2026-12-24T10:04:31Z",
   "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover": "2026-12-24T10:04:31Z",
   "number:2026-12-23": "2026-12-24T14:46:13Z",
-  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": "2026-12-24T14:46:13Z"
+  "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": "2026-12-24T14:46:13Z",
+  "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes": "2026-12-24T17:25:42Z",
+  "pause:2026-12-22:scorers": "2026-12-24T17:25:42Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": [
@@ -1745,9 +1747,15 @@
   ],
   "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": [
    1104
+  ],
+  "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes": [
+   1105
+  ],
+  "pause:2026-12-22:scorers": [
+   1106
   ]
  },
- "last_post": "2026-12-24T14:46:42.651670+00:00",
+ "last_post": "2026-12-24T17:26:23.108651+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
