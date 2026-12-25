@@ -1,21 +1,23 @@
 {
- "t": "2026-12-24T22:30:21Z",
+ "t": "2026-12-25T14:39:11Z",
  "mode": "batch",
  "ok": [
-  "лента: 153 историй, новых 8; Sportsnet 40, NHL.com 33, Daily Faceoff 23, ProHockeyRumors 21, The Hockey News 14, RMNB 7, sports.yahoo.com 3, bleacherreport.com 2"
+  "лента: 87 историй, новых 3; Daily Faceoff 20, NHL.com 18, ProHockeyRumors 18, The Hockey News 10, Sportsnet 6, RMNB 5, sports.yahoo.com 3, squawka.com 1",
+  "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
+  "final:2026-12-26"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
  ],
  "plan": [
   {
-   "key": "number:2026-12-23",
-   "due": "24.12 12:00",
-   "done": true
+   "key": "number:2026-12-24",
+   "due": "25.12 12:00",
+   "done": false
   },
   {
    "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
-   "due": "24.12 13:30",
+   "due": "25.12 13:30",
    "done": false
   },
   {
@@ -24,12 +26,12 @@
    "done": true
   },
   {
-   "key": "story:original-six-expansion-1967",
-   "due": "22.12 17:53",
-   "done": true
+   "key": "story:igor-shesterkin-rangers-goalies",
+   "due": "25.12 16:48",
+   "done": false
   },
   {
-   "key": "game:2026-12-26:2026020610",
+   "key": "game:2026-12-26:2026020601",
    "due": "26.12 19:00",
    "done": false
   },
@@ -79,9 +81,34 @@
    "done": true
   },
   {
-   "key": "pause:2026-12-22:scorers",
-   "due": "24.12 16:00",
-   "done": true
+   "key": "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
+   "due": "25.12 09:22",
+   "done": false
+  },
+  {
+   "key": "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class",
+   "due": "25.12 10:02",
+   "done": false
+  },
+  {
+   "key": "feed:prohockeyrumors:2026-12-sabres-jack-quinn-continue-contract-extension-talks-html",
+   "due": "25.12 10:42",
+   "done": false
+  },
+  {
+   "key": "final:2026-12-26",
+   "due": "25.12 03:15",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:russians",
+   "due": "25.12 11:00",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:rookies",
+   "due": "25.12 16:00",
+   "done": false
   }
  ]
 }

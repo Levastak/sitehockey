@@ -1,22 +1,5 @@
 {
  "posted": {
-  "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": "2026-11-24T01:07:43Z",
-  "feed:prohockeyrumors:2026-11-mammoth-to-activate-dylan-guenther-place-artem-duda-on-ir-html": "2026-11-24T02:27:58Z",
-  "result:2026020382": "2026-11-24T03:18:04Z",
-  "feed:rmnb:2026-11-23-jordan-kyrou-upper-body-injury-capitals-line-changes": "2026-11-24T03:48:18Z",
-  "am:2026-11-23": "2026-11-24T08:39:17Z",
-  "stars:2026-11-23": "2026-11-24T09:09:19Z",
-  "video:2026-11-23:hattrick:6408791393112": "2026-11-24T09:35:39Z",
-  "rus:2026-11-23": "2026-11-24T09:59:38Z",
-  "number:2026-11-23": "2026-11-24T10:29:46Z",
-  "news:https://www.nhl.com/news/dylan-larkin-trade-not-sign-of-detroit-wings-rebuild-says-gm-shawn-horcoff": "2026-11-24T10:59:52Z",
-  "video:2026-11-23:russian_goal:6408795864112": "2026-11-24T11:39:58Z",
-  "col:Одно удаление в матче «Эдмонтон» — «Вегас»": "2026-11-24T12:10:06Z",
-  "feed:nhl:connor-bedard-out-four-months-for-chicago-blackhawks-following-shoulder-surgery": "2026-11-24T12:40:13Z",
-  "game:2026-11-24:2026020385": "2026-11-24T16:01:03Z",
-  "story:nhl-relocations-quebec-atlanta-arizona": "2026-11-24T17:01:23Z",
-  "feed:dailyfaceoff:news-kyle-palmieri-new-york-islanders-place-injured-reserve-lower-body-injury": "2026-11-24T21:26:40Z",
-  "feed:espn:50586281": "2026-11-24T23:22:29Z",
   "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": "2026-11-25T00:42:54Z",
   "feed:dailyfaceoff:s-connor-mcmichael-brandon-carlo-pavel-buchnevich-jimmy-snuggerud-injury-updates": "2026-11-25T02:03:10Z",
   "feed:prohockeyrumors:2026-11-cale-makar-practices-in-regular-jersey-html": "2026-11-25T03:25:22Z",
@@ -438,60 +421,11 @@
   "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint": "2026-12-24T14:46:13Z",
   "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes": "2026-12-24T17:25:42Z",
   "pause:2026-12-22:scorers": "2026-12-24T17:25:42Z",
-  "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick": "2026-12-24T19:39:16Z"
+  "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick": "2026-12-24T19:39:16Z",
+  "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html": "2026-12-25T14:39:11Z",
+  "final:2026-12-26": "2026-12-25T14:39:11Z"
  },
  "messages": {
-  "feed:prohockeyrumors:2026-11-wild-activate-filip-gustavsson-place-quinn-hughes-on-ir-html": [
-   669
-  ],
-  "feed:prohockeyrumors:2026-11-mammoth-to-activate-dylan-guenther-place-artem-duda-on-ir-html": [
-   670
-  ],
-  "result:2026020382": [
-   671
-  ],
-  "feed:rmnb:2026-11-23-jordan-kyrou-upper-body-injury-capitals-line-changes": [
-   672
-  ],
-  "am:2026-11-23": [
-   673
-  ],
-  "stars:2026-11-23": [
-   674
-  ],
-  "video:2026-11-23:hattrick:6408791393112": [
-   675
-  ],
-  "rus:2026-11-23": [
-   676
-  ],
-  "number:2026-11-23": [
-   677
-  ],
-  "news:https://www.nhl.com/news/dylan-larkin-trade-not-sign-of-detroit-wings-rebuild-says-gm-shawn-horcoff": [
-   678
-  ],
-  "video:2026-11-23:russian_goal:6408795864112": [
-   679
-  ],
-  "col:Одно удаление в матче «Эдмонтон» — «Вегас»": [
-   680
-  ],
-  "feed:nhl:connor-bedard-out-four-months-for-chicago-blackhawks-following-shoulder-surgery": [
-   681
-  ],
-  "game:2026-11-24:2026020385": [
-   682
-  ],
-  "story:nhl-relocations-quebec-atlanta-arizona": [
-   683
-  ],
-  "feed:dailyfaceoff:news-kyle-palmieri-new-york-islanders-place-injured-reserve-lower-body-injury": [
-   684
-  ],
-  "feed:espn:50586281": [
-   685
-  ],
   "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": [
    686
   ],
@@ -1757,9 +1691,15 @@
   ],
   "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick": [
    1107
+  ],
+  "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html": [
+   1108
+  ],
+  "final:2026-12-26": [
+   1109
   ]
  },
- "last_post": "2026-12-24T19:39:22.156137+00:00",
+ "last_post": "2026-12-25T14:39:51.443523+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1811,10 +1751,6 @@
   ]
  ],
  "video_clips": {
-  "6408791393112": "2026-11-24T09:35:39Z",
-  "6408791798112": "2026-11-24T09:35:39Z",
-  "6408796538112": "2026-11-24T09:35:39Z",
-  "6408795864112": "2026-11-24T11:39:58Z",
   "6408853596112": "2026-11-25T08:24:32Z",
   "6408901524112": "2026-11-26T04:29:33Z",
   "6408899584112": "2026-11-26T11:30:51Z",
