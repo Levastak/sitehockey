@@ -1,5 +1,5 @@
 {
-"t": "2026-12-25T14:39:15Z",
+"t": "2026-12-25T14:40:45Z",
 "items": [
 {
 "id": "dailyfaceoff:ge-groenewold-hensler-letourneau-perron-plante-stiga-vaisanen-knogsbak-klyvo-kos",
@@ -971,6 +971,17 @@
 "og_tried": true
 },
 {
+"id": "thehockeynews:r-rankings-every-teams-mid-season-mvp-a-new-no-1-takes-over-at-the-holiday-break",
+"source": "The Hockey News",
+"title": "NHL Power Rankings: Every Team's Mid-Season MVP, A New No. 1 Takes Over At The Holiday Break",
+"summary": "Another week in the NHL season has come and gone, which means it's time for Jason Chen to share his Power Rankings, focusing on every team's mid-season MVP while also highlighting a new No. 1 team.",
+"image": "https://deweb-519a7.b-cdn.net/post-images/284e19a1-ae08-4125-8979-70df6b51431a.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/nhl-power-rankings-every-teams-mid-season-mvp-a-new-no-1-takes-over-at-the-holiday-break",
+"time": "2026-12-23T21:44:57Z",
+"kind": "story",
+"tags": []
+},
+{
 "id": "sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint",
 "source": "Sportsnet",
 "title": "Gary Bettman addresses Rangers’ officiating complaint",
@@ -1079,6 +1090,19 @@
 ],
 "body": "Register Login Finnish IHA Announces Roster For 2027 World Juniors By Brennan McClain | at December 23, 2026 1:00 pm After reaching the 2025 gold medal game, Team Finland failed to medal for the third time in four years in 2026. Finland was unexpectedly dominant in the mid-to-late 2010s, winning three gold medals from 2014 to 2019. Unfortunately, in the seven tournaments since, Team Finland has only reached the gold medal game twice. The Finnish Ice Hockey Association has been looking to regain its mojo for the past few years, and they’ll face another uphill climb in Group A this year. Team Finland’s roster is as follows:",
 "og_tried": true
+},
+{
+"id": "dailyfaceoff:world-juniors-top-50-steven-ellis-dupont-zhilkin-cripps-skvortsov-neuenschwander",
+"source": "Daily Faceoff",
+"title": "2027 NHL Draft Rankings: DuPont holds strong in pre-World Juniors top 50",
+"summary": "The man at the top hasn’t changed, but there was plenty of movement elsewhere in the top 50.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2025/08/SE5_6523-scaled.jpg",
+"url": "https://www.dailyfaceoff.com/news/2027-nhl-draft-rankings-world-juniors-top-50-steven-ellis-dupont-zhilkin-cripps-skvortsov-neuenschwander",
+"time": "2026-12-23T19:00:00Z",
+"kind": "story",
+"tags": [
+"featured2"
+]
 },
 {
 "id": "thehockeynews:news-latest-news-three-young-nhl-players-scoring-at-surprisingly-high-rates",
