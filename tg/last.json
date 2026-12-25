@@ -1,16 +1,8 @@
 {
- "t": "2026-12-25T19:27:01Z",
+ "t": "2026-12-25T21:14:42Z",
  "mode": "batch",
- "ok": [
-  "лента: 69 историй, новых 4; Daily Faceoff 15, NHL.com 15, ProHockeyRumors 12, The Hockey News 9, RMNB 5, Sportsnet 3, sports.yahoo.com 2, squawka.com 1",
-  "story:igor-shesterkin-rangers-goalies"
- ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
- "warn": [
-  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
- ],
+ "ok": [],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-24",
@@ -30,7 +22,7 @@
   {
    "key": "story:igor-shesterkin-rangers-goalies",
    "due": "25.12 16:48",
-   "done": false
+   "done": true
   },
   {
    "key": "game:2026-12-26:2026020601",
