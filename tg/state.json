@@ -423,7 +423,9 @@
   "pause:2026-12-22:scorers": "2026-12-24T17:25:42Z",
   "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick": "2026-12-24T19:39:16Z",
   "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html": "2026-12-25T14:39:11Z",
-  "final:2026-12-26": "2026-12-25T14:39:11Z"
+  "final:2026-12-26": "2026-12-25T14:39:11Z",
+  "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class": "2026-12-25T15:54:42Z",
+  "pause:2026-12-22:russians": "2026-12-25T15:54:42Z"
  },
  "messages": {
   "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": [
@@ -1697,9 +1699,15 @@
   ],
   "final:2026-12-26": [
    1109
+  ],
+  "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class": [
+   1110
+  ],
+  "pause:2026-12-22:russians": [
+   1111
   ]
  },
- "last_post": "2026-12-25T14:39:51.443523+00:00",
+ "last_post": "2026-12-25T15:55:20.549278+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

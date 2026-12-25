@@ -1,14 +1,11 @@
 {
- "t": "2026-12-25T14:39:11Z",
+ "t": "2026-12-25T15:54:42Z",
  "mode": "batch",
  "ok": [
-  "лента: 87 историй, новых 3; Daily Faceoff 20, NHL.com 18, ProHockeyRumors 18, The Hockey News 10, Sportsnet 6, RMNB 5, sports.yahoo.com 3, squawka.com 1",
-  "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
-  "final:2026-12-26"
+  "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class",
+  "pause:2026-12-22:russians"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-24",
@@ -83,7 +80,7 @@
   {
    "key": "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
    "due": "25.12 09:22",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class",
@@ -98,7 +95,7 @@
   {
    "key": "final:2026-12-26",
    "due": "25.12 03:15",
-   "done": false
+   "done": true
   },
   {
    "key": "pause:2026-12-22:russians",
