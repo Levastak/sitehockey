@@ -1,7 +1,7 @@
 {
  "version": 4.6,
  "xg_used": true,
- "generated": "2026-12-25T06:20Z",
+ "generated": "2026-12-25T12:41Z",
  "league": {
   "goals_pg": 3.129,
   "home_adv": 0.006,
@@ -349,12 +349,12 @@
     "att": 1.008,
     "dfn": 1.032
    },
-   "mkt_home": 0.539,
-   "mkt_away": 0.461,
-   "edge_home": -0.009,
-   "edge_away": 0.009,
-   "p_home_blend": 0.535,
-   "p_away_blend": 0.465,
+   "mkt_home": 0.546,
+   "mkt_away": 0.454,
+   "edge_home": -0.016,
+   "edge_away": 0.016,
+   "p_home_blend": 0.54,
+   "p_away_blend": 0.46,
    "fatigue_edge": false,
    "value": null,
    "mkt_over": 0.522,
@@ -389,7 +389,7 @@
     "vs_market": false,
     "level": "pass",
     "edge_side": "away",
-    "edge": 0.009,
+    "edge": 0.016,
     "fatigue": false,
     "total": {
      "side": "over",
@@ -1463,7 +1463,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.093,
+     "ixg_pg": 0.17,
      "toi": 18.8,
      "basis": "toi",
      "d_for": 0.011,
@@ -3533,7 +3533,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.093,
+     "ixg_pg": 0.17,
      "toi": 18.8,
      "basis": "toi",
      "d_for": 0.012,
@@ -5414,7 +5414,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.093,
+     "ixg_pg": 0.17,
      "toi": 18.8,
      "basis": "toi",
      "d_for": 0.011,
