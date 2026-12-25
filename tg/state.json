@@ -427,7 +427,8 @@
   "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class": "2026-12-25T15:54:42Z",
   "pause:2026-12-22:russians": "2026-12-25T15:54:42Z",
   "feed:prohockeyrumors:2026-12-sabres-jack-quinn-continue-contract-extension-talks-html": "2026-12-25T17:22:49Z",
-  "pause:2026-12-22:rookies": "2026-12-25T17:22:49Z"
+  "pause:2026-12-22:rookies": "2026-12-25T17:22:49Z",
+  "story:igor-shesterkin-rangers-goalies": "2026-12-25T19:27:01Z"
  },
  "messages": {
   "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": [
@@ -1713,9 +1714,12 @@
   ],
   "pause:2026-12-22:rookies": [
    1113
+  ],
+  "story:igor-shesterkin-rangers-goalies": [
+   1114
   ]
  },
- "last_post": "2026-12-25T17:23:56.696848+00:00",
+ "last_post": "2026-12-25T19:27:10.492711+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
