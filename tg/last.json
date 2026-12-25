@@ -1,8 +1,12 @@
 {
- "t": "2026-12-25T21:14:42Z",
+ "t": "2026-12-25T22:29:58Z",
  "mode": "batch",
- "ok": [],
- "fail": [],
+ "ok": [
+  "лента: 68 историй, новых 5; Daily Faceoff 14, NHL.com 14, ProHockeyRumors 13, The Hockey News 7, RMNB 6, sports.yahoo.com 3, nhl.com 2, Sportsnet 2"
+ ],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "number:2026-12-24",
