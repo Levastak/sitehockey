@@ -1,6 +1,17 @@
-# Сергей Фёдоров, 18 декабря 2026 15:58 МСК
-player 8446788
-photos Sergei Fedorov 2009.jpg
-photos Sergei Fedorov.jpg
-photos Nagano 1998-Russia vs Czech Republic.jpg
-photos Jordan Staal Sergei Fedorov faceoff.jpg
+# Шестёркин и вратари «Рейнджерс», 25 декабря 2026 16:05 МСК
+player 8478048
+player 8468685
+url nyr-goalies-regular https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&limit=-1&cayenneExp=franchiseId=10%20and%20gameTypeId=2
+url nyr-goalies-playoffs https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&limit=-1&cayenneExp=franchiseId=10%20and%20gameTypeId=3
+url goalies-best-sv https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=false&isGame=false&limit=-1&factCayenneExp=gamesPlayed%3E=45%20and%20savePct%3E=0.928&cayenneExp=gameTypeId=2%20and%20seasonId%3E=19551956
+url nyr-goalie-records https://records.nhl.com/site/api/franchise-goalie-records?cayenneExp=franchiseId=10
+url nyr-1994-g4 https://api-web.nhle.com/v1/gamecenter/1993030414/landing
+url nyr-1994-final https://api-web.nhle.com/v1/schedule/playoff-series/19931994/o
+url nyr-2014-final https://api-web.nhle.com/v1/schedule/playoff-series/20132014/o
+url shesterkin-log-2020 https://api-web.nhle.com/v1/player/8478048/game-log/20192020/2
+url shesterkin-log-2027 https://api-web.nhle.com/v1/player/8478048/game-log/20262027/2
+url lundqvist-log-2006 https://api-web.nhle.com/v1/player/8468685/game-log/20052006/2
+photos Igor Shesterkin
+photos Henrik Lundqvist New York Rangers
+photos Mike Richter hockey
+photos Ed Giacomin
