@@ -1,10 +1,12 @@
 {
- "t": "2026-12-26T20:02:03Z",
+ "t": "2026-12-26T21:25:33Z",
  "mode": "batch",
  "ok": [
-  "vsm:2026-12-26"
+  "лента: 106 историй, новых 24; NHL.com 28, Daily Faceoff 16, ProHockeyRumors 16, Sportsnet 11, The Hockey News 8, RMNB 7, sports.yahoo.com 5, nhl.com 3"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "number:2026-12-25",
@@ -44,7 +46,7 @@
   {
    "key": "vsm:2026-12-26",
    "due": "26.12 20:30",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise",
