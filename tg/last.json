@@ -1,21 +1,23 @@
 {
- "t": "2026-12-25T22:29:58Z",
+ "t": "2026-12-26T14:04:30Z",
  "mode": "batch",
  "ok": [
-  "лента: 68 историй, новых 5; Daily Faceoff 14, NHL.com 14, ProHockeyRumors 13, The Hockey News 7, RMNB 6, sports.yahoo.com 3, nhl.com 2, Sportsnet 2"
+  "лента: 62 историй, новых 7; Daily Faceoff 13, NHL.com 12, ProHockeyRumors 11, The Hockey News 8, RMNB 4, nhl.com 3, foxsports.com 2, Sportsnet 1",
+  "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
+  "pause:2026-12-22:goalies"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
  ],
  "plan": [
   {
-   "key": "number:2026-12-24",
-   "due": "25.12 12:00",
+   "key": "number:2026-12-25",
+   "due": "26.12 12:00",
    "done": false
   },
   {
    "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
-   "due": "25.12 13:30",
+   "due": "26.12 13:30",
    "done": false
   },
   {
@@ -94,14 +96,29 @@
    "done": true
   },
   {
-   "key": "final:2026-12-26",
-   "due": "25.12 03:15",
-   "done": true
+   "key": "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
+   "due": "26.12 09:23",
+   "done": false
   },
   {
-   "key": "pause:2026-12-22:rookies",
-   "due": "25.12 16:00",
-   "done": true
+   "key": "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
+   "due": "26.12 10:03",
+   "done": false
+  },
+  {
+   "key": "feed:dailyfaceoff:vakia-lukas-tomka-suspended-five-world-junior-games-following-pre-tournament-hit",
+   "due": "26.12 10:43",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:goalies",
+   "due": "26.12 11:00",
+   "done": false
+  },
+  {
+   "key": "pause:2026-12-22:snipers",
+   "due": "26.12 14:00",
+   "done": false
   }
  ]
 }

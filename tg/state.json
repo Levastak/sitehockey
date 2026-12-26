@@ -1,24 +1,5 @@
 {
  "posted": {
-  "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": "2026-11-25T00:42:54Z",
-  "feed:dailyfaceoff:s-connor-mcmichael-brandon-carlo-pavel-buchnevich-jimmy-snuggerud-injury-updates": "2026-11-25T02:03:10Z",
-  "feed:prohockeyrumors:2026-11-cale-makar-practices-in-regular-jersey-html": "2026-11-25T03:25:22Z",
-  "am:2026-11-24": "2026-11-25T07:00:10Z",
-  "stars:2026-11-24": "2026-11-25T07:54:25Z",
-  "video:2026-11-24:russian_goal:6408853596112": "2026-11-25T08:24:32Z",
-  "rus:2026-11-24": "2026-11-25T08:54:49Z",
-  "number:2026-11-24": "2026-11-25T09:24:55Z",
-  "news:https://www.nhl.com/capitals/news/capitals-re-sign-jack-st-ivany": "2026-11-25T10:35:08Z",
-  "col:Где «Бостон» выигрывает в реализации": "2026-11-25T12:06:02Z",
-  "game:2026-11-25:2026020388": "2026-11-25T16:10:58Z",
-  "gl:2026-11-25:0": "2026-11-25T16:37:00Z",
-  "gl:2026-11-25:1": "2026-11-25T17:07:09Z",
-  "gl:2026-11-25:2": "2026-11-25T17:37:10Z",
-  "vsm:2026-11-25": "2026-11-25T18:07:14Z",
-  "final:2026-11-25": "2026-11-25T20:49:09Z",
-  "feed:sportsnet:hl-article-maple-leafs-marchenko-sissons-practised-in-regular-sweaters-wednesday": "2026-11-25T21:19:21Z",
-  "feed:nhl:colorado-avalanche-cale-makar-playing-status-report-november-25-2026": "2026-11-25T22:38:19Z",
-  "feed:sportsnet:hl-video-canucks-malhotra-updates-petterssons-timeline-says-ir-trip-is-an-option": "2026-11-25T23:58:31Z",
   "feed:dailyfaceoff:news-patrick-laine-nhl-surgery-lengthy-recovery-timeline-nhl": "2026-11-26T01:18:46Z",
   "feed:sportsnet:-article-maple-leafs-notebook-marchenko-ready-mckennas-ice-time-bobrovskys-reset": "2026-11-26T02:39:09Z",
   "result:2026020390": "2026-11-26T04:29:33Z",
@@ -428,66 +409,11 @@
   "pause:2026-12-22:russians": "2026-12-25T15:54:42Z",
   "feed:prohockeyrumors:2026-12-sabres-jack-quinn-continue-contract-extension-talks-html": "2026-12-25T17:22:49Z",
   "pause:2026-12-22:rookies": "2026-12-25T17:22:49Z",
-  "story:igor-shesterkin-rangers-goalies": "2026-12-25T19:27:01Z"
+  "story:igor-shesterkin-rangers-goalies": "2026-12-25T19:27:01Z",
+  "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html": "2026-12-26T14:04:30Z",
+  "pause:2026-12-22:goalies": "2026-12-26T14:04:30Z"
  },
  "messages": {
-  "feed:nhl:florida-panthers-aleksander-barkov-brad-marchard-injury-status-update-november-24-2026": [
-   686
-  ],
-  "feed:dailyfaceoff:s-connor-mcmichael-brandon-carlo-pavel-buchnevich-jimmy-snuggerud-injury-updates": [
-   687
-  ],
-  "feed:prohockeyrumors:2026-11-cale-makar-practices-in-regular-jersey-html": [
-   688
-  ],
-  "am:2026-11-24": [
-   689
-  ],
-  "stars:2026-11-24": [
-   690
-  ],
-  "video:2026-11-24:russian_goal:6408853596112": [
-   691
-  ],
-  "rus:2026-11-24": [
-   692
-  ],
-  "number:2026-11-24": [
-   693
-  ],
-  "news:https://www.nhl.com/capitals/news/capitals-re-sign-jack-st-ivany": [
-   694
-  ],
-  "col:Где «Бостон» выигрывает в реализации": [
-   695
-  ],
-  "game:2026-11-25:2026020388": [
-   696
-  ],
-  "gl:2026-11-25:0": [
-   697
-  ],
-  "gl:2026-11-25:1": [
-   698
-  ],
-  "gl:2026-11-25:2": [
-   699
-  ],
-  "vsm:2026-11-25": [
-   700
-  ],
-  "final:2026-11-25": [
-   701
-  ],
-  "feed:sportsnet:hl-article-maple-leafs-marchenko-sissons-practised-in-regular-sweaters-wednesday": [
-   702
-  ],
-  "feed:nhl:colorado-avalanche-cale-makar-playing-status-report-november-25-2026": [
-   703
-  ],
-  "feed:sportsnet:hl-video-canucks-malhotra-updates-petterssons-timeline-says-ir-trip-is-an-option": [
-   704
-  ],
   "feed:dailyfaceoff:news-patrick-laine-nhl-surgery-lengthy-recovery-timeline-nhl": [
    705
   ],
@@ -1717,9 +1643,15 @@
   ],
   "story:igor-shesterkin-rangers-goalies": [
    1114
+  ],
+  "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html": [
+   1115
+  ],
+  "pause:2026-12-22:goalies": [
+   1116
   ]
  },
- "last_post": "2026-12-25T19:27:10.492711+00:00",
+ "last_post": "2026-12-26T14:05:03.363342+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1771,7 +1703,6 @@
   ]
  ],
  "video_clips": {
-  "6408853596112": "2026-11-25T08:24:32Z",
   "6408901524112": "2026-11-26T04:29:33Z",
   "6408899584112": "2026-11-26T11:30:51Z",
   "6408897972112": "2026-11-26T14:31:37Z",
