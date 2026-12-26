@@ -417,7 +417,8 @@
   "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan": "2026-12-26T16:37:54Z",
   "game:2026-12-26:2026020601": "2026-12-26T16:37:54Z",
   "gl:2026-12-26:0": "2026-12-26T18:19:42Z",
-  "gl:2026-12-26:1": "2026-12-26T18:19:42Z"
+  "gl:2026-12-26:1": "2026-12-26T18:19:42Z",
+  "vsm:2026-12-26": "2026-12-26T20:02:03Z"
  },
  "messages": {
   "feed:dailyfaceoff:news-patrick-laine-nhl-surgery-lengthy-recovery-timeline-nhl": [
@@ -1673,9 +1674,12 @@
   ],
   "gl:2026-12-26:1": [
    1122
+  ],
+  "vsm:2026-12-26": [
+   1123
   ]
  },
- "last_post": "2026-12-26T18:20:14.523797+00:00",
+ "last_post": "2026-12-26T20:02:45.040618+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
