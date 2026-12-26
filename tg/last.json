@@ -1,14 +1,11 @@
 {
- "t": "2026-12-26T14:04:30Z",
+ "t": "2026-12-26T15:05:05Z",
  "mode": "batch",
  "ok": [
-  "лента: 62 историй, новых 7; Daily Faceoff 13, NHL.com 12, ProHockeyRumors 11, The Hockey News 8, RMNB 4, nhl.com 3, foxsports.com 2, Sportsnet 1",
-  "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
-  "pause:2026-12-22:goalies"
+  "number:2026-12-25",
+  "pause:2026-12-22:snipers"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-25",
@@ -98,7 +95,7 @@
   {
    "key": "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
    "due": "26.12 09:23",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
@@ -113,7 +110,7 @@
   {
    "key": "pause:2026-12-22:goalies",
    "due": "26.12 11:00",
-   "done": false
+   "done": true
   },
   {
    "key": "pause:2026-12-22:snipers",

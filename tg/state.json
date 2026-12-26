@@ -411,7 +411,9 @@
   "pause:2026-12-22:rookies": "2026-12-25T17:22:49Z",
   "story:igor-shesterkin-rangers-goalies": "2026-12-25T19:27:01Z",
   "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html": "2026-12-26T14:04:30Z",
-  "pause:2026-12-22:goalies": "2026-12-26T14:04:30Z"
+  "pause:2026-12-22:goalies": "2026-12-26T14:04:30Z",
+  "number:2026-12-25": "2026-12-26T15:05:05Z",
+  "pause:2026-12-22:snipers": "2026-12-26T15:05:05Z"
  },
  "messages": {
   "feed:dailyfaceoff:news-patrick-laine-nhl-surgery-lengthy-recovery-timeline-nhl": [
@@ -1649,9 +1651,15 @@
   ],
   "pause:2026-12-22:goalies": [
    1116
+  ],
+  "number:2026-12-25": [
+   1117
+  ],
+  "pause:2026-12-22:snipers": [
+   1118
   ]
  },
- "last_post": "2026-12-26T14:05:03.363342+00:00",
+ "last_post": "2026-12-26T15:05:35.325392+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1675,10 +1683,6 @@
  "num_hist": [
   [
    "goalie_hd",
-   "OTT"
-  ],
-  [
-   "goalie_hd",
    "CHI"
   ],
   [
@@ -1700,6 +1704,10 @@
   [
    "goals_no_shots",
    "EDM"
+  ],
+  [
+   "team_distance",
+   "MTL,CBJ"
   ]
  ],
  "video_clips": {
