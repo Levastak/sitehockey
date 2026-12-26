@@ -413,7 +413,9 @@
   "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html": "2026-12-26T14:04:30Z",
   "pause:2026-12-22:goalies": "2026-12-26T14:04:30Z",
   "number:2026-12-25": "2026-12-26T15:05:05Z",
-  "pause:2026-12-22:snipers": "2026-12-26T15:05:05Z"
+  "pause:2026-12-22:snipers": "2026-12-26T15:05:05Z",
+  "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan": "2026-12-26T16:37:54Z",
+  "game:2026-12-26:2026020601": "2026-12-26T16:37:54Z"
  },
  "messages": {
   "feed:dailyfaceoff:news-patrick-laine-nhl-surgery-lengthy-recovery-timeline-nhl": [
@@ -1657,9 +1659,15 @@
   ],
   "pause:2026-12-22:snipers": [
    1118
+  ],
+  "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan": [
+   1119
+  ],
+  "game:2026-12-26:2026020601": [
+   1120
   ]
  },
- "last_post": "2026-12-26T15:05:35.325392+00:00",
+ "last_post": "2026-12-26T16:38:27.754631+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

@@ -1,16 +1,19 @@
 {
- "t": "2026-12-26T15:05:05Z",
+ "t": "2026-12-26T16:37:54Z",
  "mode": "batch",
  "ok": [
-  "number:2026-12-25",
-  "pause:2026-12-22:snipers"
+  "лента: 71 историй, новых 15; NHL.com 16, ProHockeyRumors 14, Daily Faceoff 12, The Hockey News 10, RMNB 4, Sportsnet 2, msn.com 2, nytimes.com 2",
+  "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
+  "game:2026-12-26:2026020601"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "number:2026-12-25",
    "due": "26.12 12:00",
-   "done": false
+   "done": true
   },
   {
    "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
@@ -115,7 +118,7 @@
   {
    "key": "pause:2026-12-22:snipers",
    "due": "26.12 14:00",
-   "done": false
+   "done": true
   }
  ]
 }
