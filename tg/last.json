@@ -1,14 +1,11 @@
 {
- "t": "2026-12-26T16:37:54Z",
+ "t": "2026-12-26T18:19:42Z",
  "mode": "batch",
  "ok": [
-  "лента: 71 историй, новых 15; NHL.com 16, ProHockeyRumors 14, Daily Faceoff 12, The Hockey News 10, RMNB 4, Sportsnet 2, msn.com 2, nytimes.com 2",
-  "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
-  "game:2026-12-26:2026020601"
+  "gl:2026-12-26:0",
+  "gl:2026-12-26:1"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "number:2026-12-25",
@@ -33,7 +30,7 @@
   {
    "key": "game:2026-12-26:2026020601",
    "due": "26.12 19:00",
-   "done": false
+   "done": true
   },
   {
    "key": "gl:2026-12-26:0",
@@ -103,7 +100,7 @@
   {
    "key": "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
    "due": "26.12 10:03",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:vakia-lukas-tomka-suspended-five-world-junior-games-following-pre-tournament-hit",
