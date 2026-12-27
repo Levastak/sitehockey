@@ -1,19 +1,16 @@
 {
- "t": "2026-12-27T14:23:30Z",
+ "t": "2026-12-27T15:31:20Z",
  "mode": "batch",
  "ok": [
-  "лента: 171 историй, новых 5; Sportsnet 47, NHL.com 45, Daily Faceoff 20, ProHockeyRumors 19, RMNB 13, The Hockey News 9, sports.yahoo.com 6, nhl.com 3",
-  "am:2026-12-26"
+  "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
+  "stars:2026-12-26"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>",
-  "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-26",
    "due": "27.12 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-26",
@@ -81,26 +78,6 @@
    "done": false
   },
   {
-   "key": "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover",
-   "due": "24.12 13:03",
-   "done": true
-  },
-  {
-   "key": "feed:sportsnet:nhl-article-gary-bettman-addresses-rangers-officiating-complaint",
-   "due": "24.12 13:23",
-   "done": true
-  },
-  {
-   "key": "feed:dailyfaceoff:ious-stanley-cup-winners-stood-christmas-break-nhl-standings-carolina-hurricanes",
-   "due": "24.12 14:43",
-   "done": true
-  },
-  {
-   "key": "feed:rmnb:2026-12-23-alex-ovechkin-iph-co-founder-ice-performance-hockey-mvo-stick",
-   "due": "24.12 18:11",
-   "done": true
-  },
-  {
    "key": "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
    "due": "25.12 09:22",
    "done": true
@@ -138,6 +115,16 @@
   {
    "key": "feed:sportsnet:nhl-article-sabres-josh-norris-exits-late-vs-devils-with-apparent-injury",
    "due": "27.12 10:07",
+   "done": false
+  },
+  {
+   "key": "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
+   "due": "27.12 18:12",
+   "done": false
+  },
+  {
+   "key": "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html",
+   "due": "27.12 18:52",
    "done": false
   }
  ]
