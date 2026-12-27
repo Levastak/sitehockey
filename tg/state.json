@@ -410,7 +410,8 @@
   "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon": "2026-12-27T15:31:20Z",
   "stars:2026-12-26": "2026-12-27T15:31:20Z",
   "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html": "2026-12-27T17:05:06Z",
-  "video:2026-12-26:hattrick:6410208658112": "2026-12-27T17:05:06Z"
+  "video:2026-12-26:hattrick:6410208658112": "2026-12-27T17:05:06Z",
+  "news:https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/": "2026-12-27T18:34:37Z"
  },
  "messages": {
   "feed:nhl:brenden-dillion-suspended-four-games-for-actions-in-devils-blue-jackets-game": [
@@ -1645,9 +1646,12 @@
   ],
   "video:2026-12-26:hattrick:6410208658112": [
    1128
+  ],
+  "news:https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/": [
+   1129
   ]
  },
- "last_post": "2026-12-27T17:06:51.138408+00:00",
+ "last_post": "2026-12-27T18:34:38.685530+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
