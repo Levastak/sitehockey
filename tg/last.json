@@ -1,27 +1,44 @@
 {
- "t": "2026-12-26T21:25:33Z",
+ "t": "2026-12-27T14:23:30Z",
  "mode": "batch",
  "ok": [
-  "лента: 106 историй, новых 24; NHL.com 28, Daily Faceoff 16, ProHockeyRumors 16, Sportsnet 11, The Hockey News 8, RMNB 7, sports.yahoo.com 5, nhl.com 3"
+  "лента: 171 историй, новых 5; Sportsnet 47, NHL.com 45, Daily Faceoff 20, ProHockeyRumors 19, RMNB 13, The Hockey News 9, sports.yahoo.com 6, nhl.com 3",
+  "am:2026-12-26"
  ],
  "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
+  "feed espn: <HTTPError 403: 'Forbidden'>",
+  "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
  ],
  "plan": [
   {
-   "key": "number:2026-12-25",
-   "due": "26.12 12:00",
-   "done": true
-  },
-  {
-   "key": "news:https://www.dailyfaceoff.com/news/sergei-bobrovsky-toronto-maple-leafs-12-game-losing-streak-team-record-jonathan-bernier-nhl",
-   "due": "26.12 13:30",
+   "key": "am:2026-12-26",
+   "due": "27.12 09:45",
    "done": false
   },
   {
-   "key": "col:«Эдмонтон» мало бросает и много забивает. Везение или класс?",
-   "due": "23.12 15:00",
-   "done": true
+   "key": "stars:2026-12-26",
+   "due": "27.12 10:45",
+   "done": false
+  },
+  {
+   "key": "rus:2026-12-26",
+   "due": "27.12 11:30",
+   "done": false
+  },
+  {
+   "key": "number:2026-12-26",
+   "due": "27.12 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/",
+   "due": "27.12 13:30",
+   "done": false
+  },
+  {
+   "key": "col:«Баффало» выиграл всё, «Нью-Джерси» не набрал ни очка",
+   "due": "27.12 15:00",
+   "done": false
   },
   {
    "key": "story:igor-shesterkin-rangers-goalies",
@@ -29,34 +46,39 @@
    "done": true
   },
   {
-   "key": "game:2026-12-26:2026020601",
-   "due": "26.12 19:00",
-   "done": true
+   "key": "game:2026-12-27:2026020615",
+   "due": "27.12 19:00",
+   "done": false
   },
   {
-   "key": "gl:2026-12-26:0",
-   "due": "26.12 19:30",
-   "done": true
+   "key": "gl:2026-12-27:0",
+   "due": "27.12 19:30",
+   "done": false
   },
   {
-   "key": "gl:2026-12-26:1",
-   "due": "26.12 20:00",
-   "done": true
+   "key": "gl:2026-12-27:1",
+   "due": "27.12 20:00",
+   "done": false
   },
   {
-   "key": "vsm:2026-12-26",
-   "due": "26.12 20:30",
-   "done": true
+   "key": "vsm:2026-12-27",
+   "due": "27.12 20:30",
+   "done": false
   },
   {
-   "key": "feed:sportsnet:nhl-article-jets-scheifele-scores-shootout-winner-in-1000th-game-with-franchise",
-   "due": "23.12 11:55",
-   "done": true
+   "key": "video:2026-12-26:hattrick:6410208658112",
+   "due": "27.12 11:00",
+   "done": false
   },
   {
-   "key": "feed:nhl:san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
-   "due": "23.12 12:35",
-   "done": true
+   "key": "video:2026-12-26:ot_winner:6410214268112",
+   "due": "27.12 14:30",
+   "done": false
+  },
+  {
+   "key": "video:2026-12-26:russian_goal:6410208363112",
+   "due": "27.12 17:30",
+   "done": false
   },
   {
    "key": "feed:rmnb:2026-12-23-alex-ovechkin-husky-puppies-voice-magazine-new-years-cover",
@@ -109,9 +131,14 @@
    "done": false
   },
   {
-   "key": "pause:2026-12-22:snipers",
-   "due": "26.12 14:00",
-   "done": true
+   "key": "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land",
+   "due": "27.12 09:27",
+   "done": false
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-sabres-josh-norris-exits-late-vs-devils-with-apparent-injury",
+   "due": "27.12 10:07",
+   "done": false
   }
  ]
 }
