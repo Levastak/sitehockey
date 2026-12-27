@@ -1,6 +1,1091 @@
 {
-"t": "2026-12-26T23:40:32Z",
+"t": "2026-12-27T06:15:19Z",
 "items": [
+{
+"id": "nhl:vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Celebrini pushes point streak to 14, lifts Sharks past Golden Knights in shootout",
+"summary": "SAN JOSE -- Macklin Celebrini extended his point streak to 14 games, then scored the only goal of the shootout to give the San Jose Sharks their sixth straight win, 4-3 against the Vegas Golden Knights at SAP Center on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798351504/prd/nembjtutjkgbamo77qdn",
+"url": "https://www.nhl.com/news/vegas-golden-knights-san-jose-sharks-game-recap-december-26-2026",
+"time": "2026-12-27T06:06:05.044Z",
+"kind": "recap",
+"tags": [
+"nhl",
+"2026-27",
+"nhl-created",
+"news",
+"game-recap",
+"teamid-54",
+"teamid-28",
+"gameid-2026020611"
+]
+},
+{
+"id": "sportsnet:nhl-video-tight-knit-group-flames-pachal-on-win-over-canucks-support-from-team",
+"source": "Sportsnet",
+"title": "‘Tight-knit group’: Flames’ Pachal on win over Canucks, support from team",
+"summary": "Calgary Flames defenceman Brayden Pachal talks with Brendan Parker after the Flames’ 2-1 win over the Vancouver Canucks about his team finding a way to win, his fight with Chase Wouters, and the support of his teammates.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410216534112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/tight-knit-group-flames-pachal-on-win-over-canucks-support-from-team/",
+"time": "2026-12-27T06:02:46Z",
+"kind": "story",
+"tags": [],
+"body": "Calgary Flames defenceman Brayden Pachal talks with Brendan Parker after the Flames’ 2-1 win over the Vancouver Canucks about his team finding a way to win, his fight with Chase Wouters, and the support of his teammates."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-kings-4-mammoth-0",
+"source": "Sportsnet",
+"title": "NHL Highlights: Kings 4, Mammoth 0",
+"summary": "Kevin Fiala and Adrian Kempe each scored twice, while Anton Forsberg recorded a 31-save shutout to lead the Los Angeles Kings to a 4-0 win over the Utah Mammoth.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410217029112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-kings-4-mammoth-0/",
+"time": "2026-12-27T06:00:26Z",
+"kind": "story",
+"tags": [],
+"body": "Kevin Fiala and Adrian Kempe each scored twice, while Anton Forsberg recorded a 31-save shutout to lead the Los Angeles Kings to a 4-0 win over the Utah Mammoth."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-sharks-4-golden-knights-3-so-2",
+"source": "Sportsnet",
+"title": "NHL Highlights: Sharks 4, Golden Knights 3 (SO)",
+"summary": "Macklin Celebrini scores the shootout winner as the San Jose Sharks edge the Vegas Golden Knights 4-3, with Alexander Wennberg contributing two assists in the victory.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410216936112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-sharks-4-golden-knights-3-so-2/",
+"time": "2026-12-27T05:59:42Z",
+"kind": "story",
+"tags": [],
+"body": "Macklin Celebrini scores the shootout winner as the San Jose Sharks edge the Vegas Golden Knights 4-3, with Alexander Wennberg contributing two assists in the victory."
+},
+{
+"id": "nhl:vancouver-canucks-calgary-flames-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
+"summary": "CALGARY -- Jake Middleton broke a tie at 13:35 of the third period for the Calgary Flames, who ended a five-game skid with a 2-1 win against the Vancouver Canucks at Scotiabank Saddledome on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/meo87muf4ytccoskx5sy",
+"url": "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026",
+"time": "2026-12-27T05:56:54.152Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-23",
+"teamid-20",
+"gameid-2026020609"
+]
+},
+{
+"id": "nhl:utah-mammoth-los-angeles-kings-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Forsberg makes 31 saves, Kings blank Mammoth",
+"summary": "LOS ANGELES -- Anton Forsberg made 31 saves for his first shutout of the season in the Los Angeles Kings’ 4-0 win against the Utah Mammoth at Crypto.com Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798350704/prd/e66iphtaes7l8dshfjms",
+"url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-recap-december-26-2026",
+"time": "2026-12-27T05:56:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-68",
+"teamid-26",
+"gameid-2026020610"
+]
+},
+{
+"id": "nhl:san-jose-sharks-antti-niemi-helmet-decal",
+"source": "NHL.com",
+"title": "Sharks wear helmet decals to honor late goalie Niemi",
+"summary": "The San Jose Sharks wore special No. 31 decals on their helmets on Saturday in honor of late goaltender Antti Niemi.\nThe first-ever Finnish-born goalie to win the Stanley Cup died on Dec. 19 at age 43. He spent five of his 12 NHL seasons with the Sharks.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/x0gwsw1mnjsvuc7jecxy",
+"url": "https://www.nhl.com/news/san-jose-sharks-antti-niemi-helmet-decal",
+"time": "2026-12-27T05:52:35.311Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"playerid-8474550",
+"teamid-28",
+"short-shifts",
+"news"
+],
+"body": "Finnish-born netminder was one of best in San Jose's franchise history The San Jose Sharks wore special No. 31 decals on their helmets on Saturday in honor of late goaltender Antti Niemi . The first-ever Finnish-born goalie to win the Stanley Cup died on Dec. 19 at age 43. He spent five of his 12 NHL seasons with the Sharks. After winning the Cup with the Chicago Blackhawks in 2010, Niemi signed with San Jose as a free agent and paid immediate dividends. The fan favorite, known as \"Nemo\" posted a 163-92-35 record, 91.7 save percentage and 2.40 goals-against average, helping the Sharks reach the Stanley Cup Playoffs in four of his five seasons with the team. He finished third in the Vezina Trophy voting for the 2012-2013 season. The team also held a moment of silence for Niemi before the game. After the moment passed, fans cheered and could be heard chanting \"Nemo\" in the stands ."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-flames-2-canucks-1",
+"source": "Sportsnet",
+"title": "NHL Highlights: Flames 2, Canucks 1",
+"summary": "Simon Nemec had a goal and assist, while Jake Middleton scored the game-winner, and Dustin Wolf stopped 23 of 24 shots, as the Calgary Flames took a 2-1 win over the Vancouver Canucks.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410216140112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-flames-2-canucks-1/",
+"time": "2026-12-27T05:46:25Z",
+"kind": "story",
+"tags": [],
+"body": "Simon Nemec had a goal and assist, while Jake Middleton scored the game-winner, and Dustin Wolf stopped 23 of 24 shots, as the Calgary Flames took a 2-1 win over the Vancouver Canucks."
+},
+{
+"id": "rmnb:2026-12-27-rasmus-sandin-two-goals-game-blue-jackets",
+"source": "RMNB",
+"title": "Rasmus Sandin scores highlight-reel goal and accidental 186-foot empty-netter in first career multi-goal game: ‘The second wasn’t even on purpose’",
+"summary": "WASHINGTON, DC — Rasmus Sandin made a splash on Saturday night, returning from the holiday break to score a pair of goals for the Capitals in a 6-4 win over the Columbus Blue Jackets. With the Capitals down 3-1 early in the second period, Sandin got his first goal of the season in stylish fashion",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/03/file-rasmus-sandin-warmups-aland-7488.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2026/12/27/rasmus-sandin-two-goals-game-blue-jackets/",
+"time": "2026-12-27T05:37:34Z",
+"kind": "story",
+"tags": [
+"News",
+"featured",
+"Highlight-Reel Goal",
+"Multi-Goal Game",
+"Rasmus Sandin",
+"Washington Capitals",
+"Washington Capitals vs Columbus Blue Jackets – 26 Dec 2026"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google WASHINGTON, DC — Rasmus Sandin made a splash on Saturday night, returning from the holiday break to score a pair of goals for the Capitals in a 6-4 win over the Columbus Blue Jackets . With the Capitals down 3-1 early in the second period, Sandin got his first goal of the season in stylish fashion off a pass from Dylan Strome . Sandin knocked the puck into open space past Blue Jackets forward Jack Williams and weaved around him —- Williams barely had time to turn around before Sandin launched a snapshot into the net. Sandin credited Strome for the assist before admitting that he’d been scrambling on what proved a memorable goal. “Stromer makes those plays all the time, I feel like, so I was kind of just waiting for the puck there,” Sandin said with a chuckle. “(He) made a great pass, and then, I don’t know, I kind of panicked myself a little bit. Luckily, it went by him, and I’m happy to get that one for sure.” Head coach Spencer Carbery, meanwhile, was more effusive in his praise of Sandin. “That play was a heck of a play,” Carbery said. “For him to grab that in the midair, put it in behind the defender — so you do all that part. You get yourself into a spot where you can shoot it. And the shot, we had the perfect view from the bench. It was just perfect low glove. He’s played real well for us for the most part coming back from the injury, and tonight, that was a big moment, and he steps up and makes a big play for us.” Sandin’s goal began what became a four-goal second period for the Capitals, allowing the team to overcome a tenuous first period to secure a win. “Now the building comes alive,” said Carbery. “Now there’s belief. Now it’s a one goal game, and that I think that’s a key mom",
+"og_tried": true
+},
+{
+"id": "sportsnet:nhl-video-flames-middleton-breaks-deadlock-late-against-canucks",
+"source": "Sportsnet",
+"title": "Flames’ Middleton breaks deadlock late against Canucks",
+"summary": "Jake Middleton breaks a 1-1 tie with a late third-period goal, assisted by Morgan Frost and Simon Nemec, to put the Flames ahead of the Canucks.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410217302112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/flames-middleton-breaks-deadlock-late-against-canucks/",
+"time": "2026-12-27T05:35:56Z",
+"kind": "story",
+"tags": [],
+"body": "Jake Middleton breaks a 1-1 tie with a late third-period goal, assisted by Morgan Frost and Simon Nemec, to put the Flames ahead of the Canucks."
+},
+{
+"id": "sportsnet:canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin",
+"source": "Sportsnet",
+"title": "Canadiens’ climb to reach expectations steepens with Slafkovsky, Larkin injuries",
+"summary": "After injuries to Juraj Slafkovsky and Dylan Larkin, Martin St. Louis’ post-game demeanour was telling. The Canadiens’ challenge to meet their expectations now becomes greater, writes Eric Engels.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Habs-5.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/",
+"time": "2026-12-27T05:31:21Z",
+"kind": "story",
+"tags": [
+"Game coverage - recap"
+],
+"body": "MONTREAL— Martin St. Louis’ post-game disposition was more telling than anything he said after his Montreal Canadiens snuck away with two precious points on Saturday night. The coach wasn’t exactly all smiles after his team surrendered two leads and lost two key players in this 3-2 overtime win over the Toronto Maple Leafs, nor should he have been. On Dylan Larkin — who extended his point streak to eight games in the first period before leaving with 6:24 remaining in the third — and Juraj Slafkovsky, who left in the 18th minute of play, St. Louis said, “Those players are being evaluated, and I’d be very surprised if they played (Sunday against the Dallas Stars).” On the game, he added, “We had some good moments, some less good ones, and with everything that happened, I’m happy we won.” You’d have never known just by looking at his face as he said those words. Maybe it’s because St. Louis justifiably expected more from the Canadiens, who were playing a downtrodden Toronto Maple Leafs team that came to town riding a six-game winless streak. Or maybe it’s because the Canadiens have left him wanting with every game they’ve played of late, no matter their opponent. Hey, grabbing 11 of 14 available points over their last seven games was anything but bad, and it was certainly crucial to undo some of the damage done by only collecting three of 20 over the preceding 10-game stretch. But the Canadiens have been anything but convincing through all of it. “It’s not an easy league,” St. Louis acknowledged, echoing thoughts he shared earlier on Saturday. He stressed how competitive the Atlantic Division and Eastern Conference are and how little margin for error there is in the morning, and then after another tough game at night said, “In general, we’re doing enough good things to go "
+},
+{
+"id": "nhl:columbus-blue-jackets-washington-capitals-game-recap-december-26-2026-x4957",
+"source": "NHL.com",
+"title": "Tuch has hat trick, Capitals rally four goals in second period to top Blue Jackets",
+"summary": "WASHINGTON -- Alex Tuch had a hat trick and the Washington Capitals used a four-goal second period to rally past the Columbus Blue Jackets for a 6-4 victory at Capital One Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/c7taaxi6mdwerwhcs2bp",
+"url": "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026-x4957",
+"time": "2026-12-27T05:24:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"news",
+"game-recap",
+"teamid-29",
+"teamid-15",
+"gameid-2026020605",
+"cbj-created"
+]
+},
+{
+"id": "nhl:columbus-blue-jackets-washington-capitals-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Tuch has hat trick, Capitals score four in second to top Blue Jackets",
+"summary": "WASHINGTON -- Alex Tuch had a hat trick and the Washington Capitals used a four-goal second period to rally past the Columbus Blue Jackets for a 6-4 victory at Capital One Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798342133/prd/qbrhpbe6hheehr33qeon",
+"url": "https://www.nhl.com/news/columbus-blue-jackets-washington-capitals-game-recap-december-26-2026",
+"time": "2026-12-27T05:24:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-29",
+"teamid-15",
+"gameid-2026020605"
+]
+},
+{
+"id": "sportsnet:nhl-article-alex-tuch-leading-way-for-capitals-offence-in-first-season-with-team",
+"source": "Sportsnet",
+"title": "Alex Tuch leading way for Capitals’ offence in first season with team",
+"summary": "Through 35 games, Alex Tuch’s done everything, and more, that the Washington Capitals could have wanted.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-95-1.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/alex-tuch-leading-way-for-capitals-offence-in-first-season-with-team/",
+"time": "2026-12-27T05:22:03Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "WASHINGTON — When Alex Tuch joined the Washington Capitals in the off-season, it was with the expectation that he’d help bolster the offence for a team that needed more skill in its forward corps. Through 35 games, Tuch’s done everything, and more, that the Capitals could have wanted. He had a hat trick Saturday night in a 6-4 win over the Columbus Blue Jackets, which was his fifth multi-goal game since joining the team this year. With 19 goals so far this season, he’s now firmly the team’s leading goal-scorer this year. “He plays in all situations,\" centre Dylan Strome said. \"He plays five-on-six, six-on-five, obviously he’s first over the boards for the penalty kill and the power play. He’s meant a lot. You can’t undersell how much he’s done for this team, with the minutes he’s been playing and obviously the way he’s producing. We’re lucky to have him on our team and we’re thankful he signed here.” The Capitals trailed 3-1 at the end of the first period, their lone goal coming from Tuch, but rallied with a four-goal second period. Tuch scored twice, at even strength and on the power play, to put the Capitals ahead with a lead they wouldn't relinquish. Washington also notably controlled possession with Tuch and his linemates, Ilya Protas and Ryan Leonard, on the ice against the Blue Jackets. That veteran play with two young players has been a massive boost to the lineup as well. “I noticed him multiple times on our bench being vocal, saying just the right things to try to muster up enthusiasm (and) energy for our group when you’re down in the game,\" coach Spencer Carbery said. \"Everybody’s gripping it a little bit, and he not only says it, he goes out and does something about it, scoring a couple massive goals.” Tuch, who signed an eight-year, $84 million deal this off"
+},
+{
+"id": "sportsnet:nhl-article-canucks-arshdeep-bains-exits-vs-flames-with-apparent-injury",
+"source": "Sportsnet",
+"title": "Canucks’ Arshdeep Bains exits vs. Flames with apparent injury",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177507057.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/canucks-arshdeep-bains-exits-vs-flames-with-apparent-injury/",
+"time": "2026-12-27T05:21:06Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "The Vancouver Canucks were forced to close out Saturday's game against the Calgary Flames without forward Arshdeep Bains . Bains left the game with just over five minutes remaining in the second period after taking a big hit from Flames defenceman Brayden Pachal in the Calgary end. Pachal delivered the check as Bains skated with the puck along the boards, sending the fourth-year winger to the ice. Bains slowly got to his feet and skated to the Vancouver bench while teammate Chase Wouters came to his defence, engaging Pachal in a fight. Wouters was handed an instigator penalty on the play, and the Flames scored on the ensuing power play. The 25-year-old Bains did not return for the period and was ruled out by the Canucks as the third period got underway. Vancouver did not, however, provide any specifics on a potential injury. Bains had logged 8:18 of ice time before leaving, throwing two hits. The left-shot forward has three goals and three assists in 21 games this season."
+},
+{
+"id": "sportsnet:nhl-video-pachal-and-wouters-go-toe-to-toe-after-massive-hit-on-bains",
+"source": "Sportsnet",
+"title": "Pachal and Wouters go toe-to-toe after massive hit on Bains",
+"summary": "Watch as Chase Wouters and Brayden Pachal exchange blows after Pachal delivers a crushing hit on Canucks forward Arshdeep Bains.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410216299112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/pachal-and-wouters-go-toe-to-toe-after-massive-hit-on-bains/",
+"time": "2026-12-27T05:09:52Z",
+"kind": "story",
+"tags": [],
+"body": "Watch as Chase Wouters and Brayden Pachal exchange blows after Pachal delivers a crushing hit on Canucks forward Arshdeep Bains."
+},
+{
+"id": "nhl:toronto-maple-leafs-montreal-canadiens-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Canadiens recover, top Maple Leafs in OT after Matthews ties it late",
+"summary": "MONTREAL -- Zachary Bolduc scored at 2:44 of overtime, and the Montreal Canadiens recovered for a 3-2 win against the Toronto Maple Leafs after Auston Matthews’ tying goal with two minutes left in the third period at Bell Centre on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798342602/prd/isjoxbtngfbmkx99lizx",
+"url": "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-game-recap-december-26-2026",
+"time": "2026-12-27T05:05:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-10",
+"teamid-8",
+"gameid-2026020604"
+]
+},
+{
+"id": "nhl:utah-mammoth-anders-lee-nhl-winter-classic-stirs-football-memories",
+"source": "NHL.com",
+"title": "Lee recalls football days ahead of Winter Classic with Mammoth",
+"summary": "Anders Lee has always been a natural athlete, so much so that his life could have gone in an entirely different direction two decades ago.\nBesides playing hockey, the Utah Mammoth forward was once upon a time a middle school student who competed in speedskating events across the United States.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798043000/prd/b53jaycgnmauzqsldkmn",
+"url": "https://www.nhl.com/news/utah-mammoth-anders-lee-nhl-winter-classic-stirs-football-memories",
+"time": "2026-12-27T05:00:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"winter-classic",
+"playerid-8475314",
+"teamid-68",
+"nhl-insider"
+],
+"body": "The Long Read: Former standout quarterback eager to play at University of Utah’s gridiron home Anders Lee has always been a natural athlete, so much so that his life could have gone in an entirely different direction two decades ago. Besides playing hockey, the Utah Mammoth forward was once upon a time a middle school student who competed in speedskating events across the United States. A few years after that, he was a star infielder and pitcher for the Edina High School baseball team. And then there was football. As a senior, Lee passed for 1,982 yards, rushed for 1,105 and factored into 37 touchdowns in 10 games. He was recognized as 2008 Minnesota Football Player of the Year. Those vivid football memories will come to the forefront when Lee and the Utah Mammoth play the Colorado Avalanche in the Discover NHL Winter Classic at Rice-Eccles Stadium, home of the University of Utah football team, in Salt Lake City on Thursday (6 p.m. ET; HBO MAX, truTV, TNT, SN, TVAS). “(After I signed with the Mammoth), I was getting texts saying, ‘We’ll see you at New Year’s, we’ll see you at New Year’s,’ and I had no idea,” Lee said. “I’m like, ‘Why is everyone going to see me at New Year’s?’ But it’s great. That’ll be really fun. I’m pumped about that.” Despite serious interest to play football from schools like the University of Minnesota and Northern Illinois, Lee took the college hockey route at Notre Dame after he had 238 points (106 goals, 132 assists) in high school, including his time at St. Thomas Academy. The decision obviously worked out for the best; Lee was named Notre Dame captain as a junior and later selected by the New York Islanders in the sixth round (No. 152) of the 2009 NHL Draft. He went on to become among their all-time leaders in games (923, 5th), goals (308, 4t"
+},
+{
+"id": "nhl:jim-nill-talks-dallas-stars-outlook-injuries-in-nhl-com-exclusive",
+"source": "NHL.com",
+"title": "Nill talks Stars' outlook, injuries in NHL.com exclusive",
+"summary": "DALLAS -- Since Dallas Stars general manager Jim Nill hired Glen Gulutzan as coach in the summer of 2025, the Stars have yet to play a single game with a fully healthy roster. Despite that fact, Dallas has followed up its 112-point regular-season in 2025-26 with a strong 22-12-2 start",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798067658/prd/ofakqgzvldh7288e0iin",
+"url": "https://www.nhl.com/news/jim-nill-talks-dallas-stars-outlook-injuries-in-nhl-com-exclusive",
+"time": "2026-12-27T05:00:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"playerid-8449884",
+"teamid-25"
+],
+"body": "DALLAS -- Since Dallas Stars general manager Jim Nill hired Glen Gulutzan as coach in the summer of 2025, the Stars have yet to play a single game with a fully healthy roster. Despite that fact, Dallas has followed up its 112-point regular-season in 2025-26 with a strong 22-12-2 start this season. The injuries have allowed Nill to learn about the depth of the team and the identity of the current roster. Those lessons provide optimism, Nill says, about his team's chances to make a fourth deep playoff run in the last five seasons. \"Well, I know we're a very resilient group,\" Nill told NHL.com prior to the holiday break. \"I've known that for a few years. Really, we haven't had our team together yet. Right from the start, we've lost players due to injury.\" Each of the Stars' top three scorers from the 2026 Stanley Cup Playoffs is currently injured. Matt Duchene (core surgery) has yet to play a game. Mikko Rantanen had surgery for a broken finger after he was injured in Winnipeg on Saturday, and leading scorer Jason Robertson sustained a lower-body injury against the Calgary Flames in the first period on Dec. 22. Guluztan said Rantanen and Robertson will each be out \"a few weeks.\" Despite the adversity, Dallas has 46 points and is third in a very competitive Central Division. \"A very resilient group,\" Nill said of his team. \"Just when you think that something might be going wrong, they seem to pull themselves up.\" CGY@DAL: Benn punches home Wyatt's centering pass in the slot Nill attributes that resilience to a good mix of younger players and veterans, who have weathered changes necessitated by injuries and roster configuration, including the trade of Mavrik Bourque , who was sent to the Nashville Predators on July 1 in a deal that provided NHL salary cap relief. \"There's al"
+},
+{
+"id": "nhl:nhl-com-writers-share-best-goals-of-2026",
+"source": "NHL.com",
+"title": "Best goals of 2026 shared by NHL.com writers",
+"summary": "Who doesn’t like a good goal? It is what fans live for, that jump-out-of-your-seat moment that becomes a lasting memory. Sometimes, such goals are awe-inspiringly beautiful. Other times, they are full of drama. Occasionally, they are pure folly. But always, the best ones stand above the crowded field.\nAs such,",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798082916/prd/n3obj8pmdwfvjr6oj4tg",
+"url": "https://www.nhl.com/news/nhl-com-writers-share-best-goals-of-2026",
+"time": "2026-12-27T05:00:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"goal",
+"playerid-8482116",
+"teamid-9",
+"playerid-8482667",
+"teamid-28",
+"playerid-8475168"
+],
+"body": "Stutzle’s shot through his legs, Hurricanes heroics in Cup Final among favorites Who doesn’t like a good goal? It is what fans live for, that jump-out-of-your-seat moment that becomes a lasting memory. Sometimes, such goals are awe-inspiringly beautiful. Other times, they are full of drama. Occasionally, they are pure folly. But always, the best ones stand above the crowded field. As such, there was no shortage of memorable goals during 2026. We asked NHL.com staffers for their favorite NHL goals of the year, and here are their answers, in chronological order. Players love to go five-hole -- between the legs -- on opposing goalies but not many use their own five-hole to score. That’s what Ottawa Senators center Tim Stutzle did on perhaps the sweetest goal of the year, against the Montreal Canadiens on Jan. 17. With Ottawa trailing 2-1 in the second period, Stutzle beat Montreal defenseman Alexandre Carrier to the puck along the left-corner boards. He then skated it to the front of the net before pushing it between his legs on the backhand and roofing it with his forehand past the stick-side shoulder of goalie Sam Montembeault . Despite the highlight-reel goal, Montreal won 6-5 in overtime. - - William Douglas, staff writer MTL@OTT: Stutzle directs the puck through his own legs and in for equalizer William Eklund looked like he could have taken a swing against the Boston Red Sox at Fenway Park with his goal against the Boston Bruins at TD Garden on March 12. The then-San Jose Sharks forward came up to the Bruins net for his first attempt, which goaltender Jeremy Swayman saved. But when the rebound flew up in the air, Eklund took a swing as he was losing balance and scored to give the Sharks a 4-0 lead at 8:20 of the third period. The Sharks had to hold on to win 4-2, but"
+},
+{
+"id": "thehockeynews:czechia-dominates-sweden-falters-canada-and-usa-take-care-of-business-on-day-one",
+"source": "The Hockey News",
+"title": "World Juniors 2027: Czechia Dominates, Sweden Falters, Canada And USA Take Care Of Business On Day One",
+"summary": "Day 1 of the 2027 World Junior Championship featured blowouts, tightly contested games between rivals, and Team Canada and Team USA finding wins in an imperfect process.",
+"image": "https://deweb-519a7.b-cdn.net/post-images/f881f995-eb76-4056-bd99-a05fbcce9c6c.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/world-juniors-2027-czechia-dominates-sweden-falters-canada-and-usa-take-care-of-business-on-day-one",
+"time": "2026-12-27T04:58:03Z",
+"kind": "story",
+"tags": [],
+"body": "Nick Wosika-Imagn Images World Juniors 2027: Czechia Dominates, Sweden Falters, Canada And USA Take Care Of Business On Day One Tony Ferrari Partner Dec 27, 2026 4:58 AM Published Dec 27, 2026 4:58 AM Day 1 of the 2027 World Junior Championship featured blowouts, tightly contested games between rivals, and Team Canada and Team USA finding wins in an imperfect process. The 2027 World Junior Championship kicked off today with four games featuring some of the best teams in the world at this level. The games ranged from blowouts to competitive games and everything in between. The day opened up with Czechia taking the belt to Norway despite the Norwegians keeping it somewhat close before the Czechs took over completely in the third period. That was followed by a fun game between rivals Finland and Sweden, where Finland took advantage of the Swedes' poor discipline and cruised to a 5-2 win. In the latter half of the day, Canada did what they had to do to beat the Swiss, but it was far from the kind of clean performance that they expected coming into this tournament. The Americans had even more trouble with the Germans, despite dictating play for the vast majority of the game. Let’s take a closer look at each game, including a couple of standout players from each game. More Videos Czechia Shows Why They Are Gold Medal Contenders The game never felt in doubt for Czechia. They scored less than two minutes into the game before Norway answered back with a beautiful effort from Tinus Luc Koblar a minute later, but that was the last time the game felt close in any way, despite the score remaining within two until the third period. Czechia would respond with two more goals before the period was over, with seven different Czech players getting on the scoresheet before the first frame "
+},
+{
+"id": "sportsnet:nhl-article-why-nylander-took-marchenkos-spot-on-matthews-line",
+"source": "Sportsnet",
+"title": "Why Nylander took Marchenko’s spot next to Matthews",
+"summary": "If you want to play alongside Auston Matthews, you need to earn it. Luke Fox has more on how William Nylander did just that Saturday in Montreal.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/nylander.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/why-nylander-took-marchenkos-spot-on-matthews-line/",
+"time": "2026-12-27T04:53:06Z",
+"kind": "story",
+"tags": [
+"Game coverage - recap"
+],
+"body": "If you want to play alongside Auston Matthews — far and away the Toronto Maple Leafs ’ best line driver — you need to earn it. That’s the carrot William Nylander snatched Saturday in Montreal, helping the visitors force overtime in a 3-2 loss to the Montreal Canadiens. “Willy was skating again, and more so than in Detroit (Tuesday). I thought he had another step in his game. And when he does that, he’s a heck of a player,” Toronto’s head coach explained. “I wanted to make sure that Auston got Willy, if Willy’s going to play like that. I know he’d like to play with Auston. He earned that, and it also helps Auston out too.” Flipped mid-game from Colton Sissons’ third unit to the top line, Nylander led all skaters at Bell Centre with five shots and orchestrated the point-salvaging tying goal with Anthony Stolarz pulled and just two minutes remaining in regulation. At the flank, Nylander kept Canadiens goalie Jakub Dobes guessing as he held the puck on his blade and averted his eyes before zipping a cross-crease feed off the instep of Matthews’ skate and into the net. The quick strike not only saved a point, it felt a long time coming, as the trio of Jack Roslovic, Matthews and Nylander tilted the ice something fierce, generating a game-high 88.4 per cent of expected goals once Hiller’s found his ideal combo. “I really enjoy it. I mean, we've played a ton together, especially early on in our careers,” Matthews said. “We have good chemistry, and I thought just with the mixing up the lines a little bit tonight kind of helped. “We generated some really good shifts in the second and third, and there's obviously a lot of familiarity there. So, he's been playing really well for us. He had the puck on the stick a lot tonight, making plays, and I thought we had some good shifts.” K"
+},
+{
+"id": "sportsnet:nhl-video-canucks-boeser-fires-home-opening-goal-against-flames",
+"source": "Sportsnet",
+"title": "Canucks’ Boeser fires home opening goal against Flames",
+"summary": "Watch as Brock Boeser buries a shot from the slot following a Calgary Flames turnover to give the Vancouver Canucks a 1-0 lead in the second period.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410215407112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/canucks-boeser-fires-home-opening-goal-against-flames/",
+"time": "2026-12-27T04:46:31Z",
+"kind": "story",
+"tags": [],
+"body": "Watch as Brock Boeser buries a shot from the slot following a Calgary Flames turnover to give the Vancouver Canucks a 1-0 lead in the second period."
+},
+{
+"id": "sportsnet:nhl-video-definitely-been-a-confidence-boost-jets-barron-on-contract-extension",
+"source": "Sportsnet",
+"title": "‘Definitely been a confidence boost’: Jets’ Barron on contract extension",
+"summary": "Morgan Barron chats with Sportsnet’s Sean Reynolds after the Jets forward scored the short-handed game-winner vs. Minnesota, his second game after signing a long-term contract extension in Winnipeg.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410214735112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/definitely-been-a-confidence-boost-jets-barron-on-contract-extension/",
+"time": "2026-12-27T04:43:45Z",
+"kind": "story",
+"tags": [],
+"body": "Morgan Barron chats with Sportsnet’s Sean Reynolds after the Jets forward scored the short-handed game-winner vs. Minnesota, his second game after signing a long-term contract extension in Winnipeg."
+},
+{
+"id": "thehockeynews:-braeden-cootes-hat-trick-powers-canada-past-switzerland-in-world-juniors-opener",
+"source": "The Hockey News",
+"title": "Braeden Cootes' Hat Trick Powers Canada Past Switzerland in World Juniors Opener",
+"summary": "Vancouver Canucks prospect and Sherwood Park, Alberta native Braeden Cootes put together a hat trick to help power Canada past Switzerland in its World Junior Championship opener.",
+"image": "https://deweb-519a7.b-cdn.net/post-images/6956580f-8702-4642-90dc-186bf2bef843.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/braeden-cootes-hat-trick-powers-canada-past-switzerland-in-world-juniors-opener",
+"time": "2026-12-27T04:41:18Z",
+"kind": "story",
+"tags": [],
+"body": "Bob Frid-Imagn Images Braeden Cootes' Hat Trick Powers Canada Past Switzerland in World Juniors Opener Jim Parsons Partner Dec 27, 2026 4:41 AM Published Dec 27, 2026 4:41 AM Vancouver Canucks prospect and Sherwood Park, Alberta native Braeden Cootes put together a hat trick to help power Canada past Switzerland in its World Junior Championship opener. EDMONTON – Braeden Cootes needed only 73 seconds to give the nearly sold out home crowd at Rogers Place something to cheer about. By the end of Saturday night, he had them throwing their hats on the ice. The Vancouver Canucks prospect from nearby Sherwood Park, Alta. scored three times as Canada opened the 2027 World Junior Championship with a 7-3 win over Switzerland at Rogers Place on Saturday. Named Canada's player of the game , Cootes led an attack that showed plenty of depth, with Landon DuPont, Caleb Desnoyers and Caleb Malhotra each recording a goal and an assist. \"He's a guy with a lot of pace through the middle of the ice. He can really skate. Kudos to him,\" head coach Misha Donskov said of Cootes' performance. \"Real good game. He's bigger, he's stronger, he's faster, he's more assertive with his game. He's a real driver on that line and on our group.\" More Videos Cootes opened the scoring just 1:13 after puck drop with a one-timer off a feed from DuPont in the slot. Caleb Desnoyers made it 2-0 at just over two minutes later when his centering pass deflected in off Swiss defensemen Simon Barr, and DuPont blasted a point shot home at 13:19. The Swiss replied on the power play with 16 seconds left in the period, but Canada had outshot the visitors 14-5 and looked firmly in control. Then came a little worry. Still on the penalty kill to start the second, Canada saw 2027 prospect Jonah Neuenschwander squeeze a shot p"
+},
+{
+"id": "nhl:winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Barron has go-ahead goal in third period, Jets hand Wild third straight loss",
+"summary": "ST. PAUL, Minn. – Morgan Barron scored a short-handed goal to break the tie in the third period, and the Winnipeg Jets defeated the Minnesota Wild 3-2 at Grand Casino Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798341009/prd/laogptrwh8ixer6dqlcl",
+"url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026",
+"time": "2026-12-27T04:39:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"game-recap",
+"gameid-2026020608",
+"teamid-52",
+"teamid-30"
+]
+},
+{
+"id": "nhl:detroit-red-wings-nashville-predators-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Forsberg breaks tie in third, Predators edge Red Wings",
+"summary": "Filip Forsberg broke a tie at 12:26 of the third period, and the Nashville Predators defeated the Detroit Red Wings 3-1 at Bridgestone Arena in Nashville on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798340237/prd/eo0ton2wytc7rn2uwcs0",
+"url": "https://www.nhl.com/news/detroit-red-wings-nashville-predators-game-recap-december-26-2026",
+"time": "2026-12-27T04:33:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-17",
+"teamid-18",
+"gameid-2026020607"
+]
+},
+{
+"id": "nhl:new-jersey-devils-buffalo-sabres-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Thompson has four points, Sabres defeat Devils for seventh straight win",
+"summary": "BUFFALO -- Tage Thompson had two goals and two assists, and the Buffalo Sabres won their seventh straight game, 5-1 against the New Jersey Devils at KeyBank Center on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798340281/prd/loqonlr4vkluteusova6",
+"url": "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-recap-december-26-2026",
+"time": "2026-12-27T04:32:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"game-recap",
+"gameid-2026020603",
+"teamid-1",
+"teamid-7"
+]
+},
+{
+"id": "nhl:new-york-islanders-boston-bruins-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Zacha scores twice, Bruins top Islanders to end four-game losing streak",
+"summary": "BOSTON – Pavel Zacha scored twice, and the Boston Bruins snapped a four-game losing streak with a 5-2 win against the New York Islanders at TD Garden on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798338649/prd/sjkcvbiolcmwbawcqsqg",
+"url": "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-recap-december-26-2026",
+"time": "2026-12-27T04:26:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"game-recap",
+"news",
+"teamid-2",
+"teamid-6",
+"gameid-2026020602"
+]
+},
+{
+"id": "nhl:pittsburgh-penguins-carolina-hurricanes-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Hurricanes score six straight goals, pull away from Penguins",
+"summary": "The Carolina Hurricanes scored six straight goals, including five in the third period, and defeated the Pittsburgh Penguins 8-2 at Lenovo Center in Raleigh, North Carolina, on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798339016/prd/oi5uijnh9e7yjpzkqgdd",
+"url": "https://www.nhl.com/news/pittsburgh-penguins-carolina-hurricanes-game-recap-december-26-2026",
+"time": "2026-12-27T04:25:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"news",
+"game-recap",
+"teamid-5",
+"teamid-12",
+"gameid-2026020606"
+]
+},
+{
+"id": "dailyfaceoff:news-2027-world-juniors-vanhanen-cihar-cootes-top-players-day-1-december-26-iihf",
+"source": "Daily Faceoff",
+"title": "2027 World Juniors: Vanhanen, Čihař, Cootes shine on Day 1",
+"summary": "Canada, Czechia, Finland and the United States skated to opening day victories.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/Day-1-26-2027-WJC-Stars.jpg",
+"url": "https://www.dailyfaceoff.com/news/2027-world-juniors-vanhanen-cihar-cootes-top-players-day-1-december-26-iihf",
+"time": "2026-12-27T04:20:19Z",
+"kind": "story",
+"tags": [
+"Featured",
+"featured1"
+],
+"body": "Add to Preferred Sources Day 1 of the 2027 IIHF World Junior Championship in Edmonton and Red Deer, Alberta ended with Czechia, Finland, Canada and the United States taking home victories. Czechia kicked off the day with a big 8-3 win over Norway. Eight different players scored for Czechia, starting with Vit Záhejský’s goal just 1:45 into the opening period. Tinus Luc Koblar answered back just under a minute later on Norway’s first shot of the night, but Adam Benák and Jakub Vaněček scored a goal each to make it 3-1 after 20 minutes of play. Penalty troubles plagued the Norwegians early in the second. Tomáš Poletín had his first of two points on the night when he scored at 26:26, capitalizing on the two-man advantage. Tor Elis Hansson answered back eight minutes later to make it a 4-2 game, which led many to believe the third period could end up being much tighter. Instead, goals from Adam Novotný, Václav Nestrašil and Lukáš Kachlíř put the game out of reach. Mikkel Eriksen scored for Norway to give them something to cheer for with just under eight minutes to go, but by then, the game was already over. Finland and Sweden started the action in Red Deer, with most expecting it to be the most competitive game of the day. Finland’s top line was on its game today, with Oliver Suvanto scoring a pair of goals, while Matias Vanhanen had three points himself. The Finns looked in full control heading into the third period, only to allow two goals a minute apart. Liam Pettersson and Oliwer Sjöström managed to find the back of the net early in the third, shifting the momentum in Tre Kronor’s favor. It wasn’t enough, though, as Suvanto completed a hat trick and Oscar Hemming added one to cap off the bout. Canadian fans were antsy – they know how difficult it has been to win in big m"
+},
+{
+"id": "nhl:utah-mammoth-los-angeles-kings-coach-challenge",
+"source": "NHL.com",
+"title": "Coach’s Challenge: UTA @ LAK – 7:29 of the Second Period",
+"summary": "Challenge Initiated By: Los Angeles\nType of Challenge: Off-Side\nResult: Call on the ice is overturned – No Goal Utah\nExplanation: The play on the ice was challenged under Rule 38 – Coach’s Challenge. Rule 38.1 states, “In all Coach’s Challenge situations, the original call on the ice will be",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1707155318/prd/zydqpoaq7hfgzf7qcuji",
+"url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-coach-challenge",
+"time": "2026-12-27T04:20:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"situation-room",
+"gameid-2026020610"
+],
+"body": "Explanation: The play on the ice was challenged under Rule 38 – Coach’s Challenge. Rule 38.1 states, “In all Coach’s Challenge situations, the original call on the ice will be overturned if, and only if, a conclusive and irrefutable determination can be made on the basis of video evidence that the original call on the ice was clearly not correct. If a review is not conclusive and/or there is any doubt whatsoever as to whether the call on the ice was correct, the original call on the ice will be confirmed.” Video review determined that Utah’s Kailer Yamamoto preceded the puck into the offensive zone and was in an off-side position prior to the goal. According to Rule 38.9, “The standard for overturning the call in the event of a “GOAL” call on the ice is that the NHL Situation Room, after reviewing any and all available replays and consulting with the On-Ice Official(s), determines that one or more Players on the attacking team preceded the puck into the attacking zone prior to the goal being scored and that, as a result, the play should have been stopped for an “Off-Side” infraction; where this standard is met, the goal will be disallowed.” The clock is reset to show 12:35 (7:25 elapsed time), when the off-side infraction occurred."
+},
+{
+"id": "dailyfaceoff:027-world-juniors-wyttenbach-saffran-highlight-top-standouts-from-germany-vs-usa",
+"source": "Daily Faceoff",
+"title": "2027 World Juniors: Wyttenbach, Saffran highlight top standouts from USA vs. Germany",
+"summary": "The Americans ultimately won the game, but Germany managed to keep thing interesting thanks to a huge effort from Kimi Saffran.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/USA-vs.-Germany.png",
+"url": "https://www.dailyfaceoff.com/news/2027-world-juniors-wyttenbach-saffran-highlight-top-standouts-from-germany-vs-usa",
+"time": "2026-12-27T04:18:51Z",
+"kind": "story",
+"tags": [
+"Quick Hits"
+],
+"body": "Add to Preferred Sources The United States and its interesting new jerseys pulled off a 6-3 win over Germany to finish Day 1 at the 2027 IIHF World Juniors. The story, though, wasn’t about the Americans. Instead, it was the incredible goaltending performance from Germany’s Kimi Saffran, who made 42 saves in his IIHF debut. It wasn’t enough to give Germany the win, but it could be enough to help him earn the starter gig the rest of the way. Cole McKinney and Ethan Wyttenbach scored a goal each in the first period before David Lewandowski answered back late in the second. Elias Schneider had a pair of goals to give Germany some life, but a second goal from Wyttenbach, and one each from Chase Reid, Sean Barnhill and Wyatt Cullen, made it a 6-3 final. Here’s a look at the top performers from Saturday evening in Red Deer: #29 Kimi Saffran, G: There’s always one goalie who shows up out of nowhere and steals the spotlight. He played just one pre-tournament game, allowing five goals against Latvia, of all teams. It was his IIHF tournament debut, having never made it as even a third goalie at the U-18 or U-20 level in the past. But the Des Moines Buccaneers goaltender played out of his mind today, making 42 saves to keep Germany in an otherwise lopsided game. He played some excellent hockey for the Bucs before leaving for the tournament, but he probably didn’t envision himself playing that well against one of the top teams in the tournament. Germany didn’t have a clear favorite in net, so it’ll be interesting to see if he uses this game to earn the No. 1 gig. #9 Elias Schneider, C: Schneider had a pair of goals in this one to continue to give Germany a chance at a comeback. The Cape Breton Eagles forward didn’t score a year ago, but he was excellent at the U-18 level in the past"
+},
+{
+"id": "sportsnet:-video-gotta-play-well-for-them-suzuki-on-canadiens-losing-larkin-and-slafkovsky",
+"source": "Sportsnet",
+"title": "‘Gotta play well for them’: Suzuki on Canadiens losing Larkin and Slafkovsky",
+"summary": "Montreal captain Nick Suzuki catches up with Kyle Bukauskas after the Canadiens overtime win vs. the Maple Leafs, talking about the keys to victory and reflecting on his team’s play as of late.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410213624112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/gotta-play-well-for-them-suzuki-on-canadiens-losing-larkin-and-slafkovsky/",
+"time": "2026-12-27T04:12:21Z",
+"kind": "story",
+"tags": [],
+"body": "Montreal captain Nick Suzuki catches up with Kyle Bukauskas after the Canadiens overtime win vs. the Maple Leafs, talking about the keys to victory and reflecting on his team’s play as of late."
+},
+{
+"id": "dailyfaceoff:news-juraj-slafkovsky-montreal-canadiens-leaves-game-lower-body-injury-nhl-news",
+"source": "Daily Faceoff",
+"title": "Canadiens’ Juraj Slafkovsky leaves game with lower-body injury",
+"summary": "Slafkovsky left their game against the Leafs after an awkward hit into the boards in the first period.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/2026-10-20T223007Z_206769755_MT1USATODAY30154674_RTRMADP_3_NHL-SAN-JOSE-SHARKS-AT-MONTREAL-CANADIENS-scaled.jpg",
+"url": "https://www.dailyfaceoff.com/news/juraj-slafkovsky-montreal-canadiens-leaves-game-lower-body-injury-nhl-news",
+"time": "2026-12-27T04:01:56Z",
+"kind": "story",
+"tags": [
+"Quick Hits",
+"featured3"
+],
+"body": "Add to Preferred Sources Credit: Oct 20, 2026; Montreal, Quebec, CAN; Montreal Canadiens left wing Juraj Slafkovsky (20) looks on during warm-up before the game against the San Jose Sharks at Bell Centre. Mandatory Credit: David Kirouac-Imagn Images The Montreal Canadiens announced on Saturday night that winger Juraj Slafkovsky will miss the rest of their game against the Toronto Maple Leafs due to a lower-body injury. The injury occurred late in the first period of Saturday’s game when he took a hit from Brandon Duhaime. While the hit itself was fine, there was a brief couple moments where Slafkovsky was pinned between Duhaime and the boards in an awkward position, and it’s possible that the injury occurred during that. Slafkovsky went to the dressing room right after that, and did not return for the rest of the period, with the Canadiens confirming his absence for the rest of the game during the second period. At this point in time, there is no further confirmation as to the specifics of Slafkovsky’s injury, or how severe it is. The Canadiens play again on Sunday against the Dallas Stars , so an update will likely be provided sometime in the next day before the game, whether that comes after Saturday’s game or during the morning availability on Sunday. Slafkovsky has had a slightly disappointing season, at least in comparison to his breakout campaign in 2025-26, as he has just seven goals and 19 assists for 26 points in 38 games . That puts him on pace for 57 points, which falls short of his 73-point campaign last year, although it is still the second-highest output in his young career. With Slafkovsky out of the lineup, the Canadiens have largely rotated forwards to play on the wing of Nick Suzuki and Cole Caufield, although Zach Bolduc and Dylan Larkin have seen the"
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-capitals-6-blue-jackets-4",
+"source": "Sportsnet",
+"title": "NHL Highlights: Capitals 6, Blue Jackets 4",
+"summary": "Alex Tuch recorded a hat trick and Rasmus Sandin added two goals and an assist to power the Washington Capitals to a 6-4 win over the Columbus Blue Jackets.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410213049112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-capitals-6-blue-jackets-4/",
+"time": "2026-12-27T03:58:24Z",
+"kind": "story",
+"tags": [],
+"body": "Alex Tuch recorded a hat trick and Rasmus Sandin added two goals and an assist to power the Washington Capitals to a 6-4 win over the Columbus Blue Jackets."
+},
+{
+"id": "prohockeyrumors:2026-12-dylan-larkin-juraj-slafkovsky-leave-game-with-injuries-html",
+"source": "ProHockeyRumors",
+"title": "Dylan Larkin, Juraj Slafkovsky Leave Game With Injuries",
+"summary": "It was a nightmare scenario for the Montreal Canadiens, as forwards Dylan Larkin and Juraj Slafkovsky both left Saturday’s overtime win against the Toronto Maple Leafs with injuries. Larkin was injured after sliding into the boards in the offensive zone late in the third period. He was brought down during a rush by Leafs defenseman […]",
+"image": "https://cdn.prohockeyrumors.com/files/2026/12/2026-12-15T031330Z_1333228630_MT1USATODAY30592112_RTRMADP_3_NHL-EDMONTON-OILERS-AT-MONTREAL-CANADIENS-1024x683.jpg",
+"url": "https://www.prohockeyrumors.com/2026/12/dylan-larkin-juraj-slafkovsky-leave-game-with-injuries.html",
+"time": "2026-12-27T03:56:54Z",
+"kind": "story",
+"tags": [
+"Injury",
+"Montreal Canadiens",
+"Dylan Larkin",
+"Juraj Slafkovsky"
+],
+"body": "Register Login Dylan Larkin, Juraj Slafkovsky Leave Game With Injuries By Michael Colwander | at December 26, 2026 9:56 pm It was a nightmare scenario for the Montreal Canadiens, as forwards Dylan Larkin and Juraj Slafkovsky both left Saturday’s overtime win against the Toronto Maple Leafs with injuries. Larkin was injured after sliding into the boards in the offensive zone late in the third period. He was brought down during a rush by Leafs defenseman Jake McCabe , who also slid into the boards. Team president Jeff Gorton and home fans looked on as Larkin limped off the ice before trainers helped him back into the locker room, where he would not return to the game. Earlier in the game, Slafkovsky took a hit from Leafs’ forward Easton Cowan and, after an awkward fall, left the game himself after just over five minutes of ice time with what the team is calling a lower-body injury. Larkin was just starting to get acclimated to Montreal after being traded there by the Detroit Red Wings in November. After a slow start, the former Wings captain started to provide a spark for his new team, with points in eight consecutive games, including an assist Saturday night. If he misses time, Jake Evans is a candidate to move into the second line from the third. Evans has 12 points in 38 games this season, and 457 career games under his belt. Slafkovsky is in the middle of another solid season, though his numbers are down from his breakout season last year. The 22-year-old currently has seven goals and 19 assists in 38 games on the Habs’ first line. If he misses any time, Oliver Kapanen will be a name to watch to move up to the top line. Kapanen is on a hot streak with points in eight straight games, and picked up the first goal in Saturday’s win. It’s unclear at this time what the exa",
+"og_tried": true
+},
+{
+"id": "sportsnet:icle-nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88",
+"source": "Sportsnet",
+"title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
+"summary": "Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract, has died at the age of 88.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-94-1.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88/",
+"time": "2026-12-27T03:40:48Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract and brought the Flames to Calgary, has died at the age of 88. His family says in a statement that Skalbania died peacefully at his Vancouver home on Christmas Eve. \"Nelson bought and sold almost everything he ever touched, except his family and his friends. Those he kept. We are grateful for every year we had with him,\" the family said. Skalbania signed a 17-year-old Gretzky to a seven-year contract with the Indianapolis Racers of the World Hockey Association in 1978 before selling him to the Edmonton Oilers later that year. Gretzky would go on to lead the Oilers to four Stanley Cup victories in the 1980s and become known as one of hockey's greats. In 1980, Skalbania bought the Atlanta Flames and moved the team to Calgary. He also owned several other sports franchises, including the Montreal Alouettes and the BC Lions. Trained as a civil engineer, Skalbania graduated from the University of British Columbia and earned a master's degree from the California Institute of Technology before making his mark in real estate. On Thursday, Gretzky posted a photo of him and Skalbania with the caption, \"Nelson, thinking of you tonight, wishing you all the best.\" The family says details of a memorial will be announced at a later date."
+},
+{
+"id": "rmnb:2026-12-26-alex-tuchs-hat-trick-carries-caps-over-columbus",
+"source": "RMNB",
+"title": "Alex Tuch’s hat trick carries Caps over Columbus",
+"summary": "The Washington Capitals shook off their long winter’s nap to beat the Columbus Blue Jackets on Saturday night. One very good boy is responsible. Alex Tuch, a name you’ll hear again, opened scoring with a rebound off Dylan Strome’s shot. Less than a minute later, Damon Severson took advantage of Justin Sourdif’s turnover to tie",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/12/caps-blue-jackets-kvmo.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2026/12/26/alex-tuchs-hat-trick-carries-caps-over-columbus/",
+"time": "2026-12-27T03:40:04Z",
+"kind": "story",
+"tags": [
+"Game Recap",
+"Columbus Blue Jackets",
+"featured",
+"Washington Capitals",
+"Washington Capitals vs Columbus Blue Jackets – 26 Dec 2026"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google The Washington Capitals shook off their long winter’s nap to beat the Columbus Blue Jackets on Saturday night. One very good boy is responsible. Alex Tuch , a name you’ll hear again, opened scoring with a rebound off Dylan Strome ’s shot. Less than a minute later, Damon Severson took advantage of Justin Sourdif ’s turnover to tie the game. Kent Johnson scored off a pass by Luca Del Bel Biv DeVoe and then whop bop b-luma b- Luca Del Bel Belluz himself scored before the period was up. The second period belonged to Washington. First, Rasmus Sandin evaded Jack Williams like a Taci Ragno dancing around a bollard before scoring, then Tuch scored ten seconds into a power play by tipping Hutson’s shot, then Tuch completed the hat trick with a rebound up front. Aliaksei Protas put a bow on the period with a goal off the far post. Kent Johnson went one-on-none to get the Jackets within one goal with seven minutes left. Rasmus Sandin scored a very, very long-distance empty-netter. Support us on Patreon for $5 to hide all ads and get other perks Tuch hadn’t scored since December 3. He made up for lost time with goals 17, 18, and 19 – two rebounds and a tip-in. It was Washington’s first hat trick since March , Tuch’s first hat trick since joining the Caps, and Washington’s first against Columbus since Bondra in 2003 . With his second assist on the Sandin goal, Alex Ovechkin sits one point shy of 1,700, which is a number with two zeroes at the end and therefore one we celebrate especially. Aside from one good scoring chance, Ovi had another low-minute night. Check out Sandin’s move here. The kind of thing we expect from a different Caps defender. His empty-netter goal was about as far as you can be fro",
+"og_tried": true
+},
+{
+"id": "nhl:2027-iihf-wjc-roundup-day-1-december-26-2026",
+"source": "NHL.com",
+"title": "World Junior Championship roundup: Cootes scores hat trick to lead Canada past Switzerland",
+"summary": "Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/al0hwxbs1ywai9z9gu34",
+"url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-1-december-26-2026",
+"time": "2026-12-27T03:20:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"world-juniors"
+],
+"body": "Has goal, three assists in win against Norway; United States to open against Germany Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta. Czechia 8, Norway 3: Vojtech Cihar , a Los Angeles Kings prospect, had a goal and three assists for Czechia as it opened play at the 2027 IIHF World Junior Championship with a win against Norway at Rogers Place in Edmonton on Saturday. Vit Zahejsky (2027 draft eligible) had a goal and two assists, and Tomas Poletin (New York Islanders) had a goal and an assist for Czechia (1-0-0-0) in the Group B game. Ondrej Stebetak (2027 draft eligible) made 18 saves. \"It was a good result for us,\" said forward Adam Novotny (Vancouver Canucks). \"We scored eight goals, so I mean that's positive. But I think there are a lot of things that we need to be better at, and that we need to make better the next games.\" Tinus Luc Koblar (Toronto Maple Leafs), Elis Hansson (2027 draft eligible) and Mikkel Eriksen (New York Rangers) scored for Norway (0-0-0-1). Maximillian Vatn Aas (2017 draft eligible) made 42 saves. \"I think we had an all right performance,\" Koblar said. \"There's some defensive situations we need to clean out, and I feel like we need to be more desperate in the defensive zone. But I think we're creating enough to be able to compete against the top teams.\" Zahejsky gave Czechia a 1-0 lead at 1:45 of the first period when skated through the high slot and scored past Vatn Aas' glove. Koblar tied it 1-1 at2:40 when he jumped on a loose puck at the Czechia blue line, skated in and scored between Stebetak's pads. \"He has a big impact,\" Norway coach Kim Veitsen said. \"He's a special player, he's everywhere around the ice, and he can do much for us.\" Adam Benak (Minnesota Wild) m"
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-canadiens-3-maple-leafs-2-ot-2",
+"source": "Sportsnet",
+"title": "NHL Highlights: Canadiens 3, Maple Leafs 2 (OT)",
+"summary": "Zachary Bolduc scored the overtime winner, Nick Suzuki recorded a goal and an assist, and Jakub Dobes made 30 saves to lift the Montreal Canadiens to a 3-2 win over the Toronto Maple Leafs.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410212328112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-canadiens-3-maple-leafs-2-ot-2/",
+"time": "2026-12-27T03:18:10Z",
+"kind": "story",
+"tags": [],
+"body": "Zachary Bolduc scored the overtime winner, Nick Suzuki recorded a goal and an assist, and Jakub Dobes made 30 saves to lift the Montreal Canadiens to a 3-2 win over the Toronto Maple Leafs."
+},
+{
+"id": "nhl:tampa-bay-lightning-florida-panthers-game-recap-december-26-2026",
+"source": "NHL.com",
+"title": "Brady Tkachuk scores for 500th NHL point, Panthers cruise past Lightning",
+"summary": "SUNRISE, Fla. -- Brady Tkachuk scored for his 500th NHL point and Matthew Tkachuk had three assists for the Florida Panthers in a 4-1 win against the Tampa Bay Lightning at Amerant Bank Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798340317/prd/mfuyid5zzuwsqgtwmk9u",
+"url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-december-26-2026",
+"time": "2026-12-27T03:17:00Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"game-recap",
+"teamid-14",
+"teamid-13",
+"gameid-2026020601"
+]
+},
+{
+"id": "sportsnet:-article-morgan-barron-scores-short-handed-goal-to-lift-jets-over-scuffling-wild",
+"source": "Sportsnet",
+"title": "Morgan Barron scores short-handed goal to lift Jets over scuffling Wild",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-10-60.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/morgan-barron-scores-short-handed-goal-to-lift-jets-over-scuffling-wild/",
+"time": "2026-12-27T03:15:30Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "ST. PAUL, Minn. — Morgan Barron scored a short-handed goal with 4:19 left to give the Winnipeg Jets a 3-2 victory over the Minnesota Wild on Saturday. The Wild went on the power play looking for their first lead of the night, but just 13 seconds later Barron scored after a long outlet pass from Neal Pionk found Kyle Connor, who sprung Barron for a breakaway goal. Minnesota appeared to tie it with goalie Jesper Wallstedt off for an extra skater, but Joel Eriksson Ek was ruled to have interfered with Jets goalie Stuart Skinner as he pushed both Skinner and the puck into the net. Noah Gregor and Dawson Mercer also scored for Winnipeg, while Skinner made 30 saves. Quinn Hughes and Matt Boldy scored and Wallstedt stopped 26 shots for the Wild, who have lost three straight games, all at home. Three days after tying the franchise record by allowing nine goals in a loss to the Kings, the Wild fell behind 2-0 in the game's first four minutes. First, Gregor — called up earlier in the day from the AHL — beat the Minnesota defence down the ice and flipped a backhander over Wallstedt's shoulder for a breakaway goal at 2:23. Just over a minute later, Mercer picked up a rebound in the slot, skated around Wallstedt at the top of the crease and tucked it into the empty net for a quick 2-0 lead. Minnesota answered with two goals late in the second to even the score. Hughes started the comeback with an unassisted goal. Jets centre Mark Scheifele had the puck near his own blue line as a minor penalty to Hughes expired. Hughes surprised Scheifele from behind, stole the puck and beat Skinner from the slot. With 16 seconds left in the period, Boldy scored on a spinning slap shot that made it 2-2."
+},
+{
+"id": "sportsnet:nhl-video-canadiens-bolduc-snipes-overtime-winner-off-beauty-feed-from-hutson",
+"source": "Sportsnet",
+"title": "Canadiens’ Bolduc snipes overtime winner off beauty feed from Hutson",
+"summary": "Watch as Lane Hutson sends a gorgeous pass to Zachary Bolduc, who beats Anthony Stolarz from close range for the overtime winner.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410213286112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/canadiens-bolduc-snipes-overtime-winner-off-beauty-feed-from-hutson/",
+"time": "2026-12-27T03:14:45Z",
+"kind": "story",
+"tags": [],
+"body": "Watch as Lane Hutson sends a gorgeous pass to Zachary Bolduc, who beats Anthony Stolarz from close range for the overtime winner."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-jets-3-wild-2-2",
+"source": "Sportsnet",
+"title": "NHL Highlights: Jets 3, Wild 2",
+"summary": "Morgan Barron, Noah Gregor and Dawson Mercer each scored, while Stuart Skinner turned aside 29 shots to help the Winnipeg Jets edge the Minnesota Wild 3-2.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410211633112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-jets-3-wild-2-2/",
+"time": "2026-12-27T03:12:28Z",
+"kind": "story",
+"tags": [],
+"body": "Morgan Barron, Noah Gregor and Dawson Mercer each scored, while Stuart Skinner turned aside 29 shots to help the Winnipeg Jets edge the Minnesota Wild 3-2."
+},
+{
+"id": "rmnb:2026-12-26-alex-tuch-scores-first-hat-trick-capitals-blue-jackets",
+"source": "RMNB",
+"title": "Alex Tuch scores first hat trick with Capitals hours after getting a flat tire on way to morning skate: ‘He kind of does everything’",
+"summary": "Alex Tuch’s Saturday started with a flat tire. It ended with dozens of hats on the ice at Capital One Arena. The Washington Capitals leading goal-scorer netted his first hat trick with the franchise and fifth of his NHL career, helping Washington erase a two-goal deficit in a 6-4 victory over the Columbus Blue Jackets.",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/12/alex-tuch-hat-trick-capitals.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2026/12/26/alex-tuch-scores-first-hat-trick-capitals-blue-jackets/",
+"time": "2026-12-27T03:12:18Z",
+"kind": "story",
+"tags": [
+"News",
+"Alex Tuch",
+"Columbus Blue Jackets",
+"featured",
+"hat trick",
+"top",
+"Washington Capitals",
+"Washington Capitals vs Columbus Blue Jackets – 26 Dec 2026"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google Alex Tuch ’s Saturday started with a flat tire. It ended with dozens of hats on the ice at Capital One Arena. The Washington Capitals leading goal-scorer netted his first hat trick with the franchise and fifth of his NHL career, helping Washington erase a two-goal deficit in a 6-4 victory over the Columbus Blue Jackets . He scored all three goals of his goals within the first two periods of play. Tuch’s first put the Caps up 1-0 early in the first period, but his other two helped Washington regain the lead 4-3 after they fell behind 3-1. Tuch’s goals were his 17th, 18th, and 19th of the season, giving him his fifth career hat trick and first with the Capitals. The hat trick was also the second of the day by a Caps player, as prospect Oliver Suvanto also netted one for Finland at the World Juniors . Tuch was unable to get a fourth goal despite some extra motivation from Cole Hutson who suggested he’d take his teammate to dinner if he could light the lamp again. Alex Tuch got his first Capitals hat trick tonight, and nearly scored again on an empty net. \"Hutty told me he'd take me to dinner if I got a fourth,\" he said postgame. “I’m just trying to do anything I can to contribute,” Tuch said postgame. “It was nice to get a couple tonight, but I’m just really happy to get the two points and the big win.” Tuch’s first goal came four-on-four just 1:41 into the first period. Dylan Strome lofted a soft shot from the point that hit a screened Jet Greaves in net for the Blue Jackets, and the puck landed perfectly for Tuch to bang home on the rebound. The assist was Strome’s 20th of the season and his 300th career point with the Capitals. After the Blue Jackets scored three unanswered goals to end t",
+"og_tried": true
+},
+{
+"id": "sportsnet:nhl-article-sabres-josh-norris-exits-late-vs-devils-with-apparent-injury",
+"source": "Sportsnet",
+"title": "Sabres’ Josh Norris exits late vs. Devils with apparent injury",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177505969.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/sabres-josh-norris-exits-late-vs-devils-with-apparent-injury/",
+"time": "2026-12-27T03:11:57Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "The Buffalo Sabres lost Josh Norris late in Saturday's win over the New Jersey Devils. Norris exited the game with just under four minutes remaining in the third period after taking a hit in the offensive end from Devils defenceman Jonas Siegenthaler. Norris was slow to get up on the play before limping to the Buffalo bench without putting much weight on his right leg. Having dealt with many injuries through his seven-year career, Norris was visibly frustrated, slamming his stick on the boards as he skated towards the dressing room. The 27-year-old logged 13:09 of ice time with one shot on goal, two hits and one blocked shot before exiting. Sabres head coach Lindy Ruff said post-game that Norris was still being evaluated. The longtime Ottawa Senators centre has nine goals and 16 points through 37 games this season for Buffalo — pacing for his most action in a single campaign since he suited up in 66 contests in 2021-22."
+},
+{
+"id": "nhl:winnipeg-jets-minnesota-wild-game-recap-december-26-2026-x0875",
+"source": "NHL.com",
+"title": "Game Recap: Jets 3 Wild 2",
+"summary": "ST. PAUL, Minn. – Morgan Barron scored a short-handed goal to break the tie in the third period, and the Winnipeg Jets defeated the Minnesota Wild 3-2 at Grand Casino Arena on Saturday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/lqvqywvemowbxbj2xuih",
+"url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026-x0875",
+"time": "2026-12-27T03:10:42.249Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"news",
+"game-recap",
+"gameid-2026020608",
+"teamid-52",
+"teamid-30",
+"min-created"
+]
+},
+{
+"id": "sportsnet:nhl-video-maple-leafs-matthews-ties-game-vs-canadiens-after-lengthy-review",
+"source": "Sportsnet",
+"title": "Maple Leafs’ Matthews ties game vs. Canadiens after lengthy review",
+"summary": "Watch as Auston Matthews scores with the extra attacker to draw the Toronto Maple Leafs level with the Montreal Canadiens late in the third period, with the goal standing after video review.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410213176112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/maple-leafs-matthews-ties-game-vs-canadiens-after-lengthy-review/",
+"time": "2026-12-27T03:07:12Z",
+"kind": "story",
+"tags": [],
+"body": "Watch as Auston Matthews scores with the extra attacker to draw the Toronto Maple Leafs level with the Montreal Canadiens late in the third period, with the goal standing after video review."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-bruins-5-islanders-2-3",
+"source": "Sportsnet",
+"title": "NHL Highlights: Bruins 5, Islanders 2",
+"summary": "Pavel Zacha scored two for Boston, while Michael DiPietro made 23 saves on 25 shots, as the Bruins took a 5-2 win over the New York Islanders.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410212598112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-bruins-5-islanders-2-3/",
+"time": "2026-12-27T03:07:12Z",
+"kind": "story",
+"tags": [],
+"body": "Pavel Zacha scored two for Boston, while Michael DiPietro made 23 saves on 25 shots, as the Bruins took a 5-2 win over the New York Islanders."
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-predators-3-red-wings-1",
+"source": "Sportsnet",
+"title": "NHL Highlights: Predators 3, Red Wings 1",
+"summary": "Filip Forsberg scored the game winner for Nashville, while Juuse Saros stopped 17 of 18 Detroit shots, as the Predators downed the Red Wings 3-1.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410212019112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-predators-3-red-wings-1/",
+"time": "2026-12-27T03:05:57Z",
+"kind": "story",
+"tags": [],
+"body": "Filip Forsberg scored the game winner for Nashville, while Juuse Saros stopped 17 of 18 Detroit shots, as the Predators downed the Red Wings 3-1."
+},
+{
+"id": "nhl:toronto-maple-leafs-montreal-canadiens-video-review",
+"source": "NHL.com",
+"title": "Video Review: TOR @ MTL – 18:00 of the Third Period",
+"summary": "Type of Review: Distinct Kicking Motion\nResult: Goal Toronto\nExplanation: Video review supported the Referee’s call on the ice that the puck deflected off of Auston Matthews’ skate and entered the net in a legal fashion. Rule 37.4 states, in part, “a puck that deflects into the net off an",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1707155318/prd/zydqpoaq7hfgzf7qcuji",
+"url": "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-video-review",
+"time": "2026-12-27T02:59:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"situation-room",
+"gameid-2026020604"
+],
+"body": "Explanation: Video review supported the Referee’s call on the ice that the puck deflected off of Auston Matthews ’ skate and entered the net in a legal fashion. Rule 37.4 states, in part, “a puck that deflects into the net off an attacking Player’s skate who does not use a ‘distinct kicking motion’ shall be ruled a GOAL. A puck that is directed into the net by an attacking Players’ skate shall also be ruled a GOAL, as long as no ‘distinct kicking motion’ is evident.”"
+},
+{
+"id": "sportsnet:article-canadiens-dylan-larkin-exits-vs-maple-leafs-after-going-hard-into-boards",
+"source": "Sportsnet",
+"title": "Canadiens’ Larkin, Slafkovsky exit vs. Maple Leafs",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/11/Sportsnet-frame-31.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/canadiens-dylan-larkin-exits-vs-maple-leafs-after-going-hard-into-boards/",
+"time": "2026-12-27T02:58:08Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "Both Dylan Larkin and Juraj Slafkovsky were forced to exit against the Toronto Maple Leafs with injuries. \"Those players are being evaluated and I'll be really surprised if they play tomorrow,\" head coach Martin St. Louis said of Larkin and Slafkovsky after the Canadiens won 3-2 in overtime. Larkin was attempting to make a rush to the net on a two-on-one when Jake McCabe took him down, and the two went sliding into the boards. He appeared to hit the boards head-first, with McCabe colliding with his legs from behind. The former Detroit Red Wings captain was slow to get to his feet, and when he finally made his way to the bench, he needed assistance to get to the locker room. Larkin had an assist in 18:28 of ice time before exiting. He has six goals and seven assists in 15 games since being acquired by the Canadiens from Detroit. Meanwhile, Slafkovsky took an awkward hit from Easton Cowan late in the first period and fell into the boards. He exited the ice in discomfort before heading to the Canadiens' locker room. The 22-year-old had two shots on goal in 5:14 of ice time before exiting. He had seven goals and 19 assists for 26 points in 38 games entering Saturday's contest."
+},
+{
+"id": "prohockeyrumors:2026-12-devils-recall-ben-steeves-html",
+"source": "ProHockeyRumors",
+"title": "Devils Recall Ben Steeves",
+"summary": "Forward Ben Steeves is back with the New Jersey Devils after the team recalled him from the AHL’s Utica Comets, the team has announced. The move gives the Devils an extra body coming out of the holiday break after forward Cody Glass missed Saturday’s game against the Buffalo Sabres with an upper-body injury. The Devils […]",
+"image": "https://cdn.prohockeyrumors.com/files/2026/05/USATSI_28736639-1024x683.jpg",
+"url": "https://www.prohockeyrumors.com/2026/12/devils-recall-ben-steeves.html",
+"time": "2026-12-27T02:56:58Z",
+"kind": "story",
+"tags": [
+"AHL",
+"New Jersey Devils",
+"Transactions",
+"Ben Steeves"
+],
+"body": "Register Login Devils Recall Ben Steeves By Michael Colwander | at December 26, 2026 8:56 pm Forward Ben Steeves is back with the New Jersey Devils after the team recalled him from the AHL’s Utica Comets, the team has announced . The move gives the Devils an extra body coming out of the holiday break after forward Cody Glass missed Saturday’s game against the Buffalo Sabres with an upper-body injury . The Devils are back in action on Sunday against the Boston Bruins. Glass is unlikely to play in that game as well, but could be back for next week’s road trip. Steeves did not play Saturday night. Still, this is his second stint with the NHL roster this season, after being recalled on December 8th. The 24-year-old earned his first point in his second game, assisting on a Marc McLaughlin goal on December 12th against the Bruins. It’s his only NHL point so far, but he does have one blocked shot and six hits, while averaging just under eight minutes a game. Steeves’ first stint with the Devils didn’t last long, at just three games. The team loaned him back to Utica along with defenseman Ethan Edwards on December 16th after recalling defenseman Topias Vilen , who has not played since being recalled. It was the first NHL action for Steeves after signing with the Devils on a two-year entry-level deal in 2024 out of Minnesota-Duluth. The New Hampshire native later re-signed with the Devils on a one-year, two-way contract this past July worth $850K in the NHL and $150K in the minors. In the AHL, Steeves has 15 points in 24 games this season, while racking up 30 PIM. Those 15 points put him on the same pace as last season with the Charlotte Checkers, where he had 45 points in 72 games. Now, Steeves gets a second chance to prove he’s worth keeping in New Jersey for an extended perio",
+"og_tried": true
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-hurricanes-8-penguins-2",
+"source": "Sportsnet",
+"title": "NHL Highlights: Hurricanes 8, Penguins 2",
+"summary": "Pyotr Kochetkov saved 15 shots out of 17 attempts, and the Carolina Hurricanes scored five goals in the third period, including Logan Stankoven’s 14th of the season and Jackson Blake’s 15th, in a dominant 8-2 win over the Pittsburgh Penguins.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410212211112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-hurricanes-8-penguins-2/",
+"time": "2026-12-27T02:56:10Z",
+"kind": "story",
+"tags": []
+},
+{
+"id": "sportsnet:nhl-article-thompson-doan-lead-sabres-past-devils-for-seventh-straight-win",
+"source": "Sportsnet",
+"title": "Thompson, Doan lead Sabres past Devils for seventh straight win",
+"summary": "Tage Thompson had two goals and two assists, Josh Doan added two goals and an assist and the Buffalo Sabres beat the New Jersey Devils 5-1 Saturday night.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Untitled-Design-93-1.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/thompson-doan-lead-sabres-past-devils-for-seventh-straight-win/",
+"time": "2026-12-27T02:54:34Z",
+"kind": "story",
+"tags": [
+"news"
+]
+},
+{
+"id": "sportsnet:nhl-video-jets-barron-scores-clutch-short-handed-goal-to-break-tie-late-in-third",
+"source": "Sportsnet",
+"title": "Jets’ Barron scores clutch short-handed goal to break tie late in third",
+"summary": "Morgan Barron comes through with a clutch short-handed goal late in the third period, breaking a 2-2 tie and giving the Winnipeg Jets the lead against the Minnesota Wild.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410211909112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/jets-barron-scores-clutch-short-handed-goal-to-break-tie-late-in-third/",
+"time": "2026-12-27T02:52:48Z",
+"kind": "story",
+"tags": []
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-sabres-5-devils-1",
+"source": "Sportsnet",
+"title": "NHL Highlights: Sabres 5, Devils 1",
+"summary": "Tage Thompson had a pair of goals in a four-point performance, while Josh Doan also scored twice, leading the Buffalo Sabres past the New Jersey Devils 5-1.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410211316112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-sabres-5-devils-1/",
+"time": "2026-12-27T02:43:51Z",
+"kind": "story",
+"tags": []
+},
+{
+"id": "dailyfaceoff:innesota-wild-zach-bogosian-leaves-game-winnipeg-jets-lower-body-injury-nhl-news",
+"source": "Daily Faceoff",
+"title": "Wild’s Zach Bogosian leaves game with lower-body injury",
+"summary": "Bogosian left late in the first period in Saturday night’s contest with the Winnipeg Jets, but it’s unclear how he was hurt.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/2026-11-26T032350Z_168776740_MT1USATODAY30450299_RTRMADP_3_NHL-UTAH-MAMMOTH-AT-MINNESOTA-WILD-1-scaled.jpg",
+"url": "https://www.dailyfaceoff.com/news/minnesota-wild-zach-bogosian-leaves-game-winnipeg-jets-lower-body-injury-nhl-news",
+"time": "2026-12-27T02:33:34Z",
+"kind": "story",
+"tags": [
+"Quick Hits"
+]
+},
+{
+"id": "sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
+"source": "Sportsnet",
+"title": "Saturday Headlines: Clarity on Canadiens’ Demidov could be coming soon",
+"summary": "In this edition of Saturday Headlines, Elliotte Friedman brings you the latest on the league’s current roster freeze, while also providing an injury update on Canadiens forward Ivan Demidov.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410210387112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon/",
+"time": "2026-12-27T02:23:54Z",
+"kind": "insider",
+"tags": []
+},
+{
+"id": "sportsnet:nhl-video-gotta-see-it-canadiens-suzuki-finishes-hutsons-brilliant-setup",
+"source": "Sportsnet",
+"title": "Gotta See It: Canadiens’ Suzuki finishes Hutson’s brilliant setup",
+"summary": "Lane Hutson makes a terrific play to set up Nick Suzuki, who finishes from a sharp angle to put the Canadiens ahead. Montreal takes a 2-1 lead in the second period.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410208408112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-canadiens-suzuki-finishes-hutsons-brilliant-setup/",
+"time": "2026-12-27T02:04:04Z",
+"kind": "story",
+"tags": [
+"molson32"
+]
+},
+{
+"id": "sportsnet:-article-panthers-roll-past-lightning-in-another-penalty-laden-battle-of-florida",
+"source": "Sportsnet",
+"title": "Panthers roll past Lightning in another penalty-laden Battle of Florida",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/1cf42c91fa789d4ca6d80e30323b2fb43bf85cfa070180f7f4495dc37377d5cd.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/panthers-roll-past-lightning-in-another-penalty-laden-battle-of-florida/",
+"time": "2026-12-27T02:00:10Z",
+"kind": "story",
+"tags": [
+"news"
+]
+},
+{
+"id": "sportsnet:nhl-video-nhl-highlights-panthers-4-lightning-1-3",
+"source": "Sportsnet",
+"title": "NHL Highlights: Panthers 4, Lightning 1",
+"summary": "Matthew Tkachuk dished out three assists and Carter Verhaeghe registered a goal and an assist as the Florida Panthers topped the Tampa Bay Lightning 4-1 in a penalty-filled Battle of Florida.",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410208703112.jpg",
+"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-panthers-4-lightning-1-3/",
+"time": "2026-12-27T01:59:41Z",
+"kind": "story",
+"tags": []
+},
+{
+"id": "prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html",
+"source": "ProHockeyRumors",
+"title": "Injury Notes: Malkin, Arvidsson, Vilmanis",
+"summary": "Players are back from holiday, but Evgeni Malkin’s return will have to wait at least a couple more days. Malkin was absent from the Pittsburgh Penguins’ morning skate, per team reporter Michelle Crechiolo, heading into their game against the Carolina Hurricanes Saturday night as he continues to nurse an upper-body injury. This will be the […]",
+"image": null,
+"url": "https://www.prohockeyrumors.com/2026/12/injury-notes-malkin-arvidsson-vilmanis.html",
+"time": "2026-12-27T01:51:25Z",
+"kind": "story",
+"tags": [
+"Detroit Red Wings",
+"Florida Panthers",
+"Injury",
+"Pittsburgh Penguins",
+"Ben Chiarot",
+"Evgeni Malkin",
+"Sandis Vilmanis",
+"Viktor Arvidsson"
+]
+},
+{
+"id": "sportsnet:-article-lightnings-scott-sabourin-receives-major-penalty-misconduct-vs-panthers",
+"source": "Sportsnet",
+"title": "Lightning’s Scott Sabourin receives major penalty, misconduct vs. Panthers",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177193120.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/lightnings-scott-sabourin-receives-major-penalty-misconduct-vs-panthers/",
+"time": "2026-12-27T01:39:02Z",
+"kind": "story",
+"tags": [
+"news"
+]
+},
+{
+"id": "dailyfaceoff:dupont-cootes-highlight-top-standouts-canada-switzerland-malhotra-neuenschwander",
+"source": "Daily Faceoff",
+"title": "2027 World Juniors: Cootes, DuPont highlight top standouts from Canada vs. Switzerland",
+"summary": "It was closer than the puck possession game might have suggested, but Canada ultimately came away with the win",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/Canada-vs.-Switzerland.png",
+"url": "https://www.dailyfaceoff.com/news/2027-world-juniors-dupont-cootes-highlight-top-standouts-canada-switzerland-malhotra-neuenschwander",
+"time": "2026-12-27T01:35:43Z",
+"kind": "story",
+"tags": [
+"featured3"
+]
+},
+{
+"id": "nhl:toronto-maple-leafs-montreal-canadiens-coach-challenge",
+"source": "NHL.com",
+"title": "Coach’s Challenge: TOR @ MTL – 16:29 of the First Period",
+"summary": "Challenge Initiated By: Montreal\nType of Challenge: Off-Side\nResult: Call on the ice is overturned – No Goal Toronto\nExplanation: The play on the ice was challenged under Rule 38 – Coach’s Challenge. Rule 38.1 states, “In all Coach’s Challenge situations, the original call on the ice will be overturned",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1707155318/prd/zydqpoaq7hfgzf7qcuji",
+"url": "https://www.nhl.com/news/toronto-maple-leafs-montreal-canadiens-coach-challenge",
+"time": "2026-12-27T01:05:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"situation-room",
+"gameid-2026020604"
+]
+},
+{
+"id": "rmnb:2-26-live-updates-washington-capitals-vs-columbus-blue-jackets-capital-one-arena",
+"source": "RMNB",
+"title": "Capitals vs. Blue Jackets live updates: Alex Tuch’s first hat trick with Washington powers 6-4 comeback win",
+"summary": "Game information/links Game preview The Washington Capitals are back from their four-day Christmas break, and hopefully Santa left them the ability to win hockey games at home under the tree. Despite putting together one of the most successful road trips in franchise history earlier this month, the Capitals haven’t won a game at Capital One",
+"image": null,
+"url": "https://russianmachineneverbreaks.com/2026/12/26/live-updates-washington-capitals-vs-columbus-blue-jackets-capital-one-arena/",
+"time": "2026-12-27T01:01:12Z",
+"kind": "story",
+"tags": [
+"Live Blog",
+"Columbus Blue Jackets",
+"Washington Capitals",
+"Washington Capitals vs Columbus Blue Jackets – 26 Dec 2026"
+]
+},
+{
+"id": "prohockeyrumors:2026-12-bruins-place-william-borgen-on-ir-recall-simon-zajicek-html",
+"source": "ProHockeyRumors",
+"title": "Bruins Place William Borgen On IR; Recall Simon Zajicek",
+"summary": "The Boston Bruins are placing defenseman William Borgen on the IR with an undisclosed injury, the team has announced. Boston will also be recalling goaltender Simon Zajicek from the Providence Bruins on an emergency basis. Borgen was injured on December 17th during the Bruins’ 5-3 loss to the St. Louis Blues. Borgen missed the following […]",
+"image": null,
+"url": "https://www.prohockeyrumors.com/2026/12/bruins-place-william-borgen-on-ir-recall-simon-zajicek.html",
+"time": "2026-12-27T00:52:20Z",
+"kind": "story",
+"tags": [
+"Boston Bruins",
+"Injury",
+"Simon Zajicek",
+"William Borgen"
+]
+},
+{
+"id": "nhl:nhl-status-report-news-and-notes-december-26-2026",
+"source": "NHL.com",
+"title": "NHL Status Report: Hagel returns for Lightning",
+"summary": "Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798302724/prd/zmgcxlshflklnnopacmz",
+"url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-26-2026",
+"time": "2026-12-27T00:10:00Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created"
+],
+"body": "Sorokin still day to day for Islanders; Luukkonen, Kulich out for Sabres Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL. Brandon Hagel expected returned for the Lightning against the Florida Panthers on Saturday. The forward has missed their past 12 games since Nov. 27 with a lower-body injury, but coach Jon Cooper said Hagel is \"trending in the right direction.\" Hagel has 25 points (13 goals, 12 assists) in 22 games this season. \"Excited. I've been pretty bored and frustrated for the last month, so it will be nice,\" Hagel said of his potential return. Ilya Sorokin (lower body) is not with the Islanders for their game at the Boston Bruins on Saturday (7 p.m. ET; MSGSN, NESN) but is a possibility to return against the Ottawa Senators on Sunday, coach Peter DeBoer said. \"Good news, nothing structurally wrong there. He just tweaked a muscle,\" DeBoer said. \"He’s back at home. He was close to being available today, but we wanted to make sure we played this smart. He'll skate at home today and I would put him on the day to day.\" Sorokin left with 12:30 remaining in the third period of a 4-3 overtime win against the New York Rangers at UBS Arena on Dec. 20. The goalie headed to the dressing room with two trainers after stopping 20 of 22 shots and his team holding a 3-2 lead. He was replaced by Semyon Varlamov made four saves on five shots and then started in a 5-2 win against the Bruins on Tuesday. Sorokin is 14-8-3 with a 2.41 goals-against average, a .918 save percentage and one shutout in 26 games (25 starts) this season. ... Tony DeAngelo , normally a defenseman, will play forward on the fourth line against the Bruins. Goalie Ukko-Pekka Luukkonen and forward Jiri Kulich are each day to day for the Sabres and will not play against the"
+},
 {
 "id": "rmnb:2026-12-26-oliver-suvanto-scores-hat-trick-world-juniors-finland-sweden-capitals",
 "source": "RMNB",
@@ -69,22 +1154,6 @@
 "featured3"
 ],
 "body": "Add to Preferred Sources It wasn’t pretty, but Finland managed to avoid a late-game collapse in a 5-2 win over Sweden to kick off Group A World Junior Championship action in Red Deer, Alberta. Finland’s top line was on its game today, with Oliver Suvanto scoring a pair of goals, while Matias Vanhanen had three points himself. The Finns looked in full control heading into the third period, only to allow two goals a minute apart. Liam Pettersson and Oliwer Sjöström managed to find the back of the net early in the third, shifting the momentum in Tre Kronor’s favor. It wasn’t enough, though, as Suvanto completed a hat trick and Oscar Hemming added one to cap off the bout. Both teams will return to the ice on Sunday, with Sweden taking on a rested Slovakian team at 3:30 PM ET, while Finland will play Germany at 8:30 PM ET. Here’s a look at the top standouts from Saturday’s early game at the Marchant Crane Centrium: #30 Jooa Sammalniemi, G: The two goals he allowed early in the third period weren’t pretty. But Sammalniemi made more than a few game-saving stops, especially early when he had to deal with a pair of breakaways. Sammalniemi has never been Finland’s No. 1 in a major IIHF tournament, but it felt like he was dialed in whenever the Swedes got him moving. He’s quick, and while he can struggle tracking through screens, he has the pure athleticism to make some huge stops. #10 Oliver Suvanto, C ( Washington Capitals ): After bouncing around the lineup last year, look for Suvanto to be one of Finland’s most important players. He centered the top line today, registering a hat trick and adding assist in the opening period alone before adding a power-play marker in the second. He’s an absolute beast in front of the net – few players were as dominant there as he was. The big-b"
-},
-{
-"id": "nhl:nhl-status-report-news-and-notes-december-26-2026",
-"source": "NHL.com",
-"title": "NHL Status Report: Hagel returns for Lightning",
-"summary": "Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798302724/prd/zmgcxlshflklnnopacmz",
-"url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-26-2026",
-"time": "2026-12-26T23:05:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created"
-],
-"body": "Sorokin still day to day for Islanders; Luukkonen, Kulich out for Sabres Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL. Brandon Hagel expected returned for the Lightning against the Florida Panthers on Saturday. The forward has missed their past 12 games since Nov. 27 with a lower-body injury, but coach Jon Cooper said Hagel is \"trending in the right direction.\" Hagel has 25 points (13 goals, 12 assists) in 22 games this season. \"Excited. I've been pretty bored and frustrated for the last month, so it will be nice,\" Hagel said of his potential return. Ilya Sorokin (lower body) is not with the Islanders for their game at the Boston Bruins on Saturday (7 p.m. ET; MSGSN, NESN) but is a possibility to return against the Ottawa Senators on Sunday, coach Peter DeBoer said. \"Good news, nothing structurally wrong there. He just tweaked a muscle,\" DeBoer said. \"He’s back at home. He was close to being available today, but we wanted to make sure we played this smart. He'll skate at home today and I would put him on the day to day.\" Sorokin left with 12:30 remaining in the third period of a 4-3 overtime win against the New York Rangers at UBS Arena on Dec. 20. The goalie headed to the dressing room with two trainers after stopping 20 of 22 shots and his team holding a 3-2 lead. He was replaced by Semyon Varlamov made four saves on five shots and then started in a 5-2 win against the Bruins on Tuesday. Sorokin is 14-8-3 with a 2.41 goals-against average, a .918 save percentage and one shutout in 26 games (25 starts) this season. ... Tony DeAngelo , normally a defenseman, will play forward on the fourth line against the Bruins. Goalie Ukko-Pekka Luukkonen and forward Jiri Kulich are each day to day for the Sabres and will not play against the"
 },
 {
 "id": "sportsnet:nhl-video-a-good-thing-senators-green-on-team-being-rested-after-holiday-break",
@@ -171,24 +1240,6 @@
 "teamid-19"
 ],
 "body": "Injured: Igor Shesterkin (lower body), Joseph Veleno (lower body), Alberts Smits (upper body), Oliver Bjorkstrand (upper body), Eeli Tolvanen (lower body) Veleno practiced in full Saturday but the forward will not be available. ... Buchnevich will play after getting a gash to his chin from a puck riding up his stick during a practice drill Saturday, Blues coach Jim Montgomery said."
-},
-{
-"id": "nhl:2027-iihf-wjc-roundup-day-1-december-26-2026",
-"source": "NHL.com",
-"title": "World Junior Championship roundup: Cihar has 4 points, Czechia rolls in opener",
-"summary": "Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798320646/prd/b4edwaznlyaxpjqssd3o",
-"url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-1-december-26-2026",
-"time": "2026-12-26T21:27:23.895Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news",
-"world-juniors"
-],
-"body": "Has goal, three assists in win against Norway; United States to open against Germany Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta. Czechia 8, Norway 3: Vojtech Cihar , a Los Angeles Kings prospect, had a goal and three assists for Czechia as it opened play at the 2027 IIHF World Junior Championship with a win against Norway at Rogers Place in Edmonton on Saturday. Vit Zahejsky (2027 draft eligible) had a goal and two assists, and Tomas Poletin (New York Islanders) had a goal and an assist for Czechia (1-0-0-0) in the Group B game. Ondrej Stebetak (2027 draft eligible) made 18 saves. \"It was a good result for us,\" said forward Adam Novotny (Vancouver Canucks). \"We scored eight goals, so I mean that's positive. But I think there are a lot of things that we need to be better at, and that we need to make better the next games.\" Tinus Luc Koblar (Toronto Maple Leafs), Elis Hansson (2027 draft eligible) and Mikkel Eriksen (New York Rangers) scored for Norway (0-0-0-1). Maximillian Vatn Aas (2017 draft eligible) made 42 saves. \"I think we had an all right performance,\" Koblar said. \"There's some defensive situations we need to clean out, and I feel like we need to be more desperate in the defensive zone. But I think we're creating enough to be able to compete against the top teams.\" Zahejsky gave Czechia a 1-0 lead at 1:45 of the first period when skated through the high slot and scored past Vatn Aas' glove. Koblar tied it 1-1 at2:40 when he jumped on a loose puck at the Czechia blue line, skated in and scored between Stebetak's pads. \"He has a big impact,\" Norway coach Kim Veitsen said. \"He's a special player, he's everywhere around the ice, and he can do much for us.\" Adam Benak (Minnesota Wild) m"
 },
 {
 "id": "nhl:utah-mammoth-los-angeles-kings-game-preview-december-26-2026",
@@ -1609,263 +2660,6 @@
 "tags": [],
 "russian_search": true,
 "body": "Add Sportsnaut on Google Add on Google Facebook Twitter LinkedIn Flipboard Pinterest WhatsApp Email Three of the general managers in the final installment of these rankings have won the Stanley Cup. The other still has quite a ways to go to get there, but has possibly been the most impressive GM in the league in his tenure. If all 32 NHL general managers became available tomorrow, these are the four worth calling first. The Simon Nemec trade is a pretty good example of why the Calgary Flames have been accumulating draft picks over the past few years. Conroy sent two conditional first-round picks acquired from other organizations, a second-round pick and Étienne Morin to the New Jersey Devils for Nemec and Maxim Tsyplakov. He didn’t have to touch Calgary’s own first-round picks. The Flames now have Nemec and Zayne Parekh on the right side of their blue line with Carson Carels coming up on the left. That’s a pretty good foundation for a team that hasn’t even found its franchise center yet. Conroy does still have to solve that problem. The difference between Calgary and some of the other rebuilding teams around the league is that the Flames have accumulated enough assets to entertain the possibility of trading for a center without gutting their prospect pool. The Carolina Hurricanes needed a little more offense to get over the hump. Tulsky brought in Nikolaj Ehlers in the summer of 2025, and Ehlers went on to put up 18 points in 18 playoff games during Carolina’s Stanley Cup run. The acquisition of K’Andre Miller that same summer also helped reshape the defense. Some of Tulsky’s best work might not become apparent for another few years. Jackson Blake and Logan Stankoven both signed eight-year contracts in 2025. Had Tulsky waited until both established themselves as top-six",
-"og_tried": true
-},
-{
-"id": "nhl:2027-world-junior-championship-rosters",
-"source": "NHL.com",
-"title": "Predators have NHL-high seven prospects at World Junior Championship",
-"summary": "Nashville Predators assistant general manager and director of player development Scott Nichol can't help but be excited about the future of the organization.\nA significant part of that future will be in the spotlight at the 2027 IIHF World Junior Championship, which begins Saturday and runs until Jan. 5, 2027,",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797968461/prd/hydyzlaupzm8nzhmcddk",
-"url": "https://www.nhl.com/news/2027-world-junior-championship-rosters",
-"time": "2026-12-25T06:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"news",
-"world-juniors"
-],
-"body": "Flames, Kings, Canucks each have 6 each in tournament, which begins Saturday Nashville Predators assistant general manager and director of player development Scott Nichol can't help but be excited about the future of the organization. A significant part of that future will be in the spotlight at the 2027 IIHF World Junior Championship, which will be held from Dec. 26 to Jan. 5, 2027, in Edmonton and Red Deer, Alberta. The Predators will have an NHL-best seven players taking part. It's the third straight year the Predators will have one of the largest prospect groups at the event. They tied the Utah Mammoth for the League lead with seven at the 2026 WJC, and their eight at the 2025 tournament tied the Seattle Kraken for second, one behind the St. Louis Blues' eight. \"I think it's super exciting,\" Nichol said. \"I think even just go back with Tanner Molendyk and Andrew Gibson and (Felix Nilsson) and (David) Edstrom that are in Milwaukee that have kind of graduated through the World Junior ranks, and now they're on their kind of their second tier of development in the American Hockey League. We're really excited about that group, and we're super excited about our seven guys that are in it this year. Hopefully the future is bright. \"I think we're very excited about the future, and we're excited for these kids to be ... it's such a great learning experience on the world stage and the pressure and all that kind of stuff, how they kind of navigate through that, and we'll see where it goes. But we're excited about it.\" Among the players the Predators are most excited about are three returnees from Canada's run to the bronze medal in 2026, goalie Jack Ivankovic , forward Brady Martin and defenseman Cameron Reid . Ivankovic, a second-round pick (No. 58) in the 2025 NHL Draft, led "
-},
-{
-"id": "nhl:nhl-draft-diary-landon-dupont-december-25-2026",
-"source": "NHL.com",
-"title": "2027 Draft Diary: Landon DuPont",
-"summary": "Landon DuPont of the University of Michigan in the Big Ten will file a draft diary for NHL.com this season leading up to the 2027 NHL Draft. The 17-year-old freshman defenseman (5-foot-11, 192 pounds), who was born in Calgary, is the projected No. 1 pick in the 2027 Draft. He",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798037537/prd/cqwt8vo40tl49ojq0iwg",
-"url": "https://www.nhl.com/news/nhl-draft-diary-landon-dupont-december-25-2026",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"news",
-"nhl-draft",
-"prospect",
-"world-juniors"
-],
-"body": "Michigan defenseman, projected top pick, discusses upcoming World Junior Championship Landon DuPont of the University of Michigan in the Big Ten will file a draft diary for NHL.com this season leading up to the 2027 NHL Draft. The 17-year-old freshman defenseman (5-foot-11, 192 pounds), who was born in Calgary, is the projected No. 1 pick in the 2027 Draft. He has 19 points (two goals, 17 assists) in 16 games this season. DuPont had 73 points (18 goals, 55 assists) in 63 games with Everett of the Western Hockey League in 2025-26 and helped the Silvertips win the league championship. This month's entry comes on an off-day during Hockey Canada's training camp prior to the 2027 IIHF World Junior Championship. It's pretty special to be back in Alberta, getting ready to represent Canada at the 2027 IIHF World Junior Championship. This is something I've dreamed about since I was a kid, and now that I'm here, it's been everything I hoped it would be. We've been together for a couple weeks and it's been awesome. Coming into camp, I knew a lot of the guys, but there were definitely some I didn't know who I've gotten to know. It's just a really cool group we've got here. Everyone's competitive, we're all pushing each other. One of the coolest experiences so far happened away from the rink. We took a bus up to Kananaskis, Alberta, and spent some time in the mountains. We hung out in the saunas and cold tubs, recovering and spending time together. One thing that's surprised me is how well our group has jelled already. In a short tournament like the World Juniors, that's super important. Our leadership, coaches and really everyone on the team have done a great job of getting to know each other quickly. I think that's going to pay off throughout the tournament. On the ice, I've been "
-},
-{
-"id": "nhl:youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
-"source": "NHL.com",
-"title": "Ben’s Cup tournament keeping legacy of late Oilers superfan Stelter alive",
-"summary": "EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's entire hockey community.\nThe minor hockey tournament, now in its third year, was created as a legacy to Oilers superfan",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797881954/prd/qjfjszcx1shb57o6nw7h",
-"url": "https://www.nhl.com/news/youth-event-bens-cup-keeping-memory-legacy-of-oiler-fan-stelter-alive",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news",
-"teamid-22"
-],
-"body": "Youth event, in third year, ‘raising money for a great cause,’ McDavid says EDMONTON -- Connor McDavid has fond recollections of Christmas tournaments growing up, but the upcoming Ben's Cup holds special meaning to the Edmonton Oilers captain, as well as the city's entire hockey community. The minor hockey tournament, now in its third year, was created as a legacy to Oilers superfan Ben Stelter, who died at the age of 6 on Aug. 9, 2022, from glioblastoma, a form of brain cancer. Prior to his passing, Ben became an inspiration to the Oilers and their fans toward the end of the 2021-22 season and through their 2022 Stanley Cup Playoffs run to the Western Conference Final, where they were swept by the Colorado Avalanche. “They’ve done great work with that tournament,\" McDavid said. \"It’s unfortunate that I’m not going to be able to go, it feels like we’re on the road every time it happens and again this year. I hear amazing things and they’re raising lots of money for a great cause. “My favorite memories are some of those Christmas tournaments, they’re a lot of fun. I hope the kids love it and it’s raising money for a great cause and keeping Ben’s legacy alive and we miss him.” Stelter was diagnosed with glioblastoma just prior to his fifth birthday. He was introduced to McDavid and later to the rest of the Oilers and their fan base when he served as the Scotiabank Skater on March 24, 2022, prior to a 5-2 win against the San Jose Sharks. Oilers forward Zach Hyman took Ben into the postgame media conference with him, where he charmed everyone in the room with his positive energy and infectious personality. From then on, Ben and his family became regulars at Oilers games. He exclaimed, ‘Play La Bamba baby,’ in a social media post after an Oilers win, which went viral and bec"
-},
-{
-"id": "nhl:gordie-howe-lit-up-christmas-day-when-nhl-held-games-on-holiday",
-"source": "NHL.com",
-"title": "Howe loved playing on Christmas Day, everything about holiday",
-"summary": "Gordie Howe was more than Mr. Hockey.\nHe also was Mr. Christmas.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/n6kqbvsuudslp1qrq88o",
-"url": "https://www.nhl.com/news/gordie-howe-lit-up-christmas-day-when-nhl-held-games-on-holiday",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news",
-"nhl-history",
-"playerid-8448000"
-],
-"body": "League last held Dec. 25 games in 1971; Mr. Hockey record-holder in goals, points It's been 55 years since the NHL played games on Christmas Day, and it's highly unlikely that teams ever will skate again Dec. 25. So, lock up Howe's records of more than a half-century for most career Christmas goals (12) and points (24), eight points ahead of the 16 (10 goals, six assists) Frank Mahovlich had in 12 games. Ted Lindsay (13 games; seven goals, eight assists), Norm Ullman (16 games; five goals, 10 assists) and Bill Gadsby (19 games; three goals, 12 assists) are tied with 15 points, followed by Johnny Bucyk (15 games; seven goals, seven assists), Andy Bathgate (14 games; seven goals, seven assists), Milt Schmidt (11 games; six goals, eight assists) and Red Kelly (19 games; four goals, 10 assists), each with 14 points. The NHL played 124 games on Christmas between the 1920-21 and 1971-72 seasons, with Howe playing an NHL-record 21 times Dec. 25. But the League has not dropped a puck that day since 1971, by agreement between the NHL and NHL Players' Association. Article 16.5 (b) in the Collective Bargaining Agreement states: \"Dec. 24, Christmas Day, and Dec. 26 shall be off-days for all purposes, including travel, and no Club may request a Player's consent to practice on such days for any reason, provided, however, if Dec. 26 falls on a Saturday and the League has scheduled NHL Games on such date, Dec. 23 may be substituted as an off-day for all purposes, including travel, instead of Dec. 26.\" Frank Mahovlich and his wife, Marie, take a 1962 Christmas-party spin around Maple Leaf Gardens ice; and the Big M, then a rookie, after having scored three goals in a 5-4 win against the visiting Montreal Canadiens on Dec. 25, 1957. Mahovlich posed after the game in his team's Maple Leaf"
-},
-{
-"id": "nhl:on-tap-world-junior-championship-news-and-notes-december-26-2026",
-"source": "NHL.com",
-"title": "On Tap: Day 1 of 2027 World Junior Championship",
-"summary": "Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798059191/prd/gsy0k8wjtn8ndby4ugy2",
-"url": "https://www.nhl.com/news/on-tap-world-junior-championship-news-and-notes-december-26-2026",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"news",
-"world-juniors"
-],
-"body": "Canada to open against Switzerland, United States in action against Germany Saturday is the first day of the 2027 IIHF World Junior Championship, which is being held in Edmonton and Red Deer, Alberta. Czechia vs. Norway (1 p.m. ET) -- The tournament kicks off with a Group B game at Rogers Place in Edmonton between one of the gold medal favorites in Czechia, and a Norway team playing in the top level of the World Juniors for the first time since 2024. Czechia returns nine players from the 2026 team that won the silver medal, including last year's tournament most valuable player, forward Vojtech Cihar (Los Angeles Kings), who was fourth among all players with 12 points (four goals, eight assists) in seven games. The offense runs deep for Czechia, with Adam Benak (Minnesota Wild), Vaclav Nestrasil (Chicago Blackhawks) and Adam Novotny (Vancouver Canucks) expected to be significant contributors after strong showings in 2026. Defenseman Radim Mrtka (Buffalo Sabres), Vladimir Dravecky (New York Islanders), and Ondrej Ruml (Colorado Avalanche) should drive offense from the back end, and Michal Orsulak (Detroit Red Wings) is back to start in goal. Norway's most important player will be forward Tinus Luc Koblar (Toronto Maple Leafs), who helped Norway win the bronze medal at the 2026 IIHF World Championship with a team-leading nine points (six goals, three assists) in 10 games. Also worth watching is Jonas Frostestad Gulbrandsen, a 6-foot-5, 226-pound center who has seven points (four goals, three assists) in 31 games for Sarnia of the Ontario Hockey League and is projected to be a sixth-round pick in the 2027 NHL Draft. Sweden vs. Finland (3:30 p.m. ET) -- Group A play at Marchant Crane Centrium in Red Deer starts with a battle between traditional rivals. Sweden, the defending "
-},
-{
-"id": "nhl:unmasked-christmas-presents-helped-nhl-goalies-gear-up",
-"source": "NHL.com",
-"title": "Unmasked: Goalies' most beloved equipment often found under Christmas tree",
-"summary": "Karel Vejmelka didn’t hesitate for a second, pouncing on a question about memorable goalie gifts at Christmas like a loose puck lying in the crease.\nThe Utah Mammoth goalie flashed back to when he was 7, maybe 8 years old, growing up in Czechia when he got his first goalie",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798055891/prd/qptlrffzuvbp2iaermnn",
-"url": "https://www.nhl.com/news/unmasked-christmas-presents-helped-nhl-goalies-gear-up",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news",
-"unmasked"
-],
-"body": "Receiving masks, sticks, pads and gloves as kids 'was definitely a big moment' Karel Vejmelka didn’t hesitate for a second, pouncing on a question about memorable goalie gifts at Christmas like a loose puck lying in the crease. The Utah Mammoth goalie flashed back to when he was 7, maybe 8 years old, growing up in Czechia when he got his first goalie mask -- complete with a paint job that mimicked the mask of long-time NHL standout Felix “The Cat” Potvin -- under the Christmas tree. “It was pretty close to the Potvin mask with the teeth on the chin, and different colors on it, but it was a brand new mask and same kind of design,” Vejmelka said, adding a smile. “That was the main reason why I wanted to become the goalie because I wanted to have my own mask. That was definitely a big moment in my career to get my first mask.” When it comes to NHL goalie origin stories, most fall into one of two categories: They were persuaded to go in net by an older sibling or they became obsessed with the unique, and often personalized, equipment goalies wear. Like Vejmelka, most of the goalies who fall in the latter category have a Christmas memory involving a piece of gear that either helped inspire their journey to the NHL or signified a major step along that path. As former NHL goalie and current NHL Network analyst Devan Dubnyk once said in this space, “There is a reason goalies always say ‘it’s like Christmas’ when new gear shows up. I’m pretty sure every one of us was getting something gear-related for a Christmas present.” “That was one of the reasons I got into this position: The gear was so fascinating,” he said. “It's still always fun to get, like, new stuff.” For goalies, the excitement can be from a specific item used by an NHL goalie they admire. For Vejmelka, it was the P"
-},
-{
-"id": "nhl:2027-nhl-winter-classic-to-be-throwback-for-colorado-avalanche-scott-wedgewood",
-"source": "NHL.com",
-"title": "Wedgewood set to relive youthful memories at Winter Classic with Avalanche",
-"summary": "NEW YORK -- Scott Wedgewood remembers the outdoor hockey games, playing with his brothers on the backyard rink his dad built in Brampton, Ontario, near Toronto, as well as in Plymouth, Michigan, when he played in the Ontario Hockey League.\n“My brothers and I would go out there. They were",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798064508/prd/bmshxk3chxjyomw0fuon",
-"url": "https://www.nhl.com/news/2027-nhl-winter-classic-to-be-throwback-for-colorado-avalanche-scott-wedgewood",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"nhl-created",
-"2026-27",
-"nhl"
-],
-"body": "Goalie ready for ‘cool experience’ after playing with brothers on backyard rink NEW YORK -- Scott Wedgewood remembers the outdoor hockey games, playing with his brothers on the backyard rink his dad built in Brampton, Ontario, near Toronto, as well as in Plymouth, Michigan, when he played in the Ontario Hockey League. “My brothers and I would go out there. They were a lot older and would body check me into snowbanks,” said Wedgewood, a goalie for the Colorado Avalanche. “Just the fun stuff. When I was in Plymouth, the pond my billet family lived around would freeze, and we’d go out and play. “It’s just the OG (original gangster) way of doing it. You don’t need a whole stadium and lights and production. It’s just a frozen pond, you have a net and you just go and play.” Sure, but now Wedgewood will enjoy the stadium and lights and production when his Avalanche play the Utah Mammoth at the Discover NHL Winter Classic at Rice-Eccles Stadium in Salt Lake City on Dec. 31 (6 p.m. ET; TNT, truTV, HBO MAX, SN, TVAS). The 34-year-old will be participating in his first NHL outdoor game. “I’m excited for it. Just outdoors, growing up experiencing, seeing all the really cool situations teams have been in and just the open field or stadium and ice and just the whole thing that goes with it,” he said this month. “I have family flying in. My brothers are coming and it’ll be cool to experience it all.” Wedgewood doesn’t know if he’ll start that game yet, but Avalanche goalie Mackenzie Blackwood underwent surgery for a lower-body injury last week and is expected to be out until early January. The Winter Classic will bring back all those memories of outdoor hockey, said Wedgewood, who used to envision himself as different NHL greats in those games. “I’d pretend to be Jarome Iginla playing"
-},
-{
-"id": "nhl:nhl-on-tap-news-and-notes-december-26-2026",
-"source": "NHL.com",
-"title": "NHL On Tap: Canadiens' six-game point streak on line against Maple Leafs",
-"summary": "There are 11 games on the NHL schedule for Saturday, including two nationally televised in Canada as NHL play resumes on Boxing Day for the first time since 2015. Here are five things to watch, along with the complete game schedule.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/qo0sgldygnxerul26vsv",
-"url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news"
-]
-},
-{
-"id": "nhl:nhl-ten-things-to-watch-ahead-of-2027-all-star-weekend",
-"source": "NHL.com",
-"title": "10 things to watch in NHL heading up to All-Star Weekend",
-"summary": "The NHL resumes play following its holiday break with 11 games Saturday. That begins a busy six-week stretch in the hockey world leading up to the break for the 2027 Honda NHL All-Star Weekend at UBS Arena, home of the New York Islanders, on Feb. 5-6. Here are 10 things",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798046402/prd/vxciikcvkvj63shrpr1f",
-"url": "https://www.nhl.com/news/nhl-ten-things-to-watch-ahead-of-2027-all-star-weekend",
-"time": "2026-12-25T05:00:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"news"
-]
-},
-{
-"id": "rmnb:24-capitals-prospect-maxim-schafer-germany-roster-2027-world-junior-championship",
-"source": "RMNB",
-"title": "Capitals prospect Maxim Schafer named to Germany’s roster for 2027 World Junior Championship",
-"summary": "The Washington Capitals will have a second prospect at the 2027 World Junior Championship after 2025 third-round pick Maxim Schafer was named to Germany’s roster on Wednesday. Schafer was one of 14 forwards named to his nation’s 25-man group. He will join Oliver Suvanto, Washington’s 2026 first-round pick and Finland’s captain, as the lone two",
-"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2025/07/file-maxim-schafer-aland-0321.jpg?fit=1200%2C800&ssl=1&original",
-"url": "https://russianmachineneverbreaks.com/2026/12/24/capitals-prospect-maxim-schafer-germany-roster-2027-world-junior-championship/",
-"time": "2026-12-25T04:43:33Z",
-"kind": "story",
-"tags": [
-"News",
-"2027 World Junior Championship",
-"Capitals Prospect",
-"featured",
-"Maxim Schafer",
-"Team Germany",
-"Washington Capitals"
-],
-"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google The Washington Capitals will have a second prospect at the 2027 World Junior Championship after 2025 third-round pick Maxim Schafer was named to Germany’s roster on Wednesday. Schafer was one of 14 forwards named to his nation’s 25-man group. He will join Oliver Suvanto , Washington’s 2026 first-round pick and Finland’s captain , as the lone two Capitals representatives at the tournament. View this post on Instagram Schafer, who has yet to sign an entry-level contract with the Capitals, is playing the 2026-27 season with the QMJHL’s Cape Breton Eagles. In 24 games with the Eagles, he has recorded 27 points (9g, 18a), which ranks third on the team. The 19-year-old winger attended Washington’s training camp this past fall and scored a preseason goal against the Philadelphia Flyers on September 26 . Schafer has already played in two prior World Juniors, recording six points (3g, 3a) in 10 total games. He will be one of just four NHL-affiliated prospects on Germany’s roster this year, joining Kings forward Tobias Krestan, Oilers forward David Lewandowski , and Canadiens defenseman Carlos Handel. The 2027 World Junior Championship is being held next in Edmonton and Red Deer, Canada. Germany is one of the teams playing on the first day of the tournament. They’ll face one of the gold-medal favorites, the United States, on December 26. They’ll then also face Finland, Sweden, and Slovakia in future group play. Facebook icon Instagram icon Twitter icon TikTok icon Youtube icon RMNB is not associated with the Washington Capitals; Monumental Sports, the NHLPA, the NHL, or its properties. Not even a little bit. All original content on russianmachineneverbreaks.com is licensed under Creative Commons At",
-"og_tried": true
-},
-{
-"id": "web:www-squawka-com-ca-nhl-injuries",
-"source": "squawka.com",
-"title": "NHL injury report 2026-27: every team, updated daily",
-"summary": "This NHL injury report covers all 32 teams and is rebuilt every morning from the league’s published injury data, so the tables below are the current list of who is out, day-to-day, on injured reserve ...",
-"image": null,
-"url": "https://www.squawka.com/ca/nhl/injuries/",
-"time": "2026-12-25T04:14:00Z",
-"kind": "story",
-"tags": [],
-"russian_search": true,
-"og_tried": true,
-"body": null
-},
-{
-"id": "web:www-msn-com-en-us-sports-hockey-nhl-wrapped-26-numbers-that-defined-2026-ar-aa2kkb4k",
-"source": "msn.com",
-"title": "NHL wrapped: 26 numbers that defined 2026",
-"summary": "Cutter Gauthier led the NHL in goals in 2026, the Ottawa Senators had the second-most standings points and no Calgary […] ...",
-"image": null,
-"url": "https://www.msn.com/en-us/sports/hockey/nhl-wrapped-26-numbers-that-defined-2026/ar-AA2kkb4K",
-"time": "2026-12-25T03:00:00Z",
-"kind": "story",
-"tags": [],
-"russian_search": true,
-"body": null,
-"og_tried": true
-},
-{
-"id": "prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
-"source": "ProHockeyRumors",
-"title": "Ilya Lyubushkin Close To Return To KHL’s Lokomotiv Yaroslavl",
-"summary": "Defenseman Ilya Lyubushkin looks to be on his way back to his native Russia. According to Jeremy Garrett of Hockey News Hub on Tuesday, Lyubushkin is close to a deal with Lokomotiv Yaroslavl of the KHL. Lyubushkin was placed on unconditional waivers for purposes of contract termination by the Winnipeg Jets on December 7th. This […]",
-"image": "https://cdn.prohockeyrumors.com/files/2024/01/ilya-lyubushkin-anaheim-ducks-1024x682.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl.html",
-"time": "2026-12-25T02:33:41Z",
-"kind": "insider",
-"tags": [
-"KHL",
-"Transactions",
-"Ilya Lyubushkin"
-],
-"body": "Register Login Ilya Lyubushkin Close To Return To KHL’s Lokomotiv Yaroslavl By Michael Colwander | at December 24, 2026 8:33 pm Defenseman Ilya Lyubushkin looks to be on his way back to his native Russia. According to Jeremy Garrett of Hockey News Hub on Tuesday, Lyubushkin is close to a deal with Lokomotiv Yaroslavl of the KHL. Lyubushkin was placed on unconditional waivers for purposes of contract termination by the Winnipeg Jets on December 7th. This came one day after they reassigned the veteran to the Manitoba Moose. That move itself came two days after the Jets acquired Lyubushkin from the Nashville Predators for Nino Niederreiter in a one-for-one swap. The 32-year-old was subsequently waived after the trade before his reassignment to the AHL. That marked the second of ultimately three times Lyubushkin found himself on waivers this season, after the Predators waived him during training camp. Lyubushkin’s lone game with the Predators came on October 22nd, playing 16:11 in a 6-0 loss to the Boston Bruins. The defenseman was on the ice for two of those goals, while picking up a block and a hit. For his NHL career, Lyubushkin played in 487 games across nine seasons as a physical defenseman to the tune of 1,019 career hits. He began his career with the Arizona Coyotes in 2018-19 after signing a one-year, two-way deal with them. As a 24-year-old, he recorded four points and 150 hits in 41 games without ever being sent down. He continued to play for the Coyotes before being acquired by the Toronto Maple Leafs in 2022. Lyubushkin bounced around after that, making stops in Buffalo, Anaheim, and Toronto again before joining the Dallas Stars in 2024 on a three-year, $9.75MM deal. In two seasons with the Stars, Lyubushkin compiled 23 points in 133 games, including 14 points i",
-"og_tried": true
-},
-{
-"id": "prohockeyrumors:2026-12-bruins-place-kalle-vaisanen-on-unconditional-waivers-html",
-"source": "ProHockeyRumors",
-"title": "Bruins Place Kalle Väisänen On Unconditional Waivers",
-"summary": "The Boston Bruins have placed forward prospect Kalle Väisänen on unconditional waivers for the purposes of contract termination, according to PuckPedia. The 23-year-old was originally drafted by the New York Rangers in the fourth round of the 2021 NHL Entry Draft out of Finland. Väisänen would later be shipped to Boston in July along with […]",
-"image": "https://cdn.prohockeyrumors.com/files/2026/07/USATSI_28553693-1-1024x683.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/bruins-place-kalle-vaisanen-on-unconditional-waivers.html",
-"time": "2026-12-25T00:50:48Z",
-"kind": "insider",
-"tags": [
-"Boston Bruins",
-"Transactions",
-"Waivers",
-"Kalle Vaisanen"
-],
-"body": "Register Login Bruins Place Kalle Väisänen On Unconditional Waivers By Michael Colwander | at December 24, 2026 6:50 pm The Boston Bruins have placed forward prospect Kalle Väisänen on unconditional waivers for the purposes of contract termination, according to PuckPedia . The 23-year-old was originally drafted by the New York Rangers in the fourth round of the 2021 NHL Entry Draft out of Finland. Väisänen would later be shipped to Boston in July along with a 2028 fourth-round pick as part of the deal that brought goaltender Joonas Korpisalo to New York. If Väisänen clears waivers, he’ll be free to sign with any team if he chooses. That includes potentially returning to Europe, where he formally played in his native Finland in Liiga. Väisänen most recently played in Liiga during the 2024-25 season when the Rangers loaned him to Ilves for the duration of that season. Prior to that, Väisänen represented Finland in the World Junior Championship in 2022 and 2023, winning Silver in 2022. Väisänen, who is in the last year of his three-year Entry Level contract, has played in 15 total games this season, primarily in the ECHL for the Maine Mariners. There, Väisänen scored one goal and picked up two assists in ten games. In November, Väisänen was recalled to the Providence Bruins of the AHL. In his five games, Väisänen recorded a +1, but no goals or assists to his name. He spent all of last season in the AHL with the Hartford Wolf Pack, playing in 51 games. This marked his first full season in the United States, scoring three goals and assisting on another to go along with his -12 for the quiet season. Those numbers are down from his time in Ilves, where he had nine points in 48 games. That in itself was down from his last stint in Liiga in 2023-24, where he had a career-high 14",
-"og_tried": true
-},
-{
-"id": "web:www-foxsports-com-nhl-new-jersey-devils-team",
-"source": "foxsports.com",
-"title": "NEW JERSEY DEVILS NEWS",
-"summary": "Jesper Bratt - Gets on scoresheet Tuesday Bratt logged an assist in Tuesday's 3-2 loss to the Rangers. Impact This was Bratt's first point in five games since he returned from a facial injury. The ...",
-"image": null,
-"url": "https://www.foxsports.com/nhl/new-jersey-devils-team",
-"time": "2026-12-25T00:44:00Z",
-"kind": "story",
-"tags": [],
-"russian_search": true,
-"body": null,
 "og_tried": true
 }
 ]
