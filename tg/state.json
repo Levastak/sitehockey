@@ -413,7 +413,9 @@
   "video:2026-12-26:hattrick:6410208658112": "2026-12-27T17:05:06Z",
   "news:https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/": "2026-12-27T18:34:37Z",
   "video:2026-12-26:ot_winner:6410214268112": "2026-12-27T20:31:43Z",
-  "video:2026-12-26:russian_goal:6410208363112": "2026-12-27T20:31:43Z"
+  "video:2026-12-26:russian_goal:6410208363112": "2026-12-27T20:31:43Z",
+  "game:2026-12-27:2026020615": "2026-12-27T21:54:01Z",
+  "gl:2026-12-27:1": "2026-12-27T21:54:01Z"
  },
  "messages": {
   "feed:nhl:brenden-dillion-suspended-four-games-for-actions-in-devils-blue-jackets-game": [
@@ -1657,9 +1659,15 @@
   ],
   "video:2026-12-26:russian_goal:6410208363112": [
    1131
+  ],
+  "game:2026-12-27:2026020615": [
+   1132
+  ],
+  "gl:2026-12-27:1": [
+   1133
   ]
  },
- "last_post": "2026-12-27T20:32:11.263322+00:00",
+ "last_post": "2026-12-27T21:54:34.727410+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

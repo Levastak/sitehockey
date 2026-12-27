@@ -1,11 +1,14 @@
 {
- "t": "2026-12-27T20:31:43Z",
+ "t": "2026-12-27T21:54:01Z",
  "mode": "batch",
  "ok": [
-  "video:2026-12-26:ot_winner:6410214268112",
-  "video:2026-12-26:russian_goal:6410208363112"
+  "лента: 222 историй, новых 13; Sportsnet 54, NHL.com 52, Daily Faceoff 32, ProHockeyRumors 25, RMNB 13, The Hockey News 12, sports.yahoo.com 10, insidetherink.com 4",
+  "game:2026-12-27:2026020615",
+  "gl:2026-12-27:1"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-26",
@@ -70,12 +73,12 @@
   {
    "key": "video:2026-12-26:ot_winner:6410214268112",
    "due": "27.12 14:30",
-   "done": false
+   "done": true
   },
   {
    "key": "video:2026-12-26:russian_goal:6410208363112",
    "due": "27.12 17:30",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
