@@ -408,7 +408,9 @@
   "vsm:2026-12-26": "2026-12-26T20:02:03Z",
   "am:2026-12-26": "2026-12-27T14:23:30Z",
   "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon": "2026-12-27T15:31:20Z",
-  "stars:2026-12-26": "2026-12-27T15:31:20Z"
+  "stars:2026-12-26": "2026-12-27T15:31:20Z",
+  "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html": "2026-12-27T17:05:06Z",
+  "video:2026-12-26:hattrick:6410208658112": "2026-12-27T17:05:06Z"
  },
  "messages": {
   "feed:nhl:brenden-dillion-suspended-four-games-for-actions-in-devils-blue-jackets-game": [
@@ -1637,9 +1639,15 @@
   ],
   "stars:2026-12-26": [
    1126
+  ],
+  "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html": [
+   1127
+  ],
+  "video:2026-12-26:hattrick:6410208658112": [
+   1128
   ]
  },
- "last_post": "2026-12-27T15:31:48.759760+00:00",
+ "last_post": "2026-12-27T17:06:51.138408+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1787,6 +1795,9 @@
   "6410071382112": "2026-12-23T09:04:21Z",
   "6410074153112": "2026-12-23T09:04:21Z",
   "6410072135112": "2026-12-23T15:56:03Z",
-  "6410072757112": "2026-12-23T17:32:00Z"
+  "6410072757112": "2026-12-23T17:32:00Z",
+  "6410208658112": "2026-12-27T17:05:06Z",
+  "6410210674112": "2026-12-27T17:05:06Z",
+  "6410211886112": "2026-12-27T17:05:06Z"
  }
 }

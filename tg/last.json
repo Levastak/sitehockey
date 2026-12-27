@@ -1,11 +1,17 @@
 {
- "t": "2026-12-27T15:31:20Z",
+ "t": "2026-12-27T17:05:06Z",
  "mode": "batch",
  "ok": [
-  "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
-  "stars:2026-12-26"
+  "лента: 188 историй, новых 20; Sportsnet 50, NHL.com 50, Daily Faceoff 25, ProHockeyRumors 22, RMNB 13, The Hockey News 9, sports.yahoo.com 8, nhl.com 3",
+  "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html",
+  "video:2026-12-26:hattrick:6410208658112"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
+ "warn": [
+  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
+ ],
  "plan": [
   {
    "key": "am:2026-12-26",
@@ -15,7 +21,7 @@
   {
    "key": "stars:2026-12-26",
    "due": "27.12 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2026-12-26",
@@ -120,7 +126,7 @@
   {
    "key": "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
    "due": "27.12 18:12",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html",
