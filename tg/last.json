@@ -1,43 +1,40 @@
 {
- "t": "2026-12-27T21:54:01Z",
+ "t": "2026-12-28T06:27:30Z",
  "mode": "batch",
  "ok": [
-  "лента: 222 историй, новых 13; Sportsnet 54, NHL.com 52, Daily Faceoff 32, ProHockeyRumors 25, RMNB 13, The Hockey News 12, sports.yahoo.com 10, insidetherink.com 4",
-  "game:2026-12-27:2026020615",
-  "gl:2026-12-27:1"
+  "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
+  "am:2026-12-27"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-26",
-   "due": "27.12 09:45",
-   "done": true
-  },
-  {
-   "key": "stars:2026-12-26",
-   "due": "27.12 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-26",
-   "due": "27.12 11:30",
+   "key": "am:2026-12-27",
+   "due": "28.12 09:45",
    "done": false
   },
   {
-   "key": "number:2026-12-26",
-   "due": "27.12 12:00",
+   "key": "stars:2026-12-27",
+   "due": "28.12 10:45",
    "done": false
   },
   {
-   "key": "news:https://www.sportsnet.ca/nhl/article/canadiens-climb-to-reach-expectations-steeper-with-injuries-to-slafkovsky-larkin/",
-   "due": "27.12 13:30",
-   "done": true
+   "key": "rus:2026-12-27",
+   "due": "28.12 11:30",
+   "done": false
   },
   {
-   "key": "col:«Баффало» выиграл всё, «Нью-Джерси» не набрал ни очка",
-   "due": "27.12 15:00",
+   "key": "modelweek:2026-12-27",
+   "due": "28.12 16:30",
+   "done": false
+  },
+  {
+   "key": "number:2026-12-27",
+   "due": "28.12 12:00",
+   "done": false
+  },
+  {
+   "key": "col:Панарин разогнался, Капризов и Кучеров притормозили",
+   "due": "28.12 15:00",
    "done": false
   },
   {
@@ -46,54 +43,39 @@
    "done": true
   },
   {
-   "key": "game:2026-12-27:2026020615",
-   "due": "27.12 19:00",
+   "key": "game:2026-12-28:2026020622",
+   "due": "28.12 19:00",
    "done": false
   },
   {
-   "key": "gl:2026-12-27:0",
-   "due": "27.12 19:30",
+   "key": "gl:2026-12-28:0",
+   "due": "28.12 19:30",
    "done": false
   },
   {
-   "key": "gl:2026-12-27:1",
-   "due": "27.12 20:00",
+   "key": "gl:2026-12-28:1",
+   "due": "28.12 20:00",
    "done": false
   },
   {
-   "key": "vsm:2026-12-27",
-   "due": "27.12 20:30",
+   "key": "vsm:2026-12-28",
+   "due": "28.12 20:30",
    "done": false
   },
   {
-   "key": "video:2026-12-26:hattrick:6410208658112",
-   "due": "27.12 11:00",
-   "done": true
+   "key": "video:2026-12-27:ot_winner:6410231191112",
+   "due": "28.12 11:00",
+   "done": false
   },
   {
-   "key": "video:2026-12-26:ot_winner:6410214268112",
-   "due": "27.12 14:30",
-   "done": true
+   "key": "video:2026-12-27:ot_winner:6410233600112",
+   "due": "28.12 14:30",
+   "done": false
   },
   {
-   "key": "video:2026-12-26:russian_goal:6410208363112",
-   "due": "27.12 17:30",
-   "done": true
-  },
-  {
-   "key": "feed:prohockeyrumors:2026-12-ilya-lyubushkin-close-to-return-to-khls-lokomotiv-yaroslavl-html",
-   "due": "25.12 09:22",
-   "done": true
-  },
-  {
-   "key": "feed:rmnb:2026-12-24-alex-semin-inducted-russian-hockey-hall-of-fame-2026-class",
-   "due": "25.12 10:02",
-   "done": true
-  },
-  {
-   "key": "feed:prohockeyrumors:2026-12-sabres-jack-quinn-continue-contract-extension-talks-html",
-   "due": "25.12 10:42",
-   "done": true
+   "key": "video:2026-12-27:russian_goal:6410226637112",
+   "due": "28.12 17:30",
+   "done": false
   },
   {
    "key": "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
@@ -131,8 +113,13 @@
    "done": true
   },
   {
-   "key": "final:2026-12-27",
-   "due": "27.12 21:54",
+   "key": "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
+   "due": "28.12 09:26",
+   "done": false
+  },
+  {
+   "key": "feed:dailyfaceoff:ducks-petr-mrazek-signs-switzerland-national-league-ehc-biel-bienne-2026-27-news",
+   "due": "28.12 10:06",
    "done": false
   }
  ]

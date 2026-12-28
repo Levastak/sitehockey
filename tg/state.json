@@ -1,20 +1,5 @@
 {
  "posted": {
-  "feed:nhl:brenden-dillion-suspended-four-games-for-actions-in-devils-blue-jackets-game": "2026-11-27T00:43:29Z",
-  "feed:sportsnet:nhl-article-why-maple-leafs-william-nylander-is-getting-a-power-play-demotion": "2026-11-27T02:03:48Z",
-  "feed:prohockeyrumors:2026-11-snapshots-sennecke-chinakhov-flames-xhekaj-html": "2026-11-27T03:26:05Z",
-  "game:2026-11-27:2026020408": "2026-11-27T15:00:28Z",
-  "gl:2026-11-27:0": "2026-11-27T15:36:32Z",
-  "number:2026-11-26": "2026-11-27T16:06:51Z",
-  "news:https://www.sportsnet.ca/nhl/article/ducks-cutter-gauthier-becomes-first-american-to-score-21-goals-in-14-games/": "2026-11-27T16:36:50Z",
-  "gl:2026-11-27:1": "2026-11-27T17:06:52Z",
-  "game:2026-11-27:2026020406": "2026-11-27T17:37:03Z",
-  "gl:2026-11-27:2": "2026-11-27T18:07:07Z",
-  "feed:sportsnet:hl-article-flyers-matvei-michkov-wont-play-vs-canucks-after-violating-team-rules": "2026-11-27T20:47:14Z",
-  "story:malkin-crosby-twenty-years-pittsburgh": "2026-11-27T21:17:42Z",
-  "result:2026020406": "2026-11-27T22:58:01Z",
-  "feed:sportsnet:cle-canadiens-notebook-guhles-absence-tests-defensive-depth-demidov-nears-return": "2026-11-27T23:28:01Z",
-  "result:2026020408": "2026-11-27T23:56:06Z",
   "feed:sportsnet:nhl-article-bruins-rule-out-david-pastrnak-with-lower-body-injury": "2026-11-28T00:48:19Z",
   "feed:sportsnet:nhl-article-blackhawks-place-patrick-kane-on-ir-with-lower-body-injury": "2026-11-28T02:08:37Z",
   "feed:nhl:philadelphia-flyers-matvei-michkov-playing-status-update-november-27-2026": "2026-11-28T04:08:56Z",
@@ -415,54 +400,11 @@
   "video:2026-12-26:ot_winner:6410214268112": "2026-12-27T20:31:43Z",
   "video:2026-12-26:russian_goal:6410208363112": "2026-12-27T20:31:43Z",
   "game:2026-12-27:2026020615": "2026-12-27T21:54:01Z",
-  "gl:2026-12-27:1": "2026-12-27T21:54:01Z"
+  "gl:2026-12-27:1": "2026-12-27T21:54:01Z",
+  "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games": "2026-12-28T06:27:30Z",
+  "am:2026-12-27": "2026-12-28T06:27:30Z"
  },
  "messages": {
-  "feed:nhl:brenden-dillion-suspended-four-games-for-actions-in-devils-blue-jackets-game": [
-   718
-  ],
-  "feed:sportsnet:nhl-article-why-maple-leafs-william-nylander-is-getting-a-power-play-demotion": [
-   719
-  ],
-  "feed:prohockeyrumors:2026-11-snapshots-sennecke-chinakhov-flames-xhekaj-html": [
-   720
-  ],
-  "game:2026-11-27:2026020408": [
-   721
-  ],
-  "gl:2026-11-27:0": [
-   722
-  ],
-  "number:2026-11-26": [
-   723
-  ],
-  "news:https://www.sportsnet.ca/nhl/article/ducks-cutter-gauthier-becomes-first-american-to-score-21-goals-in-14-games/": [
-   724
-  ],
-  "gl:2026-11-27:1": [
-   725
-  ],
-  "game:2026-11-27:2026020406": [
-   726
-  ],
-  "gl:2026-11-27:2": [
-   727
-  ],
-  "feed:sportsnet:hl-article-flyers-matvei-michkov-wont-play-vs-canucks-after-violating-team-rules": [
-   728
-  ],
-  "story:malkin-crosby-twenty-years-pittsburgh": [
-   729
-  ],
-  "result:2026020406": [
-   730
-  ],
-  "feed:sportsnet:cle-canadiens-notebook-guhles-absence-tests-defensive-depth-demidov-nears-return": [
-   731
-  ],
-  "result:2026020408": [
-   732
-  ],
   "feed:sportsnet:nhl-article-bruins-rule-out-david-pastrnak-with-lower-body-injury": [
    733
   ],
@@ -1665,9 +1607,15 @@
   ],
   "gl:2026-12-27:1": [
    1133
+  ],
+  "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games": [
+   1134
+  ],
+  "am:2026-12-27": [
+   1135
   ]
  },
- "last_post": "2026-12-27T21:54:34.727410+00:00",
+ "last_post": "2026-12-28T06:27:56.332749+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1719,9 +1667,6 @@
   ]
  ],
  "video_clips": {
-  "6408970054112": "2026-11-27T23:56:06Z",
-  "6408970367112": "2026-11-27T23:56:06Z",
-  "6408969211112": "2026-11-27T23:56:06Z",
   "6408958788112": "2026-11-28T11:30:22Z",
   "6408965599112": "2026-11-28T14:30:50Z",
   "6408991277112": "2026-11-29T01:06:53Z",
