@@ -1,11 +1,13 @@
 {
- "t": "2026-12-28T19:20:01Z",
+ "t": "2026-12-28T21:05:58Z",
  "mode": "batch",
  "ok": [
-  "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
+  "лента: 250 историй, новых 39; NHL.com 72, Sportsnet 67, Daily Faceoff 42, ProHockeyRumors 22, The Hockey News 15, RMNB 14, sports.yahoo.com 3, covers.com 2",
+  "modelweek:2026-12-27",
+  "game:2026-12-28:2026020622"
  ],
  "fail": [
-  "video:2026-12-27:ot_winner:6410233600112: <urlopen error The write operation timed out>"
+  "feed espn: <HTTPError 403: 'Forbidden'>"
  ],
  "plan": [
   {
@@ -36,7 +38,7 @@
   {
    "key": "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
    "due": "28.12 13:30",
-   "done": false
+   "done": true
   },
   {
    "key": "col:Панарин разогнался, Капризов и Кучеров притормозили",
