@@ -1,77 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T07:22:32Z",
-   "status": "site",
-   "picked": [
-    "sportsnet:nhl-article-my-time-will-come-penguins-erik-karlsson-talks-trade-rumours",
-    "sportsnet:nhl-article-wilds-kaliyev-blues-rosen-hit-waivers-as-flames-pachal-clears"
-   ],
-   "skipped": [
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Победный гол уже вынесен в утренний выпуск, число голов продолжает действующий рекорд."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Видео того же эпизода из утренних итогов."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Повтор вышедшей новости об уходе Василевского."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Клип Сюниева уже стоит в плане видео."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Повтор вышедшей новости об уходе Василевского."
-    },
-    {
-     "id": "rmnb:kate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas",
-     "why": "Устаревшее превью сыгранного матча."
-    },
-    {
-     "id": "rmnb:lex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet",
-     "why": "Подарок перед матчем без нового спортивного события."
-    },
-    {
-     "id": "rmnb:hnichenko-washington-capitals-impending-decision-trade-nhl-holiday-roster-freeze",
-     "why": "Обсуждение вариантов, клубного решения пока нет."
-    },
-    {
-     "id": "thehockeynews:ews-latest-news-wild-navigating-toughest-test-of-the-season-with-kaprizov-injury",
-     "why": "Обзор последствий ранее опубликованной травмы."
-    },
-    {
-     "id": "dailyfaceoff:hand-philadelphia-flyers-florida-panthers-bench-social-media-post-worst-teammate",
-     "why": "Уже рассмотренная перепалка без спортивных последствий."
-    },
-    {
-     "id": "thehockeynews:-learn-panthers-marchand-responds-to-flyers-michkov-after-heated-on-ice-exchange",
-     "why": "Реакция на уже рассмотренную перепалку."
-    },
-    {
-     "id": "nhl:nhl-in-focus-sergachev-and-keller-dummy-article-for-morning-biscuit-do-not-use-elsewhere",
-     "why": "Материал о моде, без нового спортивного события."
-    },
-    {
-     "id": "espn:50795666",
-     "why": "Ту же тему взял по исходному интервью в изложении Sportsnet."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-flyers-recall-erik-portillo-reassign-aleksei-kolosov-html",
-     "why": "Подтверждённая перестановка запасных уступила по приоритету двум выбранным сюжетам."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-wild-sign-waive-arthur-kaliyev-html",
-     "why": "Контракт подтверждён клубом, для новости взят Sportsnet с подходящим фото."
-    }
-   ],
-   "note": "Утренний выпуск и подписи полные. В Telegram вышли пять новостей, клипы по расписанию. Проверил ленту за 4 и 18 часов. Два самостоятельных сюжета только для сайта."
-  },
-  {
    "t": "2026-12-16T10:21:05Z",
    "status": "ok",
    "picked": [
@@ -1490,6 +1419,28 @@
     {
      "id": "prohockeyrumors:2026-12-morning-notes-swayman-sorokin-weber-html",
      "why": "устарело после матчей ночи"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-28T15:11:27Z",
+   "status": "ok",
+   "picked": [
+    "nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
+    "nhl:nhl-on-tap-news-and-notes-december-28-2026"
+   ],
+   "skipped": [
+    {
+     "id": "thehockeynews:ller-challenges-maple-leafs-kirill-marchenko-but-do-they-both-shoulder-the-blame",
+     "why": "Хиллер уже уволен, эпизод устарел"
+    },
+    {
+     "id": "sportsnet:ideo-luckiest-guy-in-the-league-podkolzin-on-playing-alongside-mcdavid-draisaitl",
+     "why": "реакция после прошедшего матча"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-kings-place-mikey-anderson-on-injured-reserve-html",
+     "why": "уступает по значимости"
     }
    ]
   }
