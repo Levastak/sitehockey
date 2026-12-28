@@ -1,7 +1,7 @@
 {
  "version": 4.6,
  "xg_used": true,
- "generated": "2026-12-28T06:23Z",
+ "generated": "2026-12-28T15:04Z",
  "league": {
   "goals_pg": 3.126,
   "home_adv": 0.01,
@@ -75,18 +75,18 @@
    "home": "MIN",
    "lam_away": 2.92,
    "lam_home": 3.21,
-   "p_home": 0.579,
-   "p_away": 0.421,
+   "p_home": 0.581,
+   "p_away": 0.419,
    "p_ot": 0.221,
-   "p_home_reg": 0.457,
-   "p_away_reg": 0.322,
-   "exp_total": 6.27,
-   "exp_total_raw": 6.292,
+   "p_home_reg": 0.458,
+   "p_away_reg": 0.321,
+   "exp_total": 6.26,
+   "exp_total_raw": 6.289,
    "tot_level": 0.9958,
-   "line": 6.5,
-   "p_over": 0.46,
-   "p_under": 0.54,
-   "fair_home": 1.73,
+   "line": 6.0,
+   "p_over": 0.517,
+   "p_under": 0.483,
+   "fair_home": 1.72,
    "fair_away": 2.38,
    "b2b_away": false,
    "b2b_home": false,
@@ -106,8 +106,8 @@
     0.505,
     0.513
    ],
-   "shares_adj": 0.129,
-   "p_home_base": 0.6026,
+   "shares_adj": 0.128,
+   "p_home_base": 0.6032,
    "danger_home": [
     0.0994,
     0.1349
@@ -117,34 +117,26 @@
     0.1512
    ],
    "goalie_away": {
-    "name": "Adin Hill (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0026,
     "basis": "team",
-    "talent": 0.8923,
+    "talent": 0.89,
     "team_level": 0.8908,
     "factor": 0.999,
-    "sv": 0.902,
-    "gp": 20,
-    "last": [
-     27,
-     587,
-     0.871
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "goalie_home": {
-    "name": "Filip Gustavsson (подтв.)",
-    "gsax_rate": 0.016,
-    "basis": "starter",
-    "talent": 0.8952,
+    "name": "не объявлен",
+    "gsax_rate": 0.02,
+    "basis": "team",
+    "talent": 0.89,
     "team_level": 0.9014,
-    "factor": 0.996,
-    "sv": 0.838,
-    "gp": 6,
-    "last": [
-     50,
-     1377,
-     0.904
-    ]
+    "factor": 0.995,
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [],
    "inj_home": [],
@@ -160,18 +152,18 @@
     "att": 1.054,
     "dfn": 0.917
    },
-   "mkt_home": 0.573,
-   "mkt_away": 0.427,
-   "edge_home": 0.006,
-   "edge_away": -0.006,
-   "p_home_blend": 0.576,
-   "p_away_blend": 0.424,
+   "mkt_home": 0.578,
+   "mkt_away": 0.423,
+   "edge_home": 0.003,
+   "edge_away": -0.004,
+   "p_home_blend": 0.579,
+   "p_away_blend": 0.421,
    "fatigue_edge": false,
    "value": null,
-   "mkt_over": 0.474,
-   "edge_over": -0.014,
-   "p_over_blend": 0.468,
-   "p_under_blend": 0.532,
+   "mkt_over": 0.519,
+   "edge_over": -0.002,
+   "p_over_blend": 0.518,
+   "p_under_blend": 0.482,
    "value_total": null,
    "soft": [],
    "h2h": [
@@ -186,26 +178,27 @@
    "id": 2026020619,
    "date": "2026-12-28",
    "start": "2026-12-28T19:00:00Z",
-   "p_home_reg_raw": 0.431,
+   "p_home_reg_raw": 0.432,
    "p_ot_home_raw": 0.555,
    "missing": [
-    "goalie_away_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
-    "p_fav": 0.579,
+    "p_fav": 0.581,
     "mkt_fav": "home",
     "vs_market": false,
     "level": "pass",
     "edge_side": "home",
-    "edge": 0.006,
+    "edge": 0.003,
     "fatigue": false,
     "total": {
-     "side": "under",
-     "line": 6.5,
-     "p": 0.54,
-     "mkt_side": "under",
+     "side": "over",
+     "line": 6.0,
+     "p": 0.517,
+     "mkt_side": "over",
      "vs_market": false,
      "value": null
     }
@@ -224,9 +217,9 @@
    "exp_total": 6.35,
    "exp_total_raw": 6.38,
    "tot_level": 0.9958,
-   "line": 6.5,
-   "p_over": 0.474,
-   "p_under": 0.526,
+   "line": 6.0,
+   "p_over": 0.533,
+   "p_under": 0.467,
    "fair_home": 1.9,
    "fair_away": 2.11,
    "b2b_away": false,
@@ -258,30 +251,26 @@
     -0.0686
    ],
    "goalie_away": {
-    "name": "Michal Postava (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": -0.0001,
     "basis": "team",
-    "talent": 0.8985,
+    "talent": 0.89,
     "team_level": 0.8935,
     "factor": 1.0,
-    "sv": 0.938,
-    "gp": 8,
+    "sv": null,
+    "gp": null,
     "last": null
    },
    "goalie_home": {
-    "name": "Colten Ellis (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0131,
     "basis": "team",
-    "talent": 0.8912,
+    "talent": 0.89,
     "team_level": 0.8958,
     "factor": 0.997,
-    "sv": 0.885,
-    "gp": 15,
-    "last": [
-     16,
-     455,
-     0.903
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [],
    "inj_home": [
@@ -314,18 +303,18 @@
     "att": 1.019,
     "dfn": 1.017
    },
-   "mkt_home": 0.558,
-   "mkt_away": 0.442,
-   "edge_home": -0.032,
-   "edge_away": 0.032,
-   "p_home_blend": 0.545,
-   "p_away_blend": 0.455,
+   "mkt_home": 0.554,
+   "mkt_away": 0.446,
+   "edge_home": -0.028,
+   "edge_away": 0.028,
+   "p_home_blend": 0.543,
+   "p_away_blend": 0.457,
    "fatigue_edge": false,
    "value": null,
-   "mkt_over": 0.478,
-   "edge_over": -0.004,
-   "p_over_blend": 0.476,
-   "p_under_blend": 0.524,
+   "mkt_over": 0.528,
+   "edge_over": 0.005,
+   "p_over_blend": 0.53,
+   "p_under_blend": 0.47,
    "value_total": null,
    "soft": [],
    "h2h": [],
@@ -335,32 +324,24 @@
    "p_home_reg_raw": 0.371,
    "p_ot_home_raw": 0.5,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
     "p_fav": 0.526,
     "mkt_fav": "home",
     "vs_market": false,
-    "level": "lean",
+    "level": "pass",
     "edge_side": "away",
-    "edge": 0.032,
+    "edge": 0.028,
     "fatigue": false,
-    "bet": {
-     "kind": "win",
-     "side": "away",
-     "odds": 2.21,
-     "p_model": 0.474,
-     "p_mkt": 0.442,
-     "src": "Pinnacle"
-    },
     "total": {
-     "side": "under",
-     "line": 6.5,
-     "p": 0.526,
-     "mkt_side": "under",
+     "side": "over",
+     "line": 6.0,
+     "p": 0.533,
+     "mkt_side": "over",
      "vs_market": false,
      "value": null
     }
@@ -413,34 +394,26 @@
     0.0383
    ],
    "goalie_away": {
-    "name": "Juuse Saros (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0231,
     "basis": "team",
-    "talent": 0.8988,
+    "talent": 0.89,
     "team_level": 0.8976,
     "factor": 0.994,
-    "sv": 0.91,
-    "gp": 29,
-    "last": [
-     59,
-     1700,
-     0.894
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "goalie_home": {
-    "name": "Jacob Markstrom (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0076,
     "basis": "team",
-    "talent": 0.8934,
+    "talent": 0.89,
     "team_level": 0.8931,
     "factor": 0.998,
-    "sv": 0.902,
-    "gp": 24,
-    "last": [
-     44,
-     1113,
-     0.883
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [],
    "inj_home": [],
@@ -456,12 +429,12 @@
     "att": 1.034,
     "dfn": 0.984
    },
-   "mkt_home": 0.611,
-   "mkt_away": 0.389,
-   "edge_home": -0.025,
-   "edge_away": 0.025,
-   "p_home_blend": 0.601,
-   "p_away_blend": 0.399,
+   "mkt_home": 0.604,
+   "mkt_away": 0.396,
+   "edge_home": -0.018,
+   "edge_away": 0.018,
+   "p_home_blend": 0.597,
+   "p_away_blend": 0.403,
    "fatigue_edge": false,
    "value": null,
    "mkt_over": 0.483,
@@ -477,10 +450,10 @@
    "p_home_reg_raw": 0.41,
    "p_ot_home_raw": 0.535,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
     "p_fav": 0.586,
@@ -488,7 +461,7 @@
     "vs_market": false,
     "level": "pass",
     "edge_side": "away",
-    "edge": 0.025,
+    "edge": 0.018,
     "fatigue": false,
     "total": {
      "side": "under",
@@ -513,9 +486,9 @@
    "exp_total": 6.55,
    "exp_total_raw": 6.576,
    "tot_level": 0.9958,
-   "line": 6.5,
-   "p_over": 0.505,
-   "p_under": 0.495,
+   "line": 6.0,
+   "p_over": 0.567,
+   "p_under": 0.433,
    "fair_home": 1.64,
    "fair_away": 2.56,
    "b2b_away": true,
@@ -547,30 +520,26 @@
     -0.0246
    ],
    "goalie_away": {
-    "name": "Devon Levi (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.016,
     "basis": "team",
-    "talent": 0.8967,
+    "talent": 0.89,
     "team_level": 0.8959,
     "factor": 0.996,
-    "sv": 0.907,
-    "gp": 24,
+    "sv": null,
+    "gp": null,
     "last": null
    },
    "goalie_home": {
-    "name": "Logan Thompson (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0471,
     "basis": "team",
-    "talent": 0.9011,
+    "talent": 0.89,
     "team_level": 0.8975,
     "factor": 0.988,
-    "sv": 0.892,
-    "gp": 28,
-    "last": [
-     58,
-     1587,
-     0.912
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [],
    "inj_home": [
@@ -603,19 +572,19 @@
     "att": 1.076,
     "dfn": 1.024
    },
-   "mkt_home": 0.584,
-   "mkt_away": 0.416,
-   "edge_home": 0.025,
-   "edge_away": -0.025,
-   "p_home_blend": 0.594,
-   "p_away_blend": 0.406,
+   "mkt_home": 0.591,
+   "mkt_away": 0.409,
+   "edge_home": 0.018,
+   "edge_away": -0.018,
+   "p_home_blend": 0.598,
+   "p_away_blend": 0.402,
    "fatigue_edge": true,
    "value": null,
-   "mkt_over": 0.463,
-   "edge_over": 0.042,
-   "p_over_blend": 0.48,
-   "p_under_blend": 0.52,
-   "value_total": null,
+   "mkt_over": 0.517,
+   "edge_over": 0.05,
+   "p_over_blend": 0.537,
+   "p_under_blend": 0.463,
+   "value_total": "over",
    "soft": [],
    "h2h": [
     {
@@ -632,34 +601,26 @@
    "p_home_reg_raw": 0.394,
    "p_ot_home_raw": 0.519,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
     "p_fav": 0.609,
     "mkt_fav": "home",
     "vs_market": false,
-    "level": "bet",
+    "level": "pass",
     "edge_side": "home",
-    "edge": 0.025,
+    "edge": 0.018,
     "fatigue": true,
-    "bet": {
-     "kind": "win",
-     "side": "home",
-     "odds": 1.66,
-     "p_model": 0.609,
-     "p_mkt": 0.584,
-     "src": "betonlineag"
-    },
     "total": {
      "side": "over",
-     "line": 6.5,
-     "p": 0.505,
-     "mkt_side": "under",
-     "vs_market": true,
-     "value": null
+     "line": 6.0,
+     "p": 0.567,
+     "mkt_side": "over",
+     "vs_market": false,
+     "value": "over"
     }
    }
   },
@@ -710,34 +671,26 @@
     0.0422
    ],
    "goalie_away": {
-    "name": "Andrei Vasilevskiy (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0643,
     "basis": "team",
-    "talent": 0.9033,
+    "talent": 0.89,
     "team_level": 0.9013,
     "factor": 0.984,
-    "sv": 0.901,
-    "gp": 27,
-    "last": [
-     58,
-     1483,
-     0.912
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "goalie_home": {
-    "name": "Pyotr Kochetkov (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0332,
     "basis": "team",
-    "talent": 0.8983,
+    "talent": 0.89,
     "team_level": 0.8981,
     "factor": 0.992,
-    "sv": 0.912,
-    "gp": 22,
-    "last": [
-     9,
-     189,
-     0.899
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [],
    "inj_home": [],
@@ -753,18 +706,18 @@
     "att": 1.162,
     "dfn": 0.867
    },
-   "mkt_home": 0.658,
-   "mkt_away": 0.342,
-   "edge_home": 0.065,
-   "edge_away": -0.065,
-   "p_home_blend": 0.684,
-   "p_away_blend": 0.316,
+   "mkt_home": 0.666,
+   "mkt_away": 0.334,
+   "edge_home": 0.057,
+   "edge_away": -0.057,
+   "p_home_blend": 0.689,
+   "p_away_blend": 0.311,
    "fatigue_edge": false,
    "value": "home",
-   "mkt_over": 0.517,
-   "edge_over": 0.015,
-   "p_over_blend": 0.523,
-   "p_under_blend": 0.477,
+   "mkt_over": 0.513,
+   "edge_over": 0.019,
+   "p_over_blend": 0.521,
+   "p_under_blend": 0.479,
    "value_total": null,
    "soft": [],
    "h2h": [
@@ -782,10 +735,10 @@
    "p_home_reg_raw": 0.515,
    "p_ot_home_raw": 0.625,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
     "p_fav": 0.723,
@@ -793,21 +746,21 @@
     "vs_market": false,
     "level": "bet",
     "edge_side": "home",
-    "edge": 0.065,
+    "edge": 0.057,
     "fatigue": false,
     "sure": {
      "side": "home",
      "p": 0.723,
-     "mkt": 0.658,
-     "edge": 0.065,
-     "odds": 1.48
+     "mkt": 0.666,
+     "edge": 0.057,
+     "odds": 1.46
     },
     "bet": {
      "kind": "win",
      "side": "home",
-     "odds": 1.48,
+     "odds": 1.46,
      "p_model": 0.723,
-     "p_mkt": 0.658,
+     "p_mkt": 0.666,
      "src": "Pinnacle"
     },
     "total": {
@@ -867,34 +820,26 @@
     -0.1246
    ],
    "goalie_away": {
-    "name": "Alex Nedeljkovic (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": -0.0313,
     "basis": "team",
-    "talent": 0.8939,
+    "talent": 0.89,
     "team_level": 0.891,
     "factor": 1.008,
-    "sv": 0.886,
-    "gp": 17,
-    "last": [
-     40,
-     1049,
-     0.896
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "goalie_home": {
-    "name": "Stuart Skinner (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0163,
     "basis": "team",
-    "talent": 0.8935,
+    "talent": 0.89,
     "team_level": 0.894,
     "factor": 0.996,
-    "sv": 0.897,
-    "gp": 27,
-    "last": [
-     50,
-     1267,
-     0.888
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "inj_away": [
     {
@@ -936,18 +881,18 @@
     "att": 1.001,
     "dfn": 1.017
    },
-   "mkt_home": 0.567,
-   "mkt_away": 0.433,
-   "edge_home": 0.043,
-   "edge_away": -0.043,
-   "p_home_blend": 0.584,
-   "p_away_blend": 0.416,
+   "mkt_home": 0.561,
+   "mkt_away": 0.439,
+   "edge_home": 0.049,
+   "edge_away": -0.049,
+   "p_home_blend": 0.581,
+   "p_away_blend": 0.419,
    "fatigue_edge": false,
    "value": null,
-   "mkt_over": 0.506,
-   "edge_over": 0.009,
-   "p_over_blend": 0.51,
-   "p_under_blend": 0.49,
+   "mkt_over": 0.504,
+   "edge_over": 0.011,
+   "p_over_blend": 0.508,
+   "p_under_blend": 0.492,
    "value_total": null,
    "soft": [],
    "h2h": [],
@@ -957,11 +902,11 @@
    "p_home_reg_raw": 0.445,
    "p_ot_home_raw": 0.563,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed",
+    "goalie_away",
+    "goalie_home",
     "injuries_unmatched"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "home",
     "p_fav": 0.61,
@@ -969,14 +914,14 @@
     "vs_market": false,
     "level": "lean",
     "edge_side": "home",
-    "edge": 0.043,
+    "edge": 0.049,
     "fatigue": false,
     "bet": {
      "kind": "win",
      "side": "home",
-     "odds": 1.72,
+     "odds": 1.74,
      "p_model": 0.61,
-     "p_mkt": 0.567,
+     "p_mkt": 0.561,
      "src": "Pinnacle"
     },
     "total": {
@@ -1036,22 +981,18 @@
     0.1665
    ],
    "goalie_away": {
-    "name": "Anton Forsberg (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": 0.0192,
     "basis": "team",
-    "talent": 0.9033,
+    "talent": 0.89,
     "team_level": 0.8969,
     "factor": 0.995,
-    "sv": 0.91,
-    "gp": 16,
-    "last": [
-     36,
-     952,
-     0.91
-    ]
+    "sv": null,
+    "gp": null,
+    "last": null
    },
    "goalie_home": {
-    "name": "Leevi Merilainen (не подтв.)",
+    "name": "не объявлен",
     "gsax_rate": -0.0217,
     "basis": "team",
     "talent": 0.89,
@@ -1089,7 +1030,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.092,
+     "ixg_pg": 0.17,
      "toi": 18.9,
      "basis": "toi",
      "d_for": 0.013,
@@ -1108,18 +1049,18 @@
     "att": 0.888,
     "dfn": 1.145
    },
-   "mkt_home": 0.318,
-   "mkt_away": 0.682,
-   "edge_home": -0.091,
-   "edge_away": 0.091,
-   "p_home_blend": 0.282,
-   "p_away_blend": 0.718,
+   "mkt_home": 0.316,
+   "mkt_away": 0.684,
+   "edge_home": -0.089,
+   "edge_away": 0.089,
+   "p_home_blend": 0.281,
+   "p_away_blend": 0.719,
    "fatigue_edge": false,
    "value": "away",
-   "mkt_over": 0.524,
-   "edge_over": 0.029,
-   "p_over_blend": 0.535,
-   "p_under_blend": 0.465,
+   "mkt_over": 0.518,
+   "edge_over": 0.035,
+   "p_over_blend": 0.532,
+   "p_under_blend": 0.468,
    "value_total": null,
    "soft": [],
    "h2h": [
@@ -1137,10 +1078,10 @@
    "p_home_reg_raw": 0.192,
    "p_ot_home_raw": 0.323,
    "missing": [
-    "goalie_away_unconfirmed",
-    "goalie_home_unconfirmed"
+    "goalie_away",
+    "goalie_home"
    ],
-   "incomplete": false,
+   "incomplete": true,
    "verdict": {
     "fav": "away",
     "p_fav": 0.773,
@@ -1148,21 +1089,21 @@
     "vs_market": false,
     "level": "bet",
     "edge_side": "away",
-    "edge": 0.091,
+    "edge": 0.089,
     "fatigue": false,
     "sure": {
      "side": "away",
      "p": 0.773,
-     "mkt": 0.682,
-     "edge": 0.091,
-     "odds": 1.43
+     "mkt": 0.684,
+     "edge": 0.089,
+     "odds": 1.42
     },
     "bet": {
      "kind": "win",
      "side": "away",
-     "odds": 1.43,
+     "odds": 1.42,
      "p_model": 0.773,
-     "p_mkt": 0.682,
+     "p_mkt": 0.684,
      "src": "Pinnacle"
     },
     "total": {
@@ -3052,7 +2993,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.092,
+     "ixg_pg": 0.17,
      "toi": 18.9,
      "basis": "toi",
      "d_for": 0.012,
@@ -6265,7 +6206,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.092,
+     "ixg_pg": 0.17,
      "toi": 18.9,
      "basis": "toi",
      "d_for": 0.013,
@@ -7114,7 +7055,7 @@
     },
     {
      "name": "Elias Pettersson",
-     "ixg_pg": 0.092,
+     "ixg_pg": 0.17,
      "toi": 18.9,
      "basis": "toi",
      "d_for": 0.012,
