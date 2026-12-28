@@ -1,16 +1,16 @@
 {
- "t": "2026-12-28T06:27:30Z",
+ "t": "2026-12-28T15:11:59Z",
  "mode": "batch",
  "ok": [
-  "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
-  "am:2026-12-27"
+  "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
+  "stars:2026-12-27"
  ],
  "fail": [],
  "plan": [
   {
    "key": "am:2026-12-27",
    "due": "28.12 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-27",
@@ -30,6 +30,11 @@
   {
    "key": "number:2026-12-27",
    "due": "28.12 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
+   "due": "28.12 13:30",
    "done": false
   },
   {
@@ -55,11 +60,6 @@
   {
    "key": "gl:2026-12-28:1",
    "due": "28.12 20:00",
-   "done": false
-  },
-  {
-   "key": "vsm:2026-12-28",
-   "due": "28.12 20:30",
    "done": false
   },
   {
@@ -115,11 +115,21 @@
   {
    "key": "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
    "due": "28.12 09:26",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:ducks-petr-mrazek-signs-switzerland-national-league-ehc-biel-bienne-2026-27-news",
    "due": "28.12 10:06",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
+   "due": "28.12 18:11",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",
+   "due": "28.12 18:51",
    "done": false
   }
  ]
