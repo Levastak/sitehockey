@@ -406,7 +406,8 @@
   "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens": "2026-12-28T15:11:59Z",
   "stars:2026-12-27": "2026-12-28T15:11:59Z",
   "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026": "2026-12-28T17:38:56Z",
-  "video:2026-12-27:ot_winner:6410231191112": "2026-12-28T17:38:56Z"
+  "video:2026-12-27:ot_winner:6410231191112": "2026-12-28T17:38:56Z",
+  "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant": "2026-12-28T19:20:01Z"
  },
  "messages": {
   "feed:sportsnet:nhl-article-bruins-rule-out-david-pastrnak-with-lower-body-injury": [
@@ -1629,9 +1630,12 @@
   ],
   "video:2026-12-27:ot_winner:6410231191112": [
    1139
+  ],
+  "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant": [
+   1140
   ]
  },
- "last_post": "2026-12-28T17:40:12.722919+00:00",
+ "last_post": "2026-12-28T19:20:03.583722+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
