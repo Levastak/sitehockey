@@ -1,11 +1,17 @@
 {
- "t": "2026-12-28T15:11:59Z",
+ "t": "2026-12-28T17:38:56Z",
  "mode": "batch",
  "ok": [
-  "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
-  "stars:2026-12-27"
+  "лента: 250 историй, новых 21; Sportsnet 74, NHL.com 70, Daily Faceoff 34, ProHockeyRumors 23, RMNB 15, The Hockey News 12, sports.yahoo.com 3, insidetherink.com 3",
+  "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",
+  "video:2026-12-27:ot_winner:6410231191112"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
+ "warn": [
+  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
+ ],
  "plan": [
   {
    "key": "am:2026-12-27",
@@ -15,7 +21,7 @@
   {
    "key": "stars:2026-12-27",
    "due": "28.12 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2026-12-27",
@@ -125,7 +131,7 @@
   {
    "key": "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
    "due": "28.12 18:11",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",

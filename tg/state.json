@@ -404,7 +404,9 @@
   "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games": "2026-12-28T06:27:30Z",
   "am:2026-12-27": "2026-12-28T06:27:30Z",
   "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens": "2026-12-28T15:11:59Z",
-  "stars:2026-12-27": "2026-12-28T15:11:59Z"
+  "stars:2026-12-27": "2026-12-28T15:11:59Z",
+  "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026": "2026-12-28T17:38:56Z",
+  "video:2026-12-27:ot_winner:6410231191112": "2026-12-28T17:38:56Z"
  },
  "messages": {
   "feed:sportsnet:nhl-article-bruins-rule-out-david-pastrnak-with-lower-body-injury": [
@@ -1621,9 +1623,15 @@
   ],
   "stars:2026-12-27": [
    1137
+  ],
+  "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026": [
+   1138
+  ],
+  "video:2026-12-27:ot_winner:6410231191112": [
+   1139
   ]
  },
- "last_post": "2026-12-28T15:12:44.787436+00:00",
+ "last_post": "2026-12-28T17:40:12.722919+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1773,6 +1781,7 @@
   "6410210674112": "2026-12-27T17:05:06Z",
   "6410211886112": "2026-12-27T17:05:06Z",
   "6410214268112": "2026-12-27T20:31:43Z",
-  "6410208363112": "2026-12-27T20:31:43Z"
+  "6410208363112": "2026-12-27T20:31:43Z",
+  "6410231191112": "2026-12-28T17:38:56Z"
  }
 }
