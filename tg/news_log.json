@@ -1,61 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T04:20:27Z",
-   "status": "ok",
-   "picked": [
-    "sportsnet:nhl-article-lightning-goalie-andrei-vasilevskiy-exits-vs-penguins",
-    "sportsnet:nhl-article-jonathan-huberdeau-leaves-return-to-flames-with-apparent-injury"
-   ],
-   "skipped": [
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Дубликат сообщения об уходе Василевского, выбран Sportsnet."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Эпизод рассматривается в штатном выпуске видео, без дополнительного новостного поста."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Дубликат сообщения об уходе Василевского, выбран Sportsnet."
-    },
-    {
-     "id": "rmnb:kate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas",
-     "why": "Предматчевый материал, матч уже начался."
-    },
-    {
-     "id": "rmnb:lex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet",
-     "why": "Подарок перед матчем без спортивных последствий."
-    },
-    {
-     "id": "rmnb:hnichenko-washington-capitals-impending-decision-trade-nhl-holiday-roster-freeze",
-     "why": "Разбор вариантов клуба, нового решения нет."
-    },
-    {
-     "id": "thehockeynews:ews-latest-news-wild-navigating-toughest-test-of-the-season-with-kaprizov-injury",
-     "why": "Разбор последствий ранее опубликованной травмы."
-    },
-    {
-     "id": "dailyfaceoff:hand-philadelphia-flyers-florida-panthers-bench-social-media-post-worst-teammate",
-     "why": "Реакция на перепалку после матча."
-    },
-    {
-     "id": "thehockeynews:-learn-panthers-marchand-responds-to-flyers-michkov-after-heated-on-ice-exchange",
-     "why": "Реакция на уже рассмотренную перепалку."
-    },
-    {
-     "id": "nhl:nhl-in-focus-sergachev-and-keller-dummy-article-for-morning-biscuit-do-not-use-elsewhere",
-     "why": "Материал о моде, без нового спортивного события."
-    },
-    {
-     "id": "espn:50795053",
-     "why": "Для решающего гола есть отдельный оперативный пост по матчу."
-    }
-   ],
-   "note": "Подтверждённое новое повреждение Юбердо выделено отдельно от уже вышедшего сообщения о возвращении. Серия «Нью-Джерси» завершилась в матче, решающий гол которого уже опубликован в оперативном выпуске."
-  },
-  {
    "t": "2026-12-16T07:22:32Z",
    "status": "site",
    "picked": [
@@ -1518,6 +1463,33 @@
     {
      "id": "sportsnet:nhl-video-nhl-highlights-capitals-6-blue-jackets-4",
      "why": "видео прошедшего матча"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-28T06:26:29Z",
+   "status": "ok",
+   "picked": [
+    "nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
+    "dailyfaceoff:ducks-petr-mrazek-signs-switzerland-national-league-ehc-biel-bienne-2026-27-news",
+    "sportsnet:nhl-article-norway-player-stable-in-hospital-with-serious-neck-injury"
+   ],
+   "skipped": [
+    {
+     "id": "thehockeynews:ller-challenges-maple-leafs-kirill-marchenko-but-do-they-both-shoulder-the-blame",
+     "why": "Марченко вошёл в новость об увольнении Хиллера и подпись канала"
+    },
+    {
+     "id": "sportsnet:ideo-luckiest-guy-in-the-league-podkolzin-on-playing-alongside-mcdavid-draisaitl",
+     "why": "реакция после матча, дубль уже в итогах ночи"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-blue-jackets-dmitri-voronkov-out-7-to-10-days-html",
+     "why": "в утренних новостях сайта"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-morning-notes-swayman-sorokin-weber-html",
+     "why": "устарело после матчей ночи"
     }
    ]
   }
