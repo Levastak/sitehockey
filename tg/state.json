@@ -409,7 +409,8 @@
   "video:2026-12-27:ot_winner:6410231191112": "2026-12-28T17:38:56Z",
   "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant": "2026-12-28T19:20:01Z",
   "modelweek:2026-12-27": "2026-12-28T21:05:58Z",
-  "game:2026-12-28:2026020622": "2026-12-28T21:05:58Z"
+  "game:2026-12-28:2026020622": "2026-12-28T21:05:58Z",
+  "gl:2026-12-28:1": "2026-12-28T23:29:48Z"
  },
  "messages": {
   "feed:sportsnet:nhl-article-bruins-rule-out-david-pastrnak-with-lower-body-injury": [
@@ -1641,9 +1642,12 @@
   ],
   "game:2026-12-28:2026020622": [
    1142
+  ],
+  "gl:2026-12-28:1": [
+   1143
   ]
  },
- "last_post": "2026-12-28T21:06:46.919331+00:00",
+ "last_post": "2026-12-28T23:30:15.716199+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

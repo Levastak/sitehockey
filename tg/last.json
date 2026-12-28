@@ -1,10 +1,9 @@
 {
- "t": "2026-12-28T21:05:58Z",
+ "t": "2026-12-28T23:29:48Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 39; NHL.com 72, Sportsnet 67, Daily Faceoff 42, ProHockeyRumors 22, The Hockey News 15, RMNB 14, sports.yahoo.com 3, covers.com 2",
-  "modelweek:2026-12-27",
-  "game:2026-12-28:2026020622"
+  "лента: 250 историй, новых 20; Sportsnet 69, NHL.com 68, Daily Faceoff 44, ProHockeyRumors 24, The Hockey News 15, RMNB 15, covers.com 2, sports.yahoo.com 2",
+  "gl:2026-12-28:1"
  ],
  "fail": [
   "feed espn: <HTTPError 403: 'Forbidden'>"
@@ -28,7 +27,7 @@
   {
    "key": "modelweek:2026-12-27",
    "due": "28.12 16:30",
-   "done": false
+   "done": true
   },
   {
    "key": "number:2026-12-27",
@@ -53,7 +52,7 @@
   {
    "key": "game:2026-12-28:2026020622",
    "due": "28.12 19:00",
-   "done": false
+   "done": true
   },
   {
    "key": "gl:2026-12-28:0",
