@@ -1,12 +1,10 @@
 {
- "t": "2026-12-29T16:42:59Z",
+ "t": "2026-12-29T18:16:18Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 23; Sportsnet 77, NHL.com 71, Daily Faceoff 42, ProHockeyRumors 22, RMNB 15, The Hockey News 13, reuters.com 1, sports.yahoo.com 1",
-  "number:2026-12-28"
+  "video:2026-12-28:ot_winner:6410266435112"
  ],
  "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>",
   "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
  ],
  "plan": [
@@ -28,7 +26,7 @@
   {
    "key": "number:2026-12-28",
    "due": "29.12 12:00",
-   "done": false
+   "done": true
   },
   {
    "key": "news:https://www.dailyfaceoff.com/news/tampa-bay-lightning-jake-guentzel-charle-edouard-dastous-leave-game-carolina-hurricanes-nhl-injury-news",
