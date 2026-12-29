@@ -1,8 +1,8 @@
 {
- "t": "2026-12-29T15:17:47Z",
+ "t": "2026-12-29T15:42:46Z",
  "mode": "batch",
  "ok": [
-  "stars:2026-12-28"
+  "video:2026-12-28:ot_winner:6410257033112"
  ],
  "fail": [
   "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
@@ -16,7 +16,7 @@
   {
    "key": "stars:2026-12-28",
    "due": "29.12 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2026-12-28",
