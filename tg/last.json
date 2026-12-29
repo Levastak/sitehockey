@@ -1,42 +1,35 @@
 {
- "t": "2026-12-29T01:30:14Z",
+ "t": "2026-12-29T06:27:03Z",
  "mode": "batch",
- "ok": [],
+ "ok": [
+  "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals",
+  "am:2026-12-28"
+ ],
  "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-27",
-   "due": "28.12 09:45",
-   "done": true
-  },
-  {
-   "key": "stars:2026-12-27",
-   "due": "28.12 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-27",
-   "due": "28.12 11:30",
+   "key": "am:2026-12-28",
+   "due": "29.12 09:45",
    "done": false
   },
   {
-   "key": "modelweek:2026-12-27",
-   "due": "28.12 16:30",
-   "done": true
-  },
-  {
-   "key": "number:2026-12-27",
-   "due": "28.12 12:00",
+   "key": "stars:2026-12-28",
+   "due": "29.12 10:45",
    "done": false
   },
   {
-   "key": "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant",
-   "due": "28.12 13:30",
-   "done": true
+   "key": "rus:2026-12-28",
+   "due": "29.12 11:30",
+   "done": false
   },
   {
-   "key": "col:Панарин разогнался, Капризов и Кучеров притормозили",
-   "due": "28.12 15:00",
+   "key": "number:2026-12-28",
+   "due": "29.12 12:00",
+   "done": false
+  },
+  {
+   "key": "col:Семь побед «Сан-Хосе»: что в этой серии настоящее",
+   "due": "29.12 15:00",
    "done": false
   },
   {
@@ -45,38 +38,38 @@
    "done": true
   },
   {
-   "key": "game:2026-12-28:2026020622",
-   "due": "28.12 19:00",
-   "done": true
-  },
-  {
-   "key": "gl:2026-12-28:0",
-   "due": "28.12 19:30",
+   "key": "game:2026-12-29:2026020634",
+   "due": "29.12 19:00",
    "done": false
   },
   {
-   "key": "gl:2026-12-28:1",
-   "due": "28.12 20:00",
-   "done": true
-  },
-  {
-   "key": "vsm:2026-12-28",
-   "due": "28.12 20:30",
+   "key": "gl:2026-12-29:0",
+   "due": "29.12 19:30",
    "done": false
   },
   {
-   "key": "video:2026-12-27:ot_winner:6410231191112",
-   "due": "28.12 11:00",
-   "done": true
-  },
-  {
-   "key": "video:2026-12-27:ot_winner:6410233600112",
-   "due": "28.12 14:30",
+   "key": "gl:2026-12-29:1",
+   "due": "29.12 20:00",
    "done": false
   },
   {
-   "key": "video:2026-12-27:russian_goal:6410226637112",
-   "due": "28.12 17:30",
+   "key": "vsm:2026-12-29",
+   "due": "29.12 20:30",
+   "done": false
+  },
+  {
+   "key": "video:2026-12-28:ot_winner:6410257033112",
+   "due": "29.12 11:00",
+   "done": false
+  },
+  {
+   "key": "video:2026-12-28:ot_winner:6410266435112",
+   "due": "29.12 14:30",
+   "done": false
+  },
+  {
+   "key": "video:2026-12-28:russian_goal:6410262654112",
+   "due": "29.12 17:30",
    "done": false
   },
   {
@@ -133,6 +126,16 @@
    "key": "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",
    "due": "28.12 18:51",
    "done": true
+  },
+  {
+   "key": "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals",
+   "due": "29.12 09:26",
+   "done": false
+  },
+  {
+   "key": "feed:prohockeyrumors:2026-12-jason-robertson-unlikely-to-extend-with-stars-on-january-1st-html",
+   "due": "29.12 09:26",
+   "done": false
   }
  ]
 }

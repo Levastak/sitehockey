@@ -392,7 +392,9 @@
   "news:https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant": "2026-12-28T19:20:01Z",
   "modelweek:2026-12-27": "2026-12-28T21:05:58Z",
   "game:2026-12-28:2026020622": "2026-12-28T21:05:58Z",
-  "gl:2026-12-28:1": "2026-12-28T23:29:48Z"
+  "gl:2026-12-28:1": "2026-12-28T23:29:48Z",
+  "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals": "2026-12-29T06:27:03Z",
+  "am:2026-12-28": "2026-12-29T06:27:03Z"
  },
  "messages": {
   "result:2026020415": [
@@ -1573,9 +1575,15 @@
   ],
   "gl:2026-12-28:1": [
    1143
+  ],
+  "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals": [
+   1144
+  ],
+  "am:2026-12-28": [
+   1145
   ]
  },
- "last_post": "2026-12-28T23:30:15.716199+00:00",
+ "last_post": "2026-12-29T06:27:44.376058+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
