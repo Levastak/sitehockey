@@ -396,7 +396,8 @@
   "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals": "2026-12-29T06:27:03Z",
   "am:2026-12-28": "2026-12-29T06:27:03Z",
   "stars:2026-12-28": "2026-12-29T15:17:47Z",
-  "video:2026-12-28:ot_winner:6410257033112": "2026-12-29T15:42:46Z"
+  "video:2026-12-28:ot_winner:6410257033112": "2026-12-29T15:42:46Z",
+  "number:2026-12-28": "2026-12-29T16:42:59Z"
  },
  "messages": {
   "result:2026020415": [
@@ -1589,9 +1590,12 @@
   ],
   "video:2026-12-28:ot_winner:6410257033112": [
    1147
+  ],
+  "number:2026-12-28": [
+   1148
   ]
  },
- "last_post": "2026-12-29T15:43:16.936426+00:00",
+ "last_post": "2026-12-29T16:43:56.022263+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1613,10 +1617,6 @@
   "fetch_fail:2026-12-18T11:40:17Z": "2026-12-18"
  },
  "num_hist": [
-  [
-   "goalie_hd",
-   "CHI"
-  ],
   [
    "team_distance",
    "STL,WPG"
@@ -1640,6 +1640,10 @@
   [
    "team_distance",
    "MTL,CBJ"
+  ],
+  [
+   "pressure_no_goals",
+   "DET"
   ]
  ],
  "video_clips": {

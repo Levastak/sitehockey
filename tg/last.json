@@ -1,10 +1,12 @@
 {
- "t": "2026-12-29T15:42:46Z",
+ "t": "2026-12-29T16:42:59Z",
  "mode": "batch",
  "ok": [
-  "video:2026-12-28:ot_winner:6410257033112"
+  "лента: 250 историй, новых 23; Sportsnet 77, NHL.com 71, Daily Faceoff 42, ProHockeyRumors 22, RMNB 15, The Hockey News 13, reuters.com 1, sports.yahoo.com 1",
+  "number:2026-12-28"
  ],
  "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>",
   "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
  ],
  "plan": [
@@ -66,7 +68,7 @@
   {
    "key": "video:2026-12-28:ot_winner:6410257033112",
    "due": "29.12 11:00",
-   "done": false
+   "done": true
   },
   {
    "key": "video:2026-12-28:ot_winner:6410266435112",
