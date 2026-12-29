@@ -1,72 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T10:21:05Z",
-   "status": "ok",
-   "picked": [
-    "rmnb:2-16-washington-capitals-franchise-record-five-consecutive-wins-single-road-trip"
-   ],
-   "skipped": [
-    {
-     "id": "sportsnet:nhl-video-maple-leafs-stolarz-says-bobrovsky-has-made-him-a-better-goalie",
-     "why": "Рассказ Столарза о партнёре без нового решения по вратарям."
-    },
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Гол Овечкина уже в утренних итогах. Новый сюжет — рекорд всей выездной серии."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Отдельное видео того же гола."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Уже опубликовано сообщение об уходе Василевского."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Клип Сюниева уже вышел."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Повтор сообщения об уходе Василевского."
-    },
-    {
-     "id": "rmnb:kate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas",
-     "why": "Превью уже сыгранного матча."
-    },
-    {
-     "id": "rmnb:lex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet",
-     "why": "Подарки перед игрой без нового спортивного события."
-    },
-    {
-     "id": "rmnb:hnichenko-washington-capitals-impending-decision-trade-nhl-holiday-roster-freeze",
-     "why": "Обсуждение вариантов, клубного решения нет."
-    },
-    {
-     "id": "thehockeynews:ews-latest-news-wild-navigating-toughest-test-of-the-season-with-kaprizov-injury",
-     "why": "Разбор последствий ранее опубликованной травмы."
-    },
-    {
-     "id": "dailyfaceoff:hand-philadelphia-flyers-florida-panthers-bench-social-media-post-worst-teammate",
-     "why": "Уже рассмотренная перепалка без спортивных последствий."
-    },
-    {
-     "id": "thehockeynews:-learn-panthers-marchand-responds-to-flyers-michkov-after-heated-on-ice-exchange",
-     "why": "Реакция на уже рассмотренную перепалку."
-    },
-    {
-     "id": "dailyfaceoff:-goal-earliest-period-nhl-history-record-pittsburgh-penguins-tampa-bay-lightning",
-     "why": "Курьёзный гол в пустые ворота, матч уже в итогах."
-    },
-    {
-     "id": "rmnb:e-hutson-extends-point-streak-10-games-leads-nhl-defensemen-goals-capitals-stars",
-     "why": "Из двух сюжетов по «Вашингтону» выбран клубный рекорд за всю поездку."
-    }
-   ],
-   "note": "Клуб подтвердил первый случай пяти побед за одну поездку. Архив подтверждает результаты всех шести матчей. Новость поставлена после колонки, с учётом новостного поста на 13:30 МСК и видеопоста на 14:30 МСК."
-  },
-  {
    "t": "2026-12-16T13:23:49Z",
    "status": "ok",
    "picked": [],
@@ -1440,6 +1374,36 @@
     },
     {
      "id": "prohockeyrumors:2026-12-kings-place-mikey-anderson-on-injured-reserve-html",
+     "why": "уступает по значимости"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-29T15:17:17Z",
+   "status": "ok",
+   "picked": [
+    "dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future",
+    "nhl:gerard-gallant-aiming-to-turn-around-toronto-maple-leafs"
+   ],
+   "skipped": [
+    {
+     "id": "prohockeyrumors:2026-12-alex-ovechkin-reaches-1700-points-html",
+     "why": "1700-е очко уже в утренних новостях сайта"
+    },
+    {
+     "id": "rmnb:2026-12-28-alex-ovechkin-edmonton-oilers-handshake-line",
+     "why": "реакция после прошедшего матча"
+    },
+    {
+     "id": "rmnb:2026-12-29-tom-wilson-connor-mcdavid-big-hit-roughing-penalty",
+     "why": "эпизод прошедшего матча"
+    },
+    {
+     "id": "nhl:nhl-status-report-news-and-notes-december-28-2026",
+     "why": "о Пеше стало известно ещё в воскресенье"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-wild-place-zach-bogosian-on-ir-html",
      "why": "уступает по значимости"
     }
    ]
