@@ -1,16 +1,17 @@
 {
- "t": "2026-12-29T06:27:03Z",
+ "t": "2026-12-29T15:17:47Z",
  "mode": "batch",
  "ok": [
-  "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals",
-  "am:2026-12-28"
+  "stars:2026-12-28"
  ],
- "fail": [],
+ "fail": [
+  "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
+ ],
  "plan": [
   {
    "key": "am:2026-12-28",
    "due": "29.12 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-28",
@@ -25,6 +26,11 @@
   {
    "key": "number:2026-12-28",
    "due": "29.12 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://www.dailyfaceoff.com/news/tampa-bay-lightning-jake-guentzel-charle-edouard-dastous-leave-game-carolina-hurricanes-nhl-injury-news",
+   "due": "29.12 13:30",
    "done": false
   },
   {
@@ -73,21 +79,6 @@
    "done": false
   },
   {
-   "key": "feed:prohockeyrumors:2026-12-stars-have-reached-out-to-start-extension-talks-for-jason-robertson-html",
-   "due": "26.12 09:23",
-   "done": true
-  },
-  {
-   "key": "feed:thehockeynews:hael-trade-rumors-raise-bigger-questions-about-the-st-louis-blues-long-term-plan",
-   "due": "26.12 10:03",
-   "done": true
-  },
-  {
-   "key": "feed:dailyfaceoff:vakia-lukas-tomka-suspended-five-world-junior-games-following-pre-tournament-hit",
-   "due": "26.12 10:43",
-   "done": false
-  },
-  {
    "key": "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land",
    "due": "27.12 09:27",
    "done": false
@@ -130,11 +121,21 @@
   {
    "key": "feed:rmnb:26-12-28-alex-ovechkin-dynamo-moscow-trustee-khl-return-two-three-games-capitals",
    "due": "29.12 09:26",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:prohockeyrumors:2026-12-jason-robertson-unlikely-to-extend-with-stars-on-january-1st-html",
    "due": "29.12 09:26",
+   "done": false
+  },
+  {
+   "key": "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future",
+   "due": "29.12 18:17",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:gerard-gallant-aiming-to-turn-around-toronto-maple-leafs",
+   "due": "29.12 18:57",
    "done": false
   }
  ]
