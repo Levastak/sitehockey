@@ -29,7 +29,7 @@ async function poll(force){if(!D||!LIVE_OK)return;if(document.hidden&&!force)ret
     if(!old||JSON.stringify({...old,flash:0})!==JSON.stringify({...L,flash:0}))changed=true;
     LIVE[L.key]=L}
   /* подробности для раскрытых идущих матчей */
-  for(const k in LIVE){const L=LIVE[k];if(L.state==="pre"||!OPEN.has(k))continue;if(LSUMT[L.id]&&Date.now()-LSUMT[L.id]<20000&&!force)continue;
+  for(const k in LIVE){const L=LIVE[k];if(L.state==="pre"||!OPEN.has(k)&&!(L.state==="in"&&VIEW==="home"&&D.motd&&k===`${D.motd.away}-${D.motd.home}`))continue;if(LSUMT[L.id]&&Date.now()-LSUMT[L.id]<20000&&!force)continue;
     try{const r=await fetch(`${ESPN}summary?event=${L.id}`,{cache:"no-store"});if(r.ok){LSUM[L.id]=parseSummary(await r.json(),L);LSUMT[L.id]=Date.now();changed=true}}catch(e){}}
   if(changed&&["home","games","picks"].includes(VIEW)&&$("#sheet").hidden)rerenderKeep();
   else if(changed)renderChrome();
