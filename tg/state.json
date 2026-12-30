@@ -393,7 +393,8 @@
   "video:2026-12-29:russian_goal:6410295158112": "2026-12-30T17:57:53Z",
   "video:2026-12-29:russian_goal:6410292314112": "2026-12-30T20:25:39Z",
   "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic": "2026-12-30T20:25:39Z",
-  "gl:2026-12-30:0": "2026-12-30T21:57:37Z"
+  "gl:2026-12-30:0": "2026-12-30T21:57:37Z",
+  "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning": "2026-12-30T22:19:54Z"
  },
  "messages": {
   "am:2026-11-29": [
@@ -1577,9 +1578,12 @@
   ],
   "gl:2026-12-30:0": [
    1163
+  ],
+  "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning": [
+   1164
   ]
  },
- "last_post": "2026-12-30T21:57:57.050364+00:00",
+ "last_post": "2026-12-30T22:19:55.453918+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1727,5 +1731,8 @@
   "6410300876112": "2026-12-30T16:25:18Z",
   "6410295158112": "2026-12-30T17:57:53Z",
   "6410292314112": "2026-12-30T20:25:39Z"
- }
+ },
+ "urgent_news": [
+  "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
+ ]
 }

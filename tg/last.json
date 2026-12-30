@@ -1,8 +1,8 @@
 {
- "t": "2026-12-30T21:57:37Z",
+ "t": "2026-12-30T22:19:54Z",
  "mode": "batch",
  "ok": [
-  "gl:2026-12-30:0"
+  "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
  ],
  "fail": [],
  "plan": [
@@ -49,7 +49,7 @@
   {
    "key": "gl:2026-12-30:0",
    "due": "30.12 19:30",
-   "done": false
+   "done": true
   },
   {
    "key": "vsm:2026-12-30",
@@ -140,6 +140,11 @@
    "key": "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
    "due": "30.12 18:11",
    "done": true
+  },
+  {
+   "key": "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning",
+   "due": "31.12 01:19",
+   "done": false
   }
  ]
 }
