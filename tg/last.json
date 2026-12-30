@@ -1,11 +1,14 @@
 {
- "t": "2026-12-30T14:58:35Z",
+ "t": "2026-12-30T16:25:18Z",
  "mode": "batch",
  "ok": [
-  "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
-  "stars:2026-12-29"
+  "лента: 250 историй, новых 14; NHL.com 77, Sportsnet 75, Daily Faceoff 42, ProHockeyRumors 28, RMNB 14, The Hockey News 12, nhl.com 1, thehockeynews.com 1",
+  "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record",
+  "video:2026-12-29:late_equalizer:6410300876112"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-29",
@@ -15,7 +18,7 @@
   {
    "key": "stars:2026-12-29",
    "due": "30.12 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2026-12-29",
@@ -70,16 +73,6 @@
   {
    "key": "video:2026-12-29:russian_goal:6410292314112",
    "due": "30.12 17:30",
-   "done": false
-  },
-  {
-   "key": "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land",
-   "due": "27.12 09:27",
-   "done": false
-  },
-  {
-   "key": "feed:sportsnet:nhl-article-sabres-josh-norris-exits-late-vs-devils-with-apparent-injury",
-   "due": "27.12 10:07",
    "done": false
   },
   {
@@ -140,11 +133,16 @@
   {
    "key": "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
    "due": "30.12 10:06",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record",
    "due": "30.12 10:46",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
+   "due": "30.12 18:11",
    "done": false
   }
  ]
