@@ -388,7 +388,9 @@
   "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft": "2026-12-30T14:58:35Z",
   "stars:2026-12-29": "2026-12-30T14:58:35Z",
   "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record": "2026-12-30T16:25:18Z",
-  "video:2026-12-29:late_equalizer:6410300876112": "2026-12-30T16:25:18Z"
+  "video:2026-12-29:late_equalizer:6410300876112": "2026-12-30T16:25:18Z",
+  "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/": "2026-12-30T17:57:53Z",
+  "video:2026-12-29:russian_goal:6410295158112": "2026-12-30T17:57:53Z"
  },
  "messages": {
   "am:2026-11-29": [
@@ -1557,9 +1559,15 @@
   ],
   "video:2026-12-29:late_equalizer:6410300876112": [
    1158
+  ],
+  "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/": [
+   1159
+  ],
+  "video:2026-12-29:russian_goal:6410295158112": [
+   1160
   ]
  },
- "last_post": "2026-12-30T16:26:06.624262+00:00",
+ "last_post": "2026-12-30T17:58:29.685537+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1704,6 +1712,7 @@
   "6410257033112": "2026-12-29T15:42:46Z",
   "6410266435112": "2026-12-29T18:16:18Z",
   "6410262654112": "2026-12-29T20:56:31Z",
-  "6410300876112": "2026-12-30T16:25:18Z"
+  "6410300876112": "2026-12-30T16:25:18Z",
+  "6410295158112": "2026-12-30T17:57:53Z"
  }
 }
