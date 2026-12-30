@@ -390,7 +390,9 @@
   "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record": "2026-12-30T16:25:18Z",
   "video:2026-12-29:late_equalizer:6410300876112": "2026-12-30T16:25:18Z",
   "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/": "2026-12-30T17:57:53Z",
-  "video:2026-12-29:russian_goal:6410295158112": "2026-12-30T17:57:53Z"
+  "video:2026-12-29:russian_goal:6410295158112": "2026-12-30T17:57:53Z",
+  "video:2026-12-29:russian_goal:6410292314112": "2026-12-30T20:25:39Z",
+  "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic": "2026-12-30T20:25:39Z"
  },
  "messages": {
   "am:2026-11-29": [
@@ -1565,9 +1567,15 @@
   ],
   "video:2026-12-29:russian_goal:6410295158112": [
    1160
+  ],
+  "video:2026-12-29:russian_goal:6410292314112": [
+   1161
+  ],
+  "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic": [
+   1162
   ]
  },
- "last_post": "2026-12-30T17:58:29.685537+00:00",
+ "last_post": "2026-12-30T20:26:41.536829+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1713,6 +1721,7 @@
   "6410266435112": "2026-12-29T18:16:18Z",
   "6410262654112": "2026-12-29T20:56:31Z",
   "6410300876112": "2026-12-30T16:25:18Z",
-  "6410295158112": "2026-12-30T17:57:53Z"
+  "6410295158112": "2026-12-30T17:57:53Z",
+  "6410292314112": "2026-12-30T20:25:39Z"
  }
 }

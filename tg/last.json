@@ -1,11 +1,14 @@
 {
- "t": "2026-12-30T17:57:53Z",
+ "t": "2026-12-30T20:25:39Z",
  "mode": "batch",
  "ok": [
-  "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/",
-  "video:2026-12-29:russian_goal:6410295158112"
+  "лента: 250 историй, новых 35; NHL.com 80, Sportsnet 71, Daily Faceoff 42, ProHockeyRumors 26, The Hockey News 15, RMNB 12, nhl.com 2, espn.com 1",
+  "video:2026-12-29:russian_goal:6410292314112",
+  "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-29",
@@ -30,7 +33,7 @@
   {
    "key": "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/",
    "due": "30.12 13:30",
-   "done": false
+   "done": true
   },
   {
    "key": "col:«Каролина» живёт в чужой зоне. Это не только красивая цифра",
@@ -65,7 +68,7 @@
   {
    "key": "video:2026-12-29:russian_goal:6410295158112",
    "due": "30.12 14:30",
-   "done": false
+   "done": true
   },
   {
    "key": "video:2026-12-29:russian_goal:6410292314112",
