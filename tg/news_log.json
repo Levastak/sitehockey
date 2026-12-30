@@ -1,65 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T16:23:14Z",
-   "status": "ok",
-   "picked": [
-    "prohockeyrumors:2026-12-flames-jonathan-huberdeau-good-to-go-after-upper-body-injury-html",
-    "nhl:bowen-byram-likely-to-return-for-chicago-blackhawks-in-nhl-global-series-opener"
-   ],
-   "skipped": [
-    {
-     "id": "sportsnet:nhl-video-maple-leafs-stolarz-says-bobrovsky-has-made-him-a-better-goalie",
-     "why": "Рассказ о партнёре без нового решения по вратарям."
-    },
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Гол уже в утренних итогах, клубный рекорд поездки уже вышел."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Видео того же эпизода из утренних итогов."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Первое сообщение уже вышло. Свежий комментарий Купера добавлен в новый материал о составах."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Клип Сюниева уже опубликован."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Первое сообщение уже вышло."
-    },
-    {
-     "id": "rmnb:kate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas",
-     "why": "Превью уже сыгранного матча."
-    },
-    {
-     "id": "rmnb:lex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet",
-     "why": "Подарки перед игрой без нового спортивного события."
-    },
-    {
-     "id": "nhl:boston-bruins-find-way-to-win-against-florida-panthers-with-key-players-injured",
-     "why": "Камбэк и гол Петерки уже показаны в итогах и нарезке."
-    },
-    {
-     "id": "nhl:nhl-all-star-game-2027-united-states-projected-roster-december-14-2026-x5565",
-     "why": "Редакторский прогноз составов, официального объявления нет."
-    },
-    {
-     "id": "espn:50792102",
-     "why": "Портрет Стенберга без нового события."
-    },
-    {
-     "id": "dailyfaceoff:-goal-earliest-period-nhl-history-record-pittsburgh-penguins-tampa-bay-lightning",
-     "why": "Курьёзный гол в пустые ворота, матч уже в итогах."
-    }
-   ],
-   "note": "Новое уточнение по Юбердо и Василевскому объединено перед очной встречей. Подтверждение ожиданий по Байраму — на сайт. Клип Петерки уже в оперативной нарезке, клипы Сюниева и Колмана вышли."
-  },
-  {
    "t": "2026-12-16T19:24:04Z",
    "status": "ok",
    "picked": [
@@ -1372,6 +1313,35 @@
     {
      "id": "thehockeynews:ndup-where-could-nikita-kucherov-land-will-the-blue-jackets-shop-dmitri-voronkov",
      "why": "повтор слухов о Кучерове"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T15:11:40Z",
+   "status": "ok",
+   "picked": [
+    "nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic"
+   ],
+   "skipped": [
+    {
+     "id": "nhl:murashov-gets-standing-ovation-after-impressive-sequence",
+     "why": "эпизод прошедшего матча"
+    },
+    {
+     "id": "sportsnet:video-blues-hofer-makes-insane-desperation-save-toropchenko-scores-the-other-way",
+     "why": "видео прошедшего матча"
+    },
+    {
+     "id": "dailyfaceoff:on-silaev-head-injury-help-off-ice-jack-mcbain-johnathan-kovacevic-hockey-fights",
+     "why": "уже в новостях сайта, нового нет"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-jeremy-swayman-returns-to-bruins-practice-following-cardiac-scare-html",
+     "why": "уже в новостях сайта"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-red-wings-recall-dylan-james-place-viktor-arvidsson-on-ir-html",
+     "why": "вчерашний состав клуба из нижней части таблицы"
     }
    ]
   }
