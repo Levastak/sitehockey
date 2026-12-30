@@ -458,10 +458,10 @@ function noGames(){const nx=(D.week||[]).filter(g=>state(g.start)==="pre").sort(
 /* ===================== главная ===================== */
 /* афиша матча дня: цвета двух клубов сходятся к счёту */
 function motdOf(){const mo=D.motd,m=mo&&(D.upcoming||[]).find(x=>x.away===mo.away&&x.home===mo.home);return !m||state(m.start)==="done"&&!(liveOf(m)&&liveOf(m).state==="in")?null:m}
-function posterSec(){const m=motdOf();if(!m)return"";const mo=D.motd,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in";const ph=pB(p,"home");const [cA,cH]=tpair(m.away,m.home),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;
-  const nm=(t,cls)=>`<button class="po-t ${cls}" data-team="${t}">${badge(t,92)}<span><b>${EN[t]}</b><small>${rec(t)}<span>, ${place(t)}-е место</span></small></span></button>`;
+function posterSec(){const m=motdOf();if(!m)return"";const mo=D.motd,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in";const ph=pB(p,"home");const dk=isDark(),[cH,cA]=dk?tpair(m.away,m.home).reverse():icePair(m.home,m.away),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;
+  const nm=(t,cls)=>`<button class="po-t ${cls}" data-team="${t}">${dk?badge(t,92):logo(t,92)}<span><b>${EN[t]}</b><small>${rec(t)}<span>, ${place(t)}-е место</span></small></span></button>`;
   const ln=(l,x)=>{const H=x>=.5,[a,b]=pp2(x);return `<div class="po-l"><small>${l}</small><b class="${H?"on":""}">${a}</b><span class="wl" role="img" aria-label="${esc(EN[m.home])} ${a}, ${esc(EN[m.away])} ${b}" style="--p:${x*100}%;--c:${H?cH:cA}"><i class="${H?"f":""}"></i><i class="${H?"":"f"}"></i></span><b class="${H?"":"on"}">${b}</b></div>`};
-  return `<section class="po${go?" lv":""}" style="--h:${tdeep(m.home)};--a:${tdeep(m.away)}" aria-label="Матч дня">
+  return `<section class="po${go?" lv":""}" style="--h:${dk?tdeep(m.home):cH};--a:${dk?tdeep(m.away):cA}" aria-label="Матч дня">
    <div class="po-h"><h2>Матч дня</h2>${sure?'<span class="chp b">уверенный фаворит</span>':vs&&(vs.win||vs.tot)?`<span class="chp">против рынка${vs.win?"":" по голам"}</span>`:""}<button class="lnk" data-go="games" data-open="${m.away}-${m.home}">Разбор матча</button></div>
    <div class="po-v">${nm(m.home,"h")}<div class="po-c">${lv?`<b>${L.hs}<i>:</i>${L.as}</b><small class="${go?"live":""}">${go?esc(liveClock(L)):`Финал${L.end?", "+endLong(L.end):""}`}</small>`:`<b class="tm">${kt(m.start)}</b><small>${esc(rel(m.start)||"скоро начнётся")}</small>`}</div>${nm(m.away,"a")}</div>
    <div class="po-f">${ph!=null?`<div>${ln("Модель",ph)}${p.mkt_home!=null?ln("Рынок",p.mkt_home):""}</div>`:""}<div class="mp">${pickLines(m)}</div></div>
