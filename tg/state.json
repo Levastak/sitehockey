@@ -384,7 +384,9 @@
   "game:2026-12-29:2026020634": "2026-12-29T22:07:32Z",
   "gl:2026-12-29:0": "2026-12-29T23:07:36Z",
   "feed:nhl:ivan-demidov-injury-status-update-december-29-2026": "2026-12-30T06:27:30Z",
-  "am:2026-12-29": "2026-12-30T06:27:30Z"
+  "am:2026-12-29": "2026-12-30T06:27:30Z",
+  "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft": "2026-12-30T14:58:35Z",
+  "stars:2026-12-29": "2026-12-30T14:58:35Z"
  },
  "messages": {
   "am:2026-11-29": [
@@ -1541,9 +1543,15 @@
   ],
   "am:2026-12-29": [
    1154
+  ],
+  "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft": [
+   1155
+  ],
+  "stars:2026-12-29": [
+   1156
   ]
  },
- "last_post": "2026-12-30T06:27:55.991703+00:00",
+ "last_post": "2026-12-30T14:59:04.928708+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

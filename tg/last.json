@@ -1,16 +1,16 @@
 {
- "t": "2026-12-30T06:27:30Z",
+ "t": "2026-12-30T14:58:35Z",
  "mode": "batch",
  "ok": [
-  "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
-  "am:2026-12-29"
+  "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
+  "stars:2026-12-29"
  ],
  "fail": [],
  "plan": [
   {
    "key": "am:2026-12-29",
    "due": "30.12 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-29",
@@ -25,6 +25,11 @@
   {
    "key": "number:2026-12-29",
    "due": "30.12 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/",
+   "due": "30.12 13:30",
    "done": false
   },
   {
@@ -130,7 +135,7 @@
   {
    "key": "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
    "due": "30.12 09:26",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
