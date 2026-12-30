@@ -251,13 +251,3 @@ const clampP=v=>Math.max(4,Math.min(96,v*100));
 /* линия шансов: закрашена сторона фаворита, длина равна его проценту */
 function iceBar(h,a,ph,mk){if(ph==null)return"";const [cH,cA]=isDark()?tpair(h,a):icePair(h,a),H=ph>=.5,[x,y]=pp2(ph);
   return `<span class="wl" style="--p:${(ph*100).toFixed(1)}%;--c:${H?cH:cA}" role="img" aria-label="${EN[h]} ${x}, ${EN[a]} ${y}"><i class="${H?"f":""}"></i><i class="${H?"":"f"}"></i></span>`}
-const RINK_LINES=(()=>{const c=(x,y,r,k="r")=>`<circle class="${k}" cx="${x}" cy="${y}" r="${r}"/>`,dot=(x,y)=>`<circle class="rf" cx="${x}" cy="${y}" r="1"/>`;
-  const hash=(x,y)=>[[-6,-2.6,-2,-2.6],[-6,2.6,-2,2.6],[2,-2.6,6,-2.6],[2,2.6,6,2.6]].map(([a,b,d,e])=>`M${x+a} ${y+b*.6}H${x+d}`).join("")+[[-1.2,-15],[1.2,-15],[-1.2,15],[1.2,15]].map(([dx,dy])=>`M${x+dx*1.6} ${y+dy}v${dy>0?2:-2}`).join("");
-  return `<path class="r" d="M11 5.4V79.6M189 5.4V79.6"/><path class="b" d="M75 0V85M125 0V85"/><path class="rc" d="M100 0V85"/><path class="rd" d="M100 0V85"/>
-  <circle class="bl" cx="100" cy="42.5" r="15"/><circle class="bf" cx="100" cy="42.5" r=".8"/><path class="r" d="M90 85a10 10 0 0 1 20 0"/>
-  ${[31,169].map(x=>[20.5,64.5].map(y=>c(x,y,15)+dot(x,y)+`<path class="r t" d="${hash(x,y)}"/>`).join("")).join("")}
-  ${[80,120].map(x=>[20.5,64.5].map(y=>dot(x,y)).join("")).join("")}
-  <path class="cr" d="M11 38.5h4.5a6 6 0 0 1 0 8H11zM189 38.5h-4.5a6 6 0 0 0 0 8h4.5z"/><path class="r t" d="M11 31.5L0 28.5M11 53.5L0 56.5M189 31.5L200 28.5M189 53.5L200 56.5"/><path class="net" d="M11 39.5H8.4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H11zM189 39.5h2.6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H189z"/>`})();
-/* следы коньков: постоянный узор, чтобы лёд не мигал при перерисовке */
-const RINK_CUTS=(()=>{let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;let d="";for(let i=0;i<64;i++){const x=R()*200,y=R()*85,l=14+R()*46,a=(R()-.5)*1.5+(R()>.5?Math.PI:0),b=(R()-.5)*22;d+=`M${x.toFixed(1)} ${y.toFixed(1)}q${(Math.cos(a)*l/2-Math.sin(a)*b).toFixed(1)} ${(Math.sin(a)*l/2+Math.cos(a)*b).toFixed(1)} ${(Math.cos(a)*l).toFixed(1)} ${(Math.sin(a)*l).toFixed(1)}`}return d})();
-function rinkSvg(ph){const x=clampP(ph)*2;return `<svg class="rink-s" viewBox="0 0 200 85" aria-hidden="true"><defs><clipPath id="rk"><rect width="200" height="85" rx="28"/></clipPath></defs><g clip-path="url(#rk)"><rect class="sheet-i" width="200" height="85"/><rect class="th" width="${x}" height="85"/><rect class="ta" x="${x}" width="${200-x}" height="85"/><path class="cuts" d="${RINK_CUTS}"/>${RINK_LINES}<g class="glow"><ellipse cx="52" cy="20" rx="34" ry="5"/><ellipse cx="150" cy="16" rx="30" ry="4"/><ellipse cx="104" cy="60" rx="42" ry="6"/></g></g><rect class="brd" x=".4" y=".4" width="199.2" height="84.2" rx="27.6"/></svg>`}
