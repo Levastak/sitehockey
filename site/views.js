@@ -390,18 +390,20 @@ function picksOf(m){const p=modelOf(m),L=liveOf(m),side=m.pick_side||(p?fcOf(p,m
   if(side){const ph=pB(p,side);o.push({t:RU[sideTeam(m,side)],p:ph,s:winNow(side,L)})}
   if(tp){const q=p&&p.p_over!=null?(tp.side==="over"?p.p_over:1-p.p_over):null;o.push({t:`${tp.side==="over"?"Больше":"Меньше"} ${dc(tp.line)}`,p:q,s:totNow(tp,L)})}
   return o}
-function pickLines(m){return picksOf(m).map(x=>`<span class="ml">${x.s?MK[x.s.r]||MK.wait:MK.wait}<b>${x.t}</b><em class="${x.s?(x.s.r==="hit"?"pos":x.s.r==="miss"?"neg":""):""}">${x.s?x.s.t:x.p==null?"":x.p<.505?"почти 50 на 50":"шанс "+pct(x.p)}</em></span>`).join("")}
+function pickLines(m,short){const l=picksOf(m);return(short&&l.length>1?l.slice(1):l).map(x=>`<span class="ml">${x.s?MK[x.s.r]||MK.wait:MK.wait}<b>${x.t}</b><em class="${x.s?(x.s.r==="hit"?"pos":x.s.r==="miss"?"neg":""):""}">${x.s?x.s.t:x.p==null?"":x.p<.505?"почти 50 на 50":"шанс "+pct(x.p)}</em></span>`).join("")}
 function liveClock(L){return /пер/.test(L.ps||"")?`${L.ps.split(" ")[0]} период${L.clock==="перерыв"?", перерыв":L.clock?", "+L.clock:""}`:`${L.ps||L.per}${L.clock?", "+L.clock:""}`}
-function mCard(m,i){const key=`${m.away}-${m.home}`,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in",ph=pB(p,"home"),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;const st=state(m.start);
+function mCard(m,i,fit=""){const key=`${m.away}-${m.home}`,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in",ph=pB(p,"home"),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;const st=state(m.start);
   const val=t=>lv?(t===m.home?L.hs:L.as):ph==null?"":pp2(ph)[t===m.home?0:1],hi=t=>lv?(t===m.home?L.hs>=L.as:L.as>=L.hs):ph==null||(t===m.home)===(ph>=.5);
-  const row=t=>`<span class="mr${hi(t)?" on":""}">${logo(t,36)}<b>${EN[t]}</b><i>${val(t)}</i></span>`;
+  const row=t=>`<span class="mr${hi(t)?" on":""}">${logo(t,28)}<b>${EN[t]}</b><i>${val(t)}</i></span>`;
   const tm=go?`<b class="live">${esc(liveClock(L))}</b>`:lv?`<b>Финал${L.end?", "+endLong(L.end):""}</b>`:`<b>${kt(m.start)}</b>${st!=="pre"?"<small>идёт</small>":rel(m.start)?`<small>${rel(m.start)}</small>`:""}`;
-  return `<button class="mc${go?" lv":""}${i>5&&!go?" xt":""}${L&&L.flash?" flash":""}" style="--fc:${L&&L.flash?tcol(L.flash):"transparent"}" data-go="games" data-open="${key}"><span class="mh">${tm}${sure?'<span class="chp b">уверенный фаворит</span>':vs&&(vs.win||vs.tot)?`<span class="chp">против рынка${vs.win?"":" по голам"}</span>`:""}</span>
-   ${row(m.home)}${row(m.away)}<span class="mp">${pickLines(m)}</span></button>`}
-function todaySec(){const u=todayGames(),md=motdOf();if(!u.length||onPause()||(md&&u.length===1))return"";const w=m=>{const L=liveOf(m);return L&&L.state==="in"?0:L&&L.state==="post"?2:1},l=u.filter(m=>m!==md).sort((a,b)=>w(a)-w(b));
-  const all=u.flatMap(picksOf).filter(x=>x.s&&x.s.r!=="void"),h=all.filter(x=>x.s.r==="hit").length,fin=u.every(m=>w(m)===2);
-  return `<section class="sec">${hd(md?"Остальные матчи":dayWord()==="Сегодня"?"Матчи сегодня":dayWord()==="Завтра"?"Матчи завтра":dayWord(),esc(upNight()),more_("games","Все матчи"))}<p class="lead-n">Под счётом наш прогноз: кто победит и сколько будет голов.${all.length?` ${fin?"Сбылось":md?"Всего сейчас заходит":"Сейчас заходит"} <b>${h} из ${all.length}</b>.`:""}</p>
-   <div class="mcs n${Math.min(l.length,7)}">${l.map(mCard).join("")}</div>${l.length>6?`<button class="btn mcm" data-go="games">Все ${plural(u.length,"матч","матча","матчей")}</button>`:""}</section>`}
+  return `<button class="mc${fit}${go?" lv":""}${i>5&&!go?" xt":""}${L&&L.flash?" flash":""}" style="--fc:${L&&L.flash?tcol(L.flash):"transparent"}" data-go="games" data-open="${key}"><span class="mh">${tm}${sure?'<span class="chp b">уверенный фаворит</span>':vs&&(vs.win||vs.tot)?`<span class="chp">против рынка</span>`:""}</span>
+   ${row(m.home)}${row(m.away)}<span class="mp">${pickLines(m,!lv)}</span></button>`}
+function todaySec(){const u=todayGames(),md=onPause()?null:motdOf();if(!u.length||onPause())return"";const w=m=>{const L=liveOf(m);return L&&L.state==="in"?0:L&&L.state==="post"?2:1},l=u.filter(m=>m!==md).sort((a,b)=>w(a)-w(b));
+  const all=u.flatMap(picksOf).filter(x=>x.s&&x.s.r!=="void"),h=all.filter(x=>x.s.r==="hit").length,fin=u.every(m=>w(m)===2),n=l.length,q=n%4;
+  /* последняя строка без пустых мест: одиночная карточка широкая, пара и тройка растягиваются */
+  const fit=i=>(q===1&&i===n-1?" w4":q===2&&i>=n-2||q===3&&i===n-1?" w2":"")+(n%2&&i===n-1?" odd":"");
+  return `<section class="sec">${hd(dayWord()==="Сегодня"?"Матчи сегодня":dayWord()==="Завтра"?"Матчи завтра":dayWord(),esc(upNight()),more_("games","Все матчи"))}<p class="lead-n">${all.length?`${fin?"Сбылось":"Сейчас заходит"} <b>${h}\u00a0из\u00a0${all.length}</b> прогнозов.`:"Процент — шанс на победу, ниже прогноз по голам."}</p>
+   <div class="mcs${md?" md":""}${n===1?" one1":""}">${md?posterCard(md,w(md)===1&&l.some(m=>w(m)===0)):""}${l.map((m,i)=>mCard(m,i,fit(i))).join("")}</div>${n>6?`<button class="btn mcm" data-go="games">Все ${plural(u.length,"матч","матча","матчей")}</button>`:""}</section>`}
 function liveChips(m,L){const k=["Победа","Голы"];return picksOf(m).map((x,i)=>x.s?`<span class="tag ${x.s.r==="hit"?"ok":x.s.r==="miss"?"red":""}">${/^(Больше|Меньше)/.test(x.t)?k[1]:k[0]}: ${x.s.t}</span>`:"").join("")}
 function gMini(m,showT){const key=`${m.away}-${m.home}`,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre";const ph=pB(p,"home");const hw=lv?L.hs>=L.as:ph==null||ph>=.5,aw=lv?L.as>=L.hs:ph==null||ph<=.5;
   if(lv)return `<button class="gm res${L.flash?" flash":""}" style="--fc:${L.flash?tcol(L.flash):"transparent"}" data-go="games" data-open="${key}">${logo(m.home,28)}<b class="${hw?"":"lo"}">${EN[m.home]}</b><span class="gs">${L.hs}:${L.as}<small class="${L.state==="in"?"live":""}">${L.state==="in"?esc(L.short.replace(" · "," ").replace(/^перерыв после .*/,"перерыв")):endTag(L.end)||"итог"}</small></span><b class="a ${aw?"":"lo"}">${EN[m.away]}</b>${logo(m.away,28)}</button>`;
@@ -458,13 +460,13 @@ function noGames(){const nx=(D.week||[]).filter(g=>state(g.start)==="pre").sort(
 /* ===================== главная ===================== */
 /* афиша матча дня: цвета двух клубов сходятся к счёту */
 function motdOf(){const mo=D.motd,m=mo&&(D.upcoming||[]).find(x=>x.away===mo.away&&x.home===mo.home);return !m||state(m.start)==="done"&&!(liveOf(m)&&liveOf(m).state==="in")?null:m}
-function posterSec(){const m=motdOf();if(!m)return"";const mo=D.motd,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in";const ph=pB(p,"home");const dk=isDark(),[cH,cA]=dk?tpair(m.away,m.home).reverse():icePair(m.home,m.away),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;
-  const nm=(t,cls)=>`<button class="po-t ${cls}" data-team="${t}">${dk?badge(t,92):logo(t,92)}<span><b>${EN[t]}</b><small>${rec(t)}<span>, ${place(t)}-е место</span></small></span></button>`;
-  const ln=(l,x)=>{const H=x>=.5,[a,b]=pp2(x);return `<div class="po-l"><small>${l}</small><b class="${H?"on":""}">${a}</b><span class="wl" role="img" aria-label="${esc(EN[m.home])} ${a}, ${esc(EN[m.away])} ${b}" style="--p:${x*100}%;--c:${H?cH:cA}"><i class="${H?"f":""}"></i><i class="${H?"":"f"}"></i></span><b class="${H?"":"on"}">${b}</b></div>`};
-  return `<section class="po${go?" lv":""}" style="--h:${dk?tdeep(m.home):cH};--a:${dk?tdeep(m.away):cA}" aria-label="Матч дня">
-   <div class="po-h"><h2>Матч дня</h2>${sure?'<span class="chp b">уверенный фаворит</span>':vs&&(vs.win||vs.tot)?`<span class="chp">против рынка${vs.win?"":" по голам"}</span>`:""}<button class="lnk" data-go="games" data-open="${m.away}-${m.home}">Разбор матча</button></div>
-   <div class="po-v">${nm(m.home,"h")}<div class="po-c">${lv?`<b>${L.hs}<i>:</i>${L.as}</b><small class="${go?"live":""}">${go?esc(liveClock(L)):`Финал${L.end?", "+endLong(L.end):""}`}</small>`:`<b class="tm">${kt(m.start)}</b><small>${esc(rel(m.start)||"скоро начнётся")}</small>`}</div>${nm(m.away,"a")}</div>
-   <div class="po-f">${ph!=null?`<div>${ln("Модель",ph)}${p.mkt_home!=null?ln("Рынок",p.mkt_home):""}</div>`:""}<div class="mp">${pickLines(m)}</div></div>
+function posterCard(m,late){const mo=D.motd,p=modelOf(m),L=liveOf(m),lv=L&&L.state!=="pre",go=lv&&L.state==="in";const ph=pB(p,"home");const dk=isDark(),[cH,cA]=dk?tpair(m.away,m.home).reverse():icePair(m.home,m.away),vs=vsOf(p,m),sure=p&&p.verdict&&p.verdict.sure;
+  const nm=(t,cls)=>`<button class="pst-t ${cls}" data-team="${t}">${dk?badge(t,60):logo(t,60)}<span><b>${EN[t]}</b><small>${rec(t)}<span>, ${place(t)}-е место</span></small></span></button>`;
+  const ln=(l,x)=>{const H=x>=.5,[a,b]=pp2(x);return `<div class="pst-l"><small>${l}</small><b class="${H?"on":""}">${a}</b><span class="wl" role="img" aria-label="${esc(EN[m.home])} ${a}, ${esc(EN[m.away])} ${b}" style="--p:${x*100}%;--c:${H?cH:cA}"><i class="${H?"f":""}"></i><i class="${H?"":"f"}"></i></span><b class="${H?"":"on"}">${b}</b></div>`};
+  return `<section class="pst${go?" lv":""}${late?" late":""}" style="--h:${dk?tdeep(m.home):cH};--a:${dk?tdeep(m.away):cA}" aria-label="Матч дня">
+   <div class="pst-h"><h3>Матч дня</h3>${sure?'<span class="chp b">уверенный фаворит</span>':vs&&(vs.win||vs.tot)?`<span class="chp">против рынка${vs.win?"":" по голам"}</span>`:""}<button class="lnk" data-go="games" data-open="${m.away}-${m.home}">Разбор матча</button></div>
+   <div class="pst-v">${nm(m.home,"h")}<div class="pst-c">${lv?`<b>${L.hs}<i>:</i>${L.as}</b><small class="${go?"live":""}">${go?esc(liveClock(L)):`Финал${L.end?", "+endLong(L.end):""}`}</small>`:`<b class="tm">${kt(m.start)}</b><small>${esc(rel(m.start)||"скоро начнётся")}</small>`}</div>${nm(m.away,"a")}</div>
+   <div class="pst-f">${ph!=null?`<div>${ln("Модель",ph)}${p.mkt_home!=null?ln("Рынок",p.mkt_home):""}</div>`:""}<div class="mp">${pickLines(m)}</div></div>
    ${mo.text?`<p>${T(mo.text)}</p>`:""}</section>`}
 function nextStart(){const u=todayGames();return u.length&&u.every(m=>state(m.start)==="pre")?u[0].start:null}
 function lineWords(l){let m=/^\s*(\d+)\s*\+\s*(\d+)\s*$/.exec(String(l||""));if(m){const g=+m[1],a=+m[2];return [g?plural(g,"гол","гола","голов"):"",a?plural(a,"передача","передачи","передач"):""].filter(Boolean).join(" и ")||"без очков"}
@@ -498,7 +500,7 @@ function leadCard(x,big){return `<button class="lead ${big?"xl":""}" data-art="$
 function nrow(x){return `<button class="nr" data-art="${x.k}">${coverHtml(x,"th",false)}<span>${metaHtml(x)}<h4>${T(x.title)}</h4><p>${dekOf(x)}</p></span></button>`}
 function feedRow(x){return `<button class="fr" data-art="${x.k}"><h4>${T(x.title)}</h4>${metaHtml(x)}</button>`}
 function storyFeat(x){return `<button class="story" data-art="${x.k}">${coverHtml(x,"cv",true)}<span class="tx"><small>История, ${readMin(x)} мин чтения</small><h3>${T(x.title)}</h3><p>${dekOf(x)}</p></span></button>`}
-function colFeat(x){const p=(x.players||[])[0],s=p&&(skater(p)||goalie(p)),t=(s&&s.team)||(x.teams||[])[0];return `<button class="colf" data-art="${x.k}">${p?photo(p,t,120):t?logo(t,110):""}<span class="tx"><small>${esc(x.kicker&&x.kicker!=="Колонка Claude"?x.kicker:"Колонка")}</small><h3>${T(x.title)}</h3><p>${dekOf(x)}</p></span></button>`}
+function colFeat(x){const p=(x.players||[])[0],s=p&&(skater(p)||goalie(p)),t=(s&&s.team)||(x.teams||[])[0];return `<button class="colf" data-art="${x.k}">${p?photo(p,t,88):t?logo(t,80):""}<span class="tx"><small>${esc(x.kicker&&x.kicker!=="Колонка Claude"?x.kicker:"Колонка")}</small><h3>${T(x.title)}</h3><p>${dekOf(x)}</p></span></button>`}
 function vNews(){const arts=articles(),news=arts.filter(x=>x.kind==="news"),col=arts.filter(x=>x.kind==="column"),sty=arts.filter(x=>x.kind==="story");
   return `<div class="page"><section class="sec">${hd("Новости","Пересказываем по-русски, обновляем в течение дня","","h1")}${news.length?`<div class="nw"><div>${leadCard(news[0],true)}</div><div class="feed">${news.slice(1,9).map(feedRow).join("")}</div></div><div class="nrs">${news.slice(9).map(nrow).join("")}</div>`:`<p class="empty">Новостей пока нет. Они появятся после утреннего обновления.</p>`}</section>
    ${sty.length?`<section class="sec">${storyFeat(sty[0])}</section>`:""}
@@ -512,8 +514,8 @@ function accW(){const w=settled("win");if(!w.length)return"";const d0=w.map(x=>x
 function standW(){const list=ALL.filter(a=>CONF_OF[a]===RAIL_CONF).map(a=>TEAMS[a]).sort(cmp);
   return `<section class="wg">${hd("Таблица","",more_("table","Полностью"),"h3")}<div class="tabs sm">${["Восток","Запад"].map(c=>`<button data-rconf="${c}" aria-pressed="${RAIL_CONF===c}">${c}</button>`).join("")}</div>
    <table class="st w"><thead><tr><th></th><th class="l">Команда</th><th>И</th><th>О</th></tr></thead><tbody>${list.map((t,i)=>`<tr class="${i===8?"cut":""}" data-team="${t.abbr}"><td class="n">${i+1}</td><td class="l"><span class="tn">${logo(t.abbr,26)}${EN[t.abbr]}</span></td><td>${t.gp}</td><td class="p">${t.pts}</td></tr>`).join("")}</tbody></table></section>`}
-function lrow(r,i,v,sub){return `<div class="lr"><span class="n">${i+1}</span>${photo(r.name,r.team,46)}<span class="nm2"><span>${plink(r.name,r.team)}${posTag(r.name,r.pos)}</span><small>${esc(sub||"").replace(/, /g,", ")}</small></span><span class="v">${v}</span></div>`}
-function leadersW(){return `<section class="wg">${hd("Лидеры","",more_("lead","Все"),"h3")}<div class="tabs sm">${LTABS.map(([k,l])=>`<button data-rlead="${k}" aria-pressed="${RAIL_LEAD===k}">${l}</button>`).join("")}</div>${leaderRows(RAIL_LEAD,6).map((r,i)=>lrow(r,i,r.v,`${EN[r.team]}, ${r.sub}`)).join("")}</section>`}
+function lrow(r,i,v,sub){return `<div class="lr"><span class="n">${i+1}</span>${photo(r.name,r.team,40)}<span class="nm2"><span>${plink(r.name,r.team)}${posTag(r.name,r.pos)}</span><small>${esc(sub||"").replace(/, /g,", ")}</small></span><span class="v">${v}</span></div>`}
+function leadersW(){return `<section class="wg">${hd("Лидеры","",more_("lead","Все"),"h3")}<div class="tabs sm">${LTABS.map(([k,l])=>`<button data-rlead="${k}" aria-pressed="${RAIL_LEAD===k}">${l}</button>`).join("")}</div><div class="fill">${leaderRows(RAIL_LEAD,12).map((r,i)=>lrow(r,i,r.v,`${EN[r.team]}, ${r.sub}`)).join("")}</div></section>`}
 function powerW(){const t=Object.entries(M.teams||{}).sort((a,b)=>b[1].power-a[1].power).slice(0,8);if(!t.length)return"";const mx=t[0][1].power;
   return `<section class="wg dsk">${hd("Сила команд","",more_("power","Все клубы"),"h3")}<div class="pwm">${t.map(([a,v],i)=>`<button data-team="${a}"><span class="n">${i+1}</span>${logo(a,28)}<b>${EN[a]}</b><span class="v">${Math.round(v.power*100)}</span></button>`).join("")}</div><p class="note">Индекс модели: ожидаемые и реальные голы с поправкой на соперников, 100 — середина лиги.</p></section>`}
 function numberDay(){const n=(D.daily||{}).number;const f=EDGE&&(EDGE.findings||[]).find(freshEdge);
@@ -527,20 +529,21 @@ function pauseSec(){const tabs=PTABS.filter(([k])=>pauseRows(k).length>=5);if(!t
    <div class="ssn"><button class="jb tall" style="--c:${tdeep(f.team)};--c2:${tsec(f.team)}" data-player="${esc(f.name)}" data-pteam="${f.team}">${jnum(n)}${h?`<img src="${MG}${h}.png" alt="" loading="lazy" onerror="this.remove()">`:""}<span class="jc">${badge(f.team,46)}<b>${esc(pn(f.name))}</b><i>${f.v}</i></span></button>
    <div>${txt?`<p class="say">${T(txt)}</p>`:""}<div class="cols2 list">${rows.map((r,i)=>lrow(r,i,r.v,`${EN[r.team]}, ${r.sub}`)).join("")}</div></div></div></section>`}
 /* первая полоса: лёд делится синими линиями на три зоны — матчи, главная новость, лента */
+let ACC_LOW=false; /* утром после большой ночи точность уходит в правую колонку ниже */
 function frontPage(eve){const arts=articles(),news=arts.filter(x=>x.kind==="news");const u=todayGames();let z1="";
   const d=lastDate(),gs=A.games.filter(g=>g.date===d),fresh=gs.length&&d!==D.upcoming_date&&!onPause()&&(mskHour()>=8&&mskHour()<15)&&Math.round((Date.parse(nhlDate(Date.now()))-Date.parse(d))/864e5)<=1;
   if(fresh)z1=`${hd("Итоги ночи",esc(nightOf(d).replace("в ночь на ","")),"","h2")}<div class="gms">${gs.map(rMini).join("")}</div><button class="lnk" data-go="results">Протоколы и голы</button>`;
   else if(u.length&&onPause()){let pt="";z1=`${hd(dayWord(),esc(upNight()),"","h2")}<div class="gms">${u.map(m=>{const t=kt(m.start),s=t!==pt;pt=t;return gMini(m,s)}).join("")}</div><p class="note">Процент — шанс на победу по нашей модели, с овертаймом и буллитами.</p><button class="lnk" data-go="games">Все матчи и разборы</button>`}
-  z1+=accW()+(u.length&&!fresh&&(!onPause()||u.length<6)?leadersW():"");
+  ACC_LOW=!!fresh&&gs.length>6;z1+=(ACC_LOW?"":accW())+(u.length&&!fresh&&(!onPause()||u.length<6)?leadersW():"");
   if(!news.length&&!u.length&&!fresh)return"";
   return `<div class="front${eve?" eve":""}"><section class="z z1">${z1}</section><section class="z z2">${news[0]?leadCard(news[0],true):""}${news.length>2?`<div class="duo">${news.slice(1,3).map(x=>leadCard(x)).join("")}</div>`:""}</section>
-   <section class="z z3">${hd("Лента","",more_("news","Все"),"h2")}<div class="feed">${news.slice(3,11).map(feedRow).join("")}</div></section></div>`}
+   <section class="z z3">${hd("Лента","",more_("news","Все"),"h2")}<div class="feed fill">${news.slice(3,15).map(feedRow).join("")}</div></section></div>`}
 const mskHour=()=>+new Date().toLocaleString("en-GB",{timeZone:"Europe/Moscow",hour:"2-digit",hour12:false}).slice(0,2);
 function vHome(){const ps=onPause(),arts=articles(),sty=arts.find(x=>x.kind==="story"),col=arts.find(x=>x.kind==="column");
   const lv=todayGames().some(m=>{const L=liveOf(m);return L&&L.state==="in"});const eve=!ps&&(lv||mskHour()>=15||mskHour()<8&&todayGames().some(m=>state(m.start)!=="done"));
-  const po=posterSec(),fp=frontPage(eve),md=motdOf(),on=m=>{const L=liveOf(m);return L&&L.state==="in"},top=md&&(on(md)||!todayGames().some(on))?po+todaySec():todaySec()+po;
+  const fp=frontPage(eve),top=todaySec();
   return `${staleBanner()}<div class="home"><p class="dig">${T(digest())}</p>${eve?top+fp:fp+top}${ps?pauseSec():""}${sty?storyFeat(sty):""}
-   <div class="split"><div class="page">${heroesSec()}${numberDay()}${ps||eve?nightSec():""}${col?`<section class="sec">${colFeat(col)}</section>`:""}</div><aside>${standW()}${powerW()}</aside></div></div>`}
+   <div class="split"><div class="page">${heroesSec()}${numberDay()}${ps||eve?nightSec():""}${col?`<section class="sec">${colFeat(col)}</section>`:""}</div><aside>${ACC_LOW?accW():""}${standW()}${powerW()}</aside></div></div>`}
 /* ===================== итоги ===================== */
 function goalList(items,away,home){if(!items.length)return"";let sa=0,sh=0;const pn_=k=>k==4?"Овертайм":k==5?"Буллиты":`${k}-й период`;const ST={pp:"большинство",sh:"меньшинство",en:"пустые ворота"},SK={"бол.":"большинство","мен.":"меньшинство","п.в.":"пустые ворота"};
   const per={};items.forEach(x=>(per[x.per]=per[x.per]||[]).push(x));
