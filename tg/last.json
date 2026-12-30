@@ -1,9 +1,7 @@
 {
- "t": "2026-12-30T22:19:54Z",
+ "t": "2026-12-30T23:17:01Z",
  "mode": "batch",
- "ok": [
-  "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
- ],
+ "ok": [],
  "fail": [],
  "plan": [
   {
@@ -144,6 +142,11 @@
   {
    "key": "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning",
    "due": "31.12 01:19",
+   "done": true
+  },
+  {
+   "key": "final:2026-12-30",
+   "due": "31.12 01:31",
    "done": false
   }
  ]
