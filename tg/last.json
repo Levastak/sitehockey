@@ -1,14 +1,10 @@
 {
- "t": "2026-12-30T20:25:39Z",
+ "t": "2026-12-30T21:57:37Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 35; NHL.com 80, Sportsnet 71, Daily Faceoff 42, ProHockeyRumors 26, The Hockey News 15, RMNB 12, nhl.com 2, espn.com 1",
-  "video:2026-12-29:russian_goal:6410292314112",
-  "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic"
+  "gl:2026-12-30:0"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-29",
@@ -73,7 +69,7 @@
   {
    "key": "video:2026-12-29:russian_goal:6410292314112",
    "due": "30.12 17:30",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
@@ -143,7 +139,7 @@
   {
    "key": "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
    "due": "30.12 18:11",
-   "done": false
+   "done": true
   }
  ]
 }
