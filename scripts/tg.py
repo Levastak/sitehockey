@@ -540,7 +540,7 @@ def build(D, A, M, E, S, N, *, reuse_number=False):
                 break
         L.append(f"👉 <b><a href=\"{URL}#results\">Все герои и неудачники ночи</a></b>")
         spec = dict(kind="stars", date=ru_date(rd),
-                    stars=[dict(name=N.full(h["name"]), team=h["team"], head_path=head_path(D, h["name"]),
+                    stars=[dict(name=N.full(h["name"]), team=h["team"], head_path=head_path(D, h["name"]), num=(D.get("numbers") or {}).get(h["name"]),
                                 stat=stat_parts(h.get("line"))[0], stat2=stat_parts(h.get("line"))[1], note=match_note(gs, h["team"])) for h in hs])
         out.append(dict(key=f"stars:{rd}", due=msk(rd, 10, 45) + dt.timedelta(days=1), text="\n".join(L) + FOOT, specs=[spec], needs_tg=True))
     # 2б. Наши в НХЛ (россияне ночи) — все наши игроки по протоколам (box.json), текст — Opus (tg.russians)
