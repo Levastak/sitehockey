@@ -1,64 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T19:24:04Z",
-   "status": "ok",
-   "picked": [
-    "dailyfaceoff:s-pittsburgh-penguins-egor-chinakhov-out-week-to-week-lower-body-injury-nhl-news"
-   ],
-   "skipped": [
-    {
-     "id": "sportsnet:nhl-article-once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs",
-     "why": "Портрет Кудрявцева без нового кадрового решения или вехи."
-    },
-    {
-     "id": "sportsnet:nhl-video-maple-leafs-stolarz-says-bobrovsky-has-made-him-a-better-goalie",
-     "why": "Рассказ о партнёре без нового спортивного события."
-    },
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Гол уже в итогах, рекорд выездной серии вышел отдельной новостью."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Видео того же эпизода из утренних итогов."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Первое сообщение и новое уточнение уже в канале."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Клип Сюниева уже вышел."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Первое сообщение и новое уточнение уже в канале."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-the-oilers-could-use-more-depth-scoring-html",
-     "why": "Анализ глубины состава без нового решения."
-    },
-    {
-     "id": "sportsnet:l-video-very-proud-to-be-penguin-karlsson-explains-comment-made-about-motivation",
-     "why": "Реакция на уже рассмотренное интервью, нового решения нет."
-    },
-    {
-     "id": "thehockeynews:r-hiller-is-fired-by-maple-leafs-the-sooner-mckenna-can-develop-into-a-superstar",
-     "why": "Мнение об увольнении, клуб не объявлял решения."
-    },
-    {
-     "id": "espn:50795666",
-     "why": "Тема Карлссона уже рассмотрена на сайте, гол — в итогах."
-    },
-    {
-     "id": "nhl:chicago-blackhawks-patrick-kane-hopes-to-return-from-injury-at-nhl-global-series-germany-x9678",
-     "why": "Кейн вернулся к тренировкам, выхода на матч пока не подтвердили. Перед серией уже подготовлено обновление по Байраму."
-    }
-   ],
-   "note": "Новый срок повторного осмотра подтверждён сообщением «Питтсбурга». Клип Петерки вышел в оперативной нарезке, клипы Сюниева и Колмана опубликованы. Пост о Юбердо и Василевском вышел."
-  },
-  {
    "t": "2026-12-16T22:26:54Z",
    "status": "ok",
    "picked": [
@@ -1344,6 +1286,15 @@
      "why": "вчерашний состав клуба из нижней части таблицы"
     }
    ]
+  },
+  {
+   "t": "2026-12-30T22:19:39Z",
+   "status": "manual",
+   "picked": [
+    "nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
+   ],
+   "skipped": [],
+   "why": "Срочно: официальное решение клуба по действующему обладателю «Харт Трофи», подтверждено НХЛ. По вопросу Льва."
   }
  ]
 }
