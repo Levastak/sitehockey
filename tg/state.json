@@ -1,24 +1,5 @@
 {
  "posted": {
-  "result:2026020415": "2026-11-29T01:06:53Z",
-  "feed:sportsnet:nhl-article-flyers-matvei-michkov-out-vs-islanders-with-illness": "2026-11-29T01:32:55Z",
-  "result:2026020420": "2026-11-29T02:53:07Z",
-  "feed:sportsnet:nhl-article-lightnings-kucherov-leaves-vs-panthers-with-apparent-injury": "2026-11-29T04:34:34Z",
-  "result:2026020425": "2026-11-29T05:03:35Z",
-  "result:2026020427": "2026-11-29T05:53:39Z",
-  "am:2026-11-28": "2026-11-29T08:34:21Z",
-  "stars:2026-11-28": "2026-11-29T09:04:17Z",
-  "rus:2026-11-28": "2026-11-29T09:34:21Z",
-  "feed:dailyfaceoff:-cutter-gauthier-ties-nhl-record-most-goals-20-one-month-nhl-selanne-malone-news": "2026-11-29T10:04:29Z",
-  "number:2026-11-28": "2026-11-29T10:34:30Z",
-  "video:2026-11-28:ot_winner:6408997950112": "2026-11-29T11:34:48Z",
-  "news:https://www.nhl.com/utah/news/utah-battles-through-adversity-falls-short-in-dallas-game-story-11-28-26": "2026-11-29T12:34:40Z",
-  "col:Четыре победы подняли «Нью-Джерси» на второе место": "2026-11-29T12:55:09Z",
-  "video:2026-11-28:ot_winner:6409001791112": "2026-11-29T14:35:27Z",
-  "game:2026-11-29:2026020428": "2026-11-29T16:05:46Z",
-  "game:2026-11-29:2026020429": "2026-11-29T16:35:51Z",
-  "vsm:2026-11-29": "2026-11-29T17:05:56Z",
-  "feed:prohockeyrumors:2026-11-central-notes-sergachev-morrissey-taylor-html": "2026-11-29T23:21:10Z",
   "am:2026-11-29": "2026-11-30T08:39:04Z",
   "stars:2026-11-29": "2026-11-30T09:09:12Z",
   "rus:2026-11-29": "2026-11-30T09:39:24Z",
@@ -401,66 +382,11 @@
   "video:2026-12-28:ot_winner:6410266435112": "2026-12-29T18:16:18Z",
   "video:2026-12-28:russian_goal:6410262654112": "2026-12-29T20:56:31Z",
   "game:2026-12-29:2026020634": "2026-12-29T22:07:32Z",
-  "gl:2026-12-29:0": "2026-12-29T23:07:36Z"
+  "gl:2026-12-29:0": "2026-12-29T23:07:36Z",
+  "feed:nhl:ivan-demidov-injury-status-update-december-29-2026": "2026-12-30T06:27:30Z",
+  "am:2026-12-29": "2026-12-30T06:27:30Z"
  },
  "messages": {
-  "result:2026020415": [
-   751
-  ],
-  "feed:sportsnet:nhl-article-flyers-matvei-michkov-out-vs-islanders-with-illness": [
-   752
-  ],
-  "result:2026020420": [
-   753
-  ],
-  "feed:sportsnet:nhl-article-lightnings-kucherov-leaves-vs-panthers-with-apparent-injury": [
-   754
-  ],
-  "result:2026020425": [
-   755
-  ],
-  "result:2026020427": [
-   756
-  ],
-  "am:2026-11-28": [
-   757
-  ],
-  "stars:2026-11-28": [
-   758
-  ],
-  "rus:2026-11-28": [
-   759
-  ],
-  "feed:dailyfaceoff:-cutter-gauthier-ties-nhl-record-most-goals-20-one-month-nhl-selanne-malone-news": [
-   760
-  ],
-  "number:2026-11-28": [
-   761
-  ],
-  "video:2026-11-28:ot_winner:6408997950112": [
-   762
-  ],
-  "news:https://www.nhl.com/utah/news/utah-battles-through-adversity-falls-short-in-dallas-game-story-11-28-26": [
-   763
-  ],
-  "col:Четыре победы подняли «Нью-Джерси» на второе место": [
-   764
-  ],
-  "video:2026-11-28:ot_winner:6409001791112": [
-   765
-  ],
-  "game:2026-11-29:2026020428": [
-   766
-  ],
-  "game:2026-11-29:2026020429": [
-   767
-  ],
-  "vsm:2026-11-29": [
-   768
-  ],
-  "feed:prohockeyrumors:2026-11-central-notes-sergachev-morrissey-taylor-html": [
-   769
-  ],
   "am:2026-11-29": [
    770
   ],
@@ -1609,9 +1535,15 @@
   ],
   "gl:2026-12-29:0": [
    1152
+  ],
+  "feed:nhl:ivan-demidov-injury-status-update-december-29-2026": [
+   1153
+  ],
+  "am:2026-12-29": [
+   1154
   ]
  },
- "last_post": "2026-12-29T23:08:08.043310+00:00",
+ "last_post": "2026-12-30T06:27:55.991703+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1663,14 +1595,6 @@
   ]
  ],
  "video_clips": {
-  "6408991277112": "2026-11-29T01:06:53Z",
-  "6408991971112": "2026-11-29T01:06:53Z",
-  "6408990344112": "2026-11-29T01:06:53Z",
-  "6408994584112": "2026-11-29T05:03:35Z",
-  "6408997626112": "2026-11-29T05:03:35Z",
-  "6408999584112": "2026-11-29T05:03:35Z",
-  "6408997950112": "2026-11-29T11:34:48Z",
-  "6409001791112": "2026-11-29T14:35:27Z",
   "6409023110112": "2026-11-30T15:30:47Z",
   "6409072247112": "2026-12-01T09:34:36Z",
   "6409064396112": "2026-12-01T11:35:10Z",

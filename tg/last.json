@@ -1,43 +1,35 @@
 {
- "t": "2026-12-29T23:07:36Z",
+ "t": "2026-12-30T06:27:30Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 14; Sportsnet 68, NHL.com 62, Daily Faceoff 53, ProHockeyRumors 26, The Hockey News 18, RMNB 16, nhl.com 1, reuters.com 1",
-  "gl:2026-12-29:0"
+  "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
+  "am:2026-12-29"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>",
-  "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future: sendPhoto: 400 Bad Request: failed to get HTTP URL content"
- ],
+ "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-28",
-   "due": "29.12 09:45",
-   "done": true
-  },
-  {
-   "key": "stars:2026-12-28",
-   "due": "29.12 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-28",
-   "due": "29.12 11:30",
+   "key": "am:2026-12-29",
+   "due": "30.12 09:45",
    "done": false
   },
   {
-   "key": "number:2026-12-28",
-   "due": "29.12 12:00",
-   "done": true
-  },
-  {
-   "key": "news:https://www.dailyfaceoff.com/news/tampa-bay-lightning-jake-guentzel-charle-edouard-dastous-leave-game-carolina-hurricanes-nhl-injury-news",
-   "due": "29.12 13:30",
+   "key": "stars:2026-12-29",
+   "due": "30.12 10:45",
    "done": false
   },
   {
-   "key": "col:Семь побед «Сан-Хосе»: что в этой серии настоящее",
-   "due": "29.12 15:00",
+   "key": "rus:2026-12-29",
+   "due": "30.12 11:30",
+   "done": false
+  },
+  {
+   "key": "number:2026-12-29",
+   "due": "30.12 12:00",
+   "done": false
+  },
+  {
+   "key": "col:«Каролина» живёт в чужой зоне. Это не только красивая цифра",
+   "due": "30.12 15:00",
    "done": false
   },
   {
@@ -46,39 +38,34 @@
    "done": true
   },
   {
-   "key": "game:2026-12-29:2026020634",
-   "due": "29.12 19:00",
-   "done": true
-  },
-  {
-   "key": "gl:2026-12-29:0",
-   "due": "29.12 19:30",
+   "key": "game:2026-12-30:2026020637",
+   "due": "30.12 19:00",
    "done": false
   },
   {
-   "key": "gl:2026-12-29:1",
-   "due": "29.12 20:00",
+   "key": "gl:2026-12-30:0",
+   "due": "30.12 19:30",
    "done": false
   },
   {
-   "key": "vsm:2026-12-29",
-   "due": "29.12 20:30",
+   "key": "vsm:2026-12-30",
+   "due": "30.12 20:00",
    "done": false
   },
   {
-   "key": "video:2026-12-28:ot_winner:6410257033112",
-   "due": "29.12 11:00",
-   "done": true
+   "key": "video:2026-12-29:late_equalizer:6410300876112",
+   "due": "30.12 11:00",
+   "done": false
   },
   {
-   "key": "video:2026-12-28:ot_winner:6410266435112",
-   "due": "29.12 14:30",
-   "done": true
+   "key": "video:2026-12-29:russian_goal:6410295158112",
+   "due": "30.12 14:30",
+   "done": false
   },
   {
-   "key": "video:2026-12-28:russian_goal:6410262654112",
-   "due": "29.12 17:30",
-   "done": true
+   "key": "video:2026-12-29:russian_goal:6410292314112",
+   "due": "30.12 17:30",
+   "done": false
   },
   {
    "key": "feed:thehockeynews:x-team-due-to-his-reported-desire-to-play-in-a-hockey-market-where-might-he-land",
@@ -141,8 +128,18 @@
    "done": false
   },
   {
-   "key": "final:2026-12-29",
-   "due": "30.12 00:14",
+   "key": "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
+   "due": "30.12 09:26",
+   "done": false
+  },
+  {
+   "key": "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
+   "due": "30.12 10:06",
+   "done": false
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record",
+   "due": "30.12 10:46",
    "done": false
   }
  ]
