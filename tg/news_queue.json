@@ -143,6 +143,39 @@
    "ready": "2026-12-29T15:57:17Z",
    "written": "2026-12-29T15:17:17Z",
    "hot": false
+  },
+  {
+   "id": "nhl:ivan-demidov-injury-status-update-december-29-2026",
+   "title": "Демидову сделали операцию на лодыжке: минимум четыре недели без льда",
+   "text": "«Монреаль» объявил, что Ивану Демидову удалили костный фрагмент в лодыжке, и вернуться на коньки он сможет через четыре недели. До этого клуб пробовал обойтись без операции, но боль при некоторых движениях не уходила. В этом сезоне россиянин сыграл всего пять матчей и набрал два очка, а ведь прошлый год провёл лучшим бомбардиром среди новичков лиги с 62 очками. Без него «Монреалю» и так непросто: в лазарете ещё Ларкин и Слафковски.",
+   "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798561028/prd/jvvx5thbxc6tk2dh8z1z",
+   "url": "https://www.nhl.com/news/ivan-demidov-injury-status-update-december-29-2026",
+   "source": "NHL.com",
+   "ready": "2026-12-30T06:26:03Z",
+   "written": "2026-12-30T06:26:03Z",
+   "hot": true
+  },
+  {
+   "id": "dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
+   "title": "Гранлунд провёл тысячный матч в НХЛ",
+   "text": "Капитан «Анахайма» Микаэль Гранлунд сыграл юбилейную встречу против «Торонто». Финн, выбранный девятым на драфте 2010 года, стал десятым игроком того набора, дошедшим до тысячи матчей, и девятым финном в истории лиги. В этом сезоне он по-прежнему из главных людей команды: 39 очков в 40 играх. Праздник, правда, вышел скомканным — «Анахайм» проиграл 2:5.",
+   "image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/2026-12-20T232714Z_159953660_MT1USATODAY30638986_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-EDMONTON-OILERS-scaled.jpg",
+   "url": "https://www.dailyfaceoff.com/news/mikael-granlund-plays-1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
+   "source": "Daily Faceoff",
+   "ready": "2026-12-30T07:06:03Z",
+   "written": "2026-12-30T06:26:03Z",
+   "hot": false
+  },
+  {
+   "id": "sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record",
+   "title": "«Калгари» не проигрывает, если забивает четыре: уже 66 матчей подряд",
+   "text": "После 5:1 над «Сан-Хосе» у «Калгари» набралось 66 побед подряд в матчах, где команда забивала четыре гола и больше, — это рекорд НХЛ. Тренер Райан Хуска признался, что объяснить такую странную статистику не может. Беда в том, что забивает клуб редко: 101 гол в 40 матчах, меньше всех в лиге. Зато в этот вечер молодые разошлись: Гридин набрал три очка, Немец два.",
+   "image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177523952.jpg",
+   "url": "https://www.sportsnet.ca/nhl/article/young-cornerstones-shine-as-flames-set-obscure-nhl-record/",
+   "source": "Sportsnet",
+   "ready": "2026-12-30T07:46:03Z",
+   "written": "2026-12-30T06:26:03Z",
+   "hot": false
   }
  ]
 }

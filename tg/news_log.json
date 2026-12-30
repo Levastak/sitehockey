@@ -1,66 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T13:23:49Z",
-   "status": "ok",
-   "picked": [],
-   "skipped": [
-    {
-     "id": "sportsnet:nhl-video-maple-leafs-stolarz-says-bobrovsky-has-made-him-a-better-goalie",
-     "why": "Комментарий о партнёре без нового спортивного события."
-    },
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Гол был в утренних итогах, а выездной рекорд клуба уже в канале."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Видео того же эпизода из утренних итогов."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-andrei-vasilevskiy-exits-game-after-first-period-html",
-     "why": "Повтор вышедшей новости о Василевском."
-    },
-    {
-     "id": "sportsnet:nhl-video-flames-suniev-beats-third-period-buzzer-to-send-it-to-ot-after-review",
-     "why": "Клип Сюниева уже опубликован."
-    },
-    {
-     "id": "dailyfaceoff:mpa-bay-lightning-andrei-vasilevskiy-exits-game-against-penguins-nhl-injury-news",
-     "why": "Повтор вышедшей новости о Василевском."
-    },
-    {
-     "id": "rmnb:kate-spencer-carbery-previews-stars-lineup-news-alex-ovechkins-final-game-dallas",
-     "why": "Превью уже сыгранного матча."
-    },
-    {
-     "id": "rmnb:lex-ovechkin-great-8-cowboy-boots-dallas-stars-farewell-game-mikko-rantanen-diet",
-     "why": "Подарки перед игрой без нового спортивного события."
-    },
-    {
-     "id": "rmnb:hnichenko-washington-capitals-impending-decision-trade-nhl-holiday-roster-freeze",
-     "why": "Обсуждение вариантов клуба без нового решения."
-    },
-    {
-     "id": "thehockeynews:ews-latest-news-wild-navigating-toughest-test-of-the-season-with-kaprizov-injury",
-     "why": "Обзор последствий известной травмы."
-    },
-    {
-     "id": "dailyfaceoff:hand-philadelphia-flyers-florida-panthers-bench-social-media-post-worst-teammate",
-     "why": "Уже рассмотренная перепалка без спортивных последствий."
-    },
-    {
-     "id": "espn:50792102",
-     "why": "Портрет Стенберга и разбор гонки новичков, свежего события нет."
-    },
-    {
-     "id": "nhl:nhl-status-report-news-and-notes-december-15-2026",
-     "why": "Братт уже в утренней ленте, о сроках Линдхольма впервые сообщили более 18 часов назад."
-    }
-   ],
-   "note": "Проверил заголовки за 4 и 18 часов и свежие публикации НХЛ. Нового повода для публикации нет. Выездной рекорд «Вашингтона» уже в канале, гол Петерки вошёл в оперативную нарезку, клип Колмана стоит в плане."
-  },
-  {
    "t": "2026-12-16T16:23:14Z",
    "status": "ok",
    "picked": [
@@ -1405,6 +1345,33 @@
     {
      "id": "prohockeyrumors:2026-12-wild-place-zach-bogosian-on-ir-html",
      "why": "уступает по значимости"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-30T06:26:03Z",
+   "status": "ok",
+   "picked": [
+    "nhl:ivan-demidov-injury-status-update-december-29-2026",
+    "dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
+    "sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record"
+   ],
+   "skipped": [
+    {
+     "id": "sportsnet:rticle-devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain",
+     "why": "в новостях сайта и в подписи главной новости"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-latest-on-nikita-kucherov-html",
+     "why": "в новостях сайта"
+    },
+    {
+     "id": "rmnb:2026-12-29-evgeni-malkin-another-nhl-season-age-41-penguins-potential-teardown",
+     "why": "в новостях сайта"
+    },
+    {
+     "id": "thehockeynews:ndup-where-could-nikita-kucherov-land-will-the-blue-jackets-shop-dmitri-voronkov",
+     "why": "повтор слухов о Кучерове"
     }
    ]
   }
