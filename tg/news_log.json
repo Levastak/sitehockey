@@ -1,69 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-17T04:25:37Z",
-   "status": "ok",
-   "picked": [
-    "sportsnet:nhl-article-canucks-pettersson-forced-to-leave-game-vs-ducks-after-collision",
-    "sportsnet:nhl-article-oilers-acquire-brazeau-from-penguins-in-exchange-for-stonehouse"
-   ],
-   "skipped": [
-    {
-     "id": "rmnb:6-12-16-evgeny-kuznetsov-alex-ovechkin-imitation-pass-the-puck-ill-take-the-shot",
-     "why": "Шутка без нового спортивного события."
-    },
-    {
-     "id": "rmnb:26-12-16-ivan-miroshnichenko-elliotte-friedman-capitals-trade-struggle-nhl-rumor",
-     "why": "Инсайдер объяснил прежние разногласия о цене, новых переговоров или сделки не подтвердил. Приоритет у двух подтверждённых событий."
-    },
-    {
-     "id": "sportsnet:nhl-video-flyers-michkov-makes-great-defensive-play-and-scores-on-offense",
-     "why": "Гол для штатной нарезки или итогов матча."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-penguins-receive-updates-on-egor-chinakhov-owen-pickering-injuries-html",
-     "why": "По Чинахову нового после опубликованного сообщения нет."
-    },
-    {
-     "id": "sportsnet:nhl-article-once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs",
-     "why": "Портрет без нового события."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-snapshots-deangelo-thomas-willander-html",
-     "why": "Кадровые обновления уступают новости о Петтерссоне и завершённому обмену."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-injury-notes-oconnor-andersen-martone-html",
-     "why": "Менее значимые обновления состава."
-    },
-    {
-     "id": "espn:50802572",
-     "why": "Курьёз из магазина клуба."
-    },
-    {
-     "id": "dailyfaceoff:news-devin-cooleys-future-calgary-flames-dustin-wolf-nhl-news",
-     "why": "Анализ без нового решения по вратарям."
-    },
-    {
-     "id": "thehockeynews:erg-such-a-strong-fit-with-the-san-jose-sharks-the-hockey-news-future-watch-show",
-     "why": "Разбор формы без нового события."
-    },
-    {
-     "id": "dailyfaceoff:trade-rumors-kyle-dubas-pittsburgh-penguins-rebuild-senators-hurricanes-panthers",
-     "why": "Обсуждение потенциальных клубов без новых переговоров."
-    },
-    {
-     "id": "dailyfaceoff:ews-is-there-trade-market-jordan-binnington-st-louis-blues-joel-hofer-nhl-rumors",
-     "why": "Обсуждение возможного обмена без новой информации о переговорах."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-oilers-acquire-justin-brazeau-from-penguins-html",
-     "why": "Тот же подтверждённый обмен, выбран Sportsnet с редакционным фото."
-    }
-   ],
-   "note": "Петтерссон важнее обмена, поэтому идёт первым. Бразо и Стоунхаус подтверждены обоими клубами. Гол Мичкова оставлен в штатном освещении матча, оформление итогов зависит от протоколов."
-  },
-  {
    "t": "2026-12-17T19:47:18Z",
    "status": "ok",
    "picked": [
@@ -1214,6 +1151,39 @@
     {
      "id": "sportsnet:cle-prospect-of-kucherov-joining-canadiens-grows-more-plausible-after-suspension",
      "why": "предположение без нового факта"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-31T21:16:27Z",
+   "status": "ok",
+   "picked": [
+    "sportsnet:nhl-article-nikita-kucherov-prefers-rental-trade-not-interested-in-extension"
+   ],
+   "skipped": [
+    {
+     "id": "prohockeyrumors:2026-12-nikita-kucherov-willing-to-wait-out-season-not-seeking-extension-html",
+     "why": "тот же сюжет, вошёл в новость о Кучерове"
+    },
+    {
+     "id": "nhl:jon-cooper-no-rift-between-nikita-kucherov-tampa-bay-lightning-coaching-staff",
+     "why": "опровержение Купера вошло одной фразой в новость о Кучерове"
+    },
+    {
+     "id": "rmnb:2026-12-31-capitals-vs-blue-jackets-live-updates-new-years-eve",
+     "why": "гол по ходу матча без новой вехи, оставлен утренней задаче"
+    },
+    {
+     "id": "dailyfaceoff:news-los-angeles-kings-activate-darcy-kuemper-injured-reserve-nhl-carter-george",
+     "why": "обычное возвращение, не ночной повод"
+    },
+    {
+     "id": "sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
+     "why": "экстренный вызов дублёра, оставлен утренней задаче"
+    },
+    {
+     "id": "sportsnet:maple-leafs-bobrovsky-experiences-same-old-problems-in-first-start-under-gallant",
+     "why": "разбор прошедшего матча"
     }
    ]
   }
