@@ -1,11 +1,14 @@
 {
- "t": "2026-12-31T18:05:32Z",
+ "t": "2026-12-31T20:40:18Z",
  "mode": "batch",
  "ok": [
-  "news:https://www.dailyfaceoff.com/news/los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point",
-  "col:522 матча — и ровная ничья с рынком"
+  "лента: 250 историй, новых 36; Sportsnet 87, NHL.com 76, Daily Faceoff 38, ProHockeyRumors 20, The Hockey News 14, RMNB 12, espn.com 2, nhl.com 1",
+  "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight",
+  "gl:2026-12-31:1"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-30",
@@ -30,12 +33,12 @@
   {
    "key": "news:https://www.dailyfaceoff.com/news/los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point",
    "due": "31.12 13:30",
-   "done": false
+   "done": true
   },
   {
    "key": "col:522 матча — и ровная ничья с рынком",
    "due": "31.12 15:00",
-   "done": false
+   "done": true
   },
   {
    "key": "story:igor-shesterkin-rangers-goalies",

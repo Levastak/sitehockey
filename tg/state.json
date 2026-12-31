@@ -388,7 +388,9 @@
   "video:2026-12-30:russian_goal:6410341277112": "2026-12-31T16:38:44Z",
   "number:2026-12-30": "2026-12-31T16:38:44Z",
   "news:https://www.dailyfaceoff.com/news/los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point": "2026-12-31T18:05:32Z",
-  "col:522 матча — и ровная ничья с рынком": "2026-12-31T18:05:32Z"
+  "col:522 матча — и ровная ничья с рынком": "2026-12-31T18:05:32Z",
+  "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight": "2026-12-31T20:40:18Z",
+  "gl:2026-12-31:1": "2026-12-31T20:40:18Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-rangers-activate-pavel-dorofeyev-html": [
@@ -1557,9 +1559,15 @@
   ],
   "col:522 матча — и ровная ничья с рынком": [
    1173
+  ],
+  "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight": [
+   1174
+  ],
+  "gl:2026-12-31:1": [
+   1175
   ]
  },
- "last_post": "2026-12-31T18:05:59.146274+00:00",
+ "last_post": "2026-12-31T20:42:01.111570+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
