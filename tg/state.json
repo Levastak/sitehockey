@@ -383,7 +383,8 @@
   "feed:nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game": "2026-12-31T06:26:49Z",
   "am:2026-12-30": "2026-12-31T06:26:49Z",
   "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic": "2026-12-31T09:57:51Z",
-  "stars:2026-12-30": "2026-12-31T09:57:51Z"
+  "stars:2026-12-30": "2026-12-31T09:57:51Z",
+  "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request": "2026-12-31T15:12:28Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-rangers-activate-pavel-dorofeyev-html": [
@@ -1537,9 +1538,12 @@
   ],
   "stars:2026-12-30": [
    1168
+  ],
+  "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request": [
+   1169
   ]
  },
- "last_post": "2026-12-31T09:58:22.535411+00:00",
+ "last_post": "2026-12-31T15:12:31.419057+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

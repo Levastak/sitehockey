@@ -1,13 +1,11 @@
 {
- "t": "2026-12-31T09:57:51Z",
+ "t": "2026-12-31T15:12:28Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 3; Sportsnet 83, NHL.com 71, Daily Faceoff 40, ProHockeyRumors 27, RMNB 15, The Hockey News 12, nhl.com 1, espn.com 1",
-  "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
-  "stars:2026-12-30"
+  "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request"
  ],
  "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
+  "video:2026-12-30:russian_goal:6410341277112: <urlopen error The write operation timed out>"
  ],
  "plan": [
   {
@@ -18,7 +16,7 @@
   {
    "key": "stars:2026-12-30",
    "due": "31.12 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2026-12-30",
@@ -28,6 +26,11 @@
   {
    "key": "number:2026-12-30",
    "due": "31.12 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://www.dailyfaceoff.com/news/los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point",
+   "due": "31.12 13:30",
    "done": false
   },
   {
@@ -64,21 +67,6 @@
    "key": "video:2026-12-30:russian_goal:6410341277112",
    "due": "31.12 11:00",
    "done": false
-  },
-  {
-   "key": "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
-   "due": "28.12 09:26",
-   "done": true
-  },
-  {
-   "key": "feed:dailyfaceoff:ducks-petr-mrazek-signs-switzerland-national-league-ehc-biel-bienne-2026-27-news",
-   "due": "28.12 10:06",
-   "done": false
-  },
-  {
-   "key": "feed:nhl:dylan-larkin-juraj-slafkovsky-each-out-4-6-weeks-for-montreal-canadiens",
-   "due": "28.12 18:11",
-   "done": true
   },
   {
    "key": "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",
@@ -138,6 +126,16 @@
   {
    "key": "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
    "due": "31.12 10:06",
+   "done": true
+  },
+  {
+   "key": "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request",
+   "due": "31.12 18:11",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight",
+   "due": "31.12 18:51",
    "done": false
   }
  ]
