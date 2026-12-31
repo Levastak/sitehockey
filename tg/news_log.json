@@ -1,74 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-17T01:24:12Z",
-   "status": "ok",
-   "picked": [],
-   "skipped": [
-    {
-     "id": "prohockeyrumors:2026-12-penguins-receive-updates-on-egor-chinakhov-owen-pickering-injuries-html",
-     "why": "По Чинахову нового после опубликованного сообщения нет."
-    },
-    {
-     "id": "sportsnet:nhl-article-once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs",
-     "why": "Портрет Кудрявцева без нового кадрового решения."
-    },
-    {
-     "id": "dailyfaceoff:news-devin-cooleys-future-calgary-flames-dustin-wolf-nhl-news",
-     "why": "Анализ вратарской пары без решения клуба."
-    },
-    {
-     "id": "thehockeynews:erg-such-a-strong-fit-with-the-san-jose-sharks-the-hockey-news-future-watch-show",
-     "why": "Обсуждение формы Стенберга."
-    },
-    {
-     "id": "dailyfaceoff:trade-rumors-kyle-dubas-pittsburgh-penguins-rebuild-senators-hurricanes-panthers",
-     "why": "Обсуждение возможных клубов Карлссона без новой сделки."
-    },
-    {
-     "id": "dailyfaceoff:ews-is-there-trade-market-jordan-binnington-st-louis-blues-joel-hofer-nhl-rumors",
-     "why": "Обсуждение возможного обмена без новой информации о переговорах."
-    },
-    {
-     "id": "sportsnet:nhl-video-oilers-babcock-on-walman-returning-to-lineup-i-expect-him-to-be-good",
-     "why": "Комментарий о возвращении Уолмана уже рассмотрен."
-    },
-    {
-     "id": "sportsnet:l-video-how-adjusting-to-the-league-turned-stars-forward-johnstons-season-around",
-     "why": "Анализ формы без нового события."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-the-oilers-could-use-more-depth-scoring-html",
-     "why": "Анализ глубины состава без решения клуба."
-    },
-    {
-     "id": "sportsnet:l-video-very-proud-to-be-penguin-karlsson-explains-comment-made-about-motivation",
-     "why": "Реакция на уже рассмотренное интервью."
-    },
-    {
-     "id": "thehockeynews:r-hiller-is-fired-by-maple-leafs-the-sooner-mckenna-can-develop-into-a-superstar",
-     "why": "Мнение об увольнении, клуб не объявлял решения."
-    },
-    {
-     "id": "espn:50795666",
-     "why": "Тема Карлссона уже рассмотрена."
-    },
-    {
-     "id": "sportsnet:nhl-article-flames-huberdeau-considered-day-to-day-with-minor-injury",
-     "why": "Подтверждает уже опубликованное уточнение по Юбердо, новой даты выхода нет."
-    },
-    {
-     "id": "nhl:2027-nhl-winter-classic-ice-truck-arrives-in-salt-lake-city",
-     "why": "Штатная подготовка площадки, параметры матча не изменились."
-    },
-    {
-     "id": "espn:50803060",
-     "why": "Обмен Манчини уже опубликован."
-    }
-   ],
-   "note": "Проверил заголовки за 4 и 18 часов и свежие сообщения НХЛ. Новость о Швейцарии в Telegram вышла с фото. Матчи нового игрового дня ещё идут."
-  },
-  {
    "t": "2026-12-17T04:25:37Z",
    "status": "ok",
    "picked": [
@@ -1256,6 +1188,32 @@
     {
      "id": "prohockeyrumors:2026-12-oilers-recall-josh-brown-place-shakir-mukhamadullin-on-ir-html",
      "why": "в новостях сайта"
+    }
+   ]
+  },
+  {
+   "t": "2026-12-31T15:11:39Z",
+   "status": "ok",
+   "picked": [
+    "dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request",
+    "nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight"
+   ],
+   "skipped": [
+    {
+     "id": "prohockeyrumors:2026-12-evgeni-malkin-hopes-to-play-beyond-this-season-html",
+     "why": "уже на сайте: Малкин допустил ещё один сезон"
+    },
+    {
+     "id": "sportsnet:maple-leafs-bobrovsky-experiences-same-old-problems-in-first-start-under-gallant",
+     "why": "разбор уже прошедшего матча"
+    },
+    {
+     "id": "sportsnet:nhl-video-kings-panarin-hits-1000-point-milestone-with-assist-on-laferriere-goal",
+     "why": "уже было в новостях дня"
+    },
+    {
+     "id": "sportsnet:cle-prospect-of-kucherov-joining-canadiens-grows-more-plausible-after-suspension",
+     "why": "предположение без нового факта"
     }
    ]
   }
