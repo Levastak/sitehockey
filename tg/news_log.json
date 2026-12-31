@@ -1,73 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-16T22:26:54Z",
-   "status": "ok",
-   "picked": [
-    "dailyfaceoff:news-switzerland-participate-2028-world-cup-of-hockey-nhl-international-news",
-    "sportsnet:nhl-article-canucks-acquire-iorio-pick-from-rangers-in-exchange-for-mancini"
-   ],
-   "skipped": [
-    {
-     "id": "sportsnet:nhl-article-once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs",
-     "why": "Портрет Кудрявцева без нового кадрового решения."
-    },
-    {
-     "id": "sportsnet:nhl-video-maple-leafs-stolarz-says-bobrovsky-has-made-him-a-better-goalie",
-     "why": "Комментарий о партнёре без нового спортивного события."
-    },
-    {
-     "id": "rmnb:2026-12-15-alex-ovechkin-932nd-career-goal-farewell-game-dallas-stars",
-     "why": "Гол уже в итогах, рекорд выездной серии вышел отдельной новостью."
-    },
-    {
-     "id": "sportsnet:nhl-video-capitals-ovechkin-wires-home-one-timer-for-932nd-goal",
-     "why": "Видео того же эпизода из утренних итогов."
-    },
-    {
-     "id": "dailyfaceoff:trade-rumors-kyle-dubas-pittsburgh-penguins-rebuild-senators-hurricanes-panthers",
-     "why": "Обсуждение потенциальных команд Карлссона, нового решения нет."
-    },
-    {
-     "id": "dailyfaceoff:ews-is-there-trade-market-jordan-binnington-st-louis-blues-joel-hofer-nhl-rumors",
-     "why": "Обсуждение возможного обмена без новой информации о переговорах."
-    },
-    {
-     "id": "sportsnet:nhl-video-oilers-babcock-on-walman-returning-to-lineup-i-expect-him-to-be-good",
-     "why": "Комментарий после тренировки, уступает объявленному обмену."
-    },
-    {
-     "id": "sportsnet:l-video-how-adjusting-to-the-league-turned-stars-forward-johnstons-season-around",
-     "why": "Анализ формы без нового события."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-the-oilers-could-use-more-depth-scoring-html",
-     "why": "Анализ глубины состава без решения клуба."
-    },
-    {
-     "id": "sportsnet:l-video-very-proud-to-be-penguin-karlsson-explains-comment-made-about-motivation",
-     "why": "Реакция на уже рассмотренное интервью."
-    },
-    {
-     "id": "thehockeynews:r-hiller-is-fired-by-maple-leafs-the-sooner-mckenna-can-develop-into-a-superstar",
-     "why": "Мнение об увольнении, клуб не объявлял решения."
-    },
-    {
-     "id": "espn:50795666",
-     "why": "Тема Карлссона уже рассмотрена."
-    },
-    {
-     "id": "dailyfaceoff:news-pittsburgh-penguins-owen-pickering-out-six-months-shoulder-surgery-nhl",
-     "why": "Подтверждённая операция игрока фарм-клуба, два более значимых повода."
-    },
-    {
-     "id": "nhl:chicago-blackhawks-patrick-kane-hopes-to-return-from-injury-at-nhl-global-series-germany-x9678",
-     "why": "Выход Кейна пока не подтверждён."
-    }
-   ],
-   "note": "Участие Швейцарии подтверждено руководителем федерации. Обмен защитников подтверждён обоими клубами и идёт на сайт. Клубы не раскрыли условия повышения выбора. Итоговые клипы игрового дня 15 декабря уже опубликованы, новый день ещё впереди."
-  },
-  {
    "t": "2026-12-17T01:24:12Z",
    "status": "ok",
    "picked": [],
@@ -1295,6 +1228,36 @@
    ],
    "skipped": [],
    "why": "Срочно: официальное решение клуба по действующему обладателю «Харт Трофи», подтверждено НХЛ. По вопросу Льва."
+  },
+  {
+   "t": "2026-12-31T06:26:05Z",
+   "status": "ok",
+   "picked": [
+    "nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game",
+    "nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic"
+   ],
+   "skipped": [
+    {
+     "id": "dailyfaceoff:news-los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point",
+     "why": "ушло в новости сайта и подпись канала"
+    },
+    {
+     "id": "dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request",
+     "why": "отстранение уже было в канале, на сайте — в новостях дня"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-evgeni-malkin-hopes-to-play-beyond-this-season-html",
+     "why": "повтор вчерашней новости"
+    },
+    {
+     "id": "sportsnet:nhl-article-devil-place-anton-silaev-on-injured-reserve-recall-ethan-edwards",
+     "why": "в новостях сайта"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-oilers-recall-josh-brown-place-shakir-mukhamadullin-on-ir-html",
+     "why": "в новостях сайта"
+    }
+   ]
   }
  ]
 }
