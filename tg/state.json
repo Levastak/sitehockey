@@ -384,7 +384,9 @@
   "am:2026-12-30": "2026-12-31T06:26:49Z",
   "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic": "2026-12-31T09:57:51Z",
   "stars:2026-12-30": "2026-12-31T09:57:51Z",
-  "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request": "2026-12-31T15:12:28Z"
+  "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request": "2026-12-31T15:12:28Z",
+  "video:2026-12-30:russian_goal:6410341277112": "2026-12-31T16:38:44Z",
+  "number:2026-12-30": "2026-12-31T16:38:44Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-rangers-activate-pavel-dorofeyev-html": [
@@ -1541,9 +1543,15 @@
   ],
   "feed:dailyfaceoff:a-kucherov-tampa-bay-lightning-nhlpa-review-suspension-without-pay-trade-request": [
    1169
+  ],
+  "video:2026-12-30:russian_goal:6410341277112": [
+   1170
+  ],
+  "number:2026-12-30": [
+   1171
   ]
  },
- "last_post": "2026-12-31T15:12:31.419057+00:00",
+ "last_post": "2026-12-31T16:39:56.791794+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1565,10 +1573,6 @@
   "fetch_fail:2026-12-18T11:40:17Z": "2026-12-18"
  },
  "num_hist": [
-  [
-   "team_distance",
-   "STL,WPG"
-  ],
   [
    "goalie_hd",
    "CAR"
@@ -1592,6 +1596,10 @@
   [
    "pressure_no_goals",
    "DET"
+  ],
+  [
+   "goalie_hd",
+   "OTT"
   ]
  ],
  "video_clips": {
@@ -1689,7 +1697,8 @@
   "6410262654112": "2026-12-29T20:56:31Z",
   "6410300876112": "2026-12-30T16:25:18Z",
   "6410295158112": "2026-12-30T17:57:53Z",
-  "6410292314112": "2026-12-30T20:25:39Z"
+  "6410292314112": "2026-12-30T20:25:39Z",
+  "6410341277112": "2026-12-31T16:38:44Z"
  },
  "urgent_news": [
   "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
