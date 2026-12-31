@@ -1,14 +1,8 @@
 {
- "t": "2026-12-31T20:40:18Z",
+ "t": "2026-12-31T21:16:40Z",
  "mode": "batch",
- "ok": [
-  "лента: 250 историй, новых 36; Sportsnet 87, NHL.com 76, Daily Faceoff 38, ProHockeyRumors 20, The Hockey News 14, RMNB 12, espn.com 2, nhl.com 1",
-  "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight",
-  "gl:2026-12-31:1"
- ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "ok": [],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-30",
@@ -58,7 +52,7 @@
   {
    "key": "gl:2026-12-31:1",
    "due": "31.12 20:00",
-   "done": false
+   "done": true
   },
   {
    "key": "vsm:2026-12-31",
@@ -68,11 +62,6 @@
   {
    "key": "video:2026-12-30:russian_goal:6410341277112",
    "due": "31.12 11:00",
-   "done": true
-  },
-  {
-   "key": "feed:nhl:nhl-on-tap-news-and-notes-december-28-2026",
-   "due": "28.12 18:51",
    "done": true
   },
   {
@@ -138,6 +127,16 @@
   {
    "key": "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight",
    "due": "31.12 18:51",
+   "done": true
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-nikita-kucherov-prefers-rental-trade-not-interested-in-extension",
+   "due": "01.01 00:16",
+   "done": false
+  },
+  {
+   "key": "final:2026-12-31",
+   "due": "01.01 00:16",
    "done": false
   }
  ]
