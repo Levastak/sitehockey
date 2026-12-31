@@ -1,37 +1,35 @@
 {
- "t": "2026-12-30T23:17:01Z",
+ "t": "2026-12-31T06:26:49Z",
  "mode": "batch",
- "ok": [],
+ "ok": [
+  "feed:nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game",
+  "am:2026-12-30"
+ ],
  "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-29",
-   "due": "30.12 09:45",
-   "done": true
-  },
-  {
-   "key": "stars:2026-12-29",
-   "due": "30.12 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-29",
-   "due": "30.12 11:30",
+   "key": "am:2026-12-30",
+   "due": "31.12 09:45",
    "done": false
   },
   {
-   "key": "number:2026-12-29",
-   "due": "30.12 12:00",
+   "key": "stars:2026-12-30",
+   "due": "31.12 10:45",
    "done": false
   },
   {
-   "key": "news:https://www.sportsnet.ca/nhl/article/devils-anton-silaev-taken-to-hospital-after-hit-from-mammoths-jack-mcbain/",
-   "due": "30.12 13:30",
-   "done": true
+   "key": "rus:2026-12-30",
+   "due": "31.12 11:30",
+   "done": false
   },
   {
-   "key": "col:«Каролина» живёт в чужой зоне. Это не только красивая цифра",
-   "due": "30.12 15:00",
+   "key": "number:2026-12-30",
+   "due": "31.12 12:00",
+   "done": false
+  },
+  {
+   "key": "col:522 матча — и ровная ничья с рынком",
+   "due": "31.12 15:00",
    "done": false
   },
   {
@@ -40,44 +38,29 @@
    "done": true
   },
   {
-   "key": "game:2026-12-30:2026020637",
-   "due": "30.12 19:00",
+   "key": "game:2026-12-31:2026020644",
+   "due": "31.12 19:00",
    "done": false
   },
   {
-   "key": "gl:2026-12-30:0",
-   "due": "30.12 19:30",
-   "done": true
-  },
-  {
-   "key": "vsm:2026-12-30",
-   "due": "30.12 20:00",
+   "key": "gl:2026-12-31:0",
+   "due": "31.12 19:30",
    "done": false
   },
   {
-   "key": "video:2026-12-29:late_equalizer:6410300876112",
-   "due": "30.12 11:00",
-   "done": true
+   "key": "gl:2026-12-31:1",
+   "due": "31.12 20:00",
+   "done": false
   },
   {
-   "key": "video:2026-12-29:russian_goal:6410295158112",
-   "due": "30.12 14:30",
-   "done": true
+   "key": "vsm:2026-12-31",
+   "due": "31.12 20:30",
+   "done": false
   },
   {
-   "key": "video:2026-12-29:russian_goal:6410292314112",
-   "due": "30.12 17:30",
-   "done": true
-  },
-  {
-   "key": "feed:sportsnet:nhl-video-saturday-headlines-clarity-on-canadiens-demidov-could-be-coming-soon",
-   "due": "27.12 18:12",
-   "done": true
-  },
-  {
-   "key": "feed:prohockeyrumors:2026-12-injury-notes-malkin-arvidsson-vilmanis-html",
-   "due": "27.12 18:52",
-   "done": true
+   "key": "video:2026-12-30:russian_goal:6410341277112",
+   "due": "31.12 11:00",
+   "done": false
   },
   {
    "key": "feed:nhl:gavin-mckenna-watch-1st-pick-in-2026-draft-scoreless-in-past-six-games",
@@ -145,8 +128,13 @@
    "done": true
   },
   {
-   "key": "final:2026-12-30",
-   "due": "31.12 01:31",
+   "key": "feed:nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game",
+   "due": "31.12 09:26",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
+   "due": "31.12 10:06",
    "done": false
   }
  ]
