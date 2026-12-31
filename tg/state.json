@@ -390,7 +390,8 @@
   "news:https://www.dailyfaceoff.com/news/los-angeles-kings-artemi-panarin-registers-1000th-career-nhl-point": "2026-12-31T18:05:32Z",
   "col:522 матча — и ровная ничья с рынком": "2026-12-31T18:05:32Z",
   "feed:nhl:utah-mammoth-karel-vejmelka-drive-carries-him-to-winter-classic-spotlight": "2026-12-31T20:40:18Z",
-  "gl:2026-12-31:1": "2026-12-31T20:40:18Z"
+  "gl:2026-12-31:1": "2026-12-31T20:40:18Z",
+  "feed:sportsnet:nhl-article-nikita-kucherov-prefers-rental-trade-not-interested-in-extension": "2026-12-31T23:11:33Z"
  },
  "messages": {
   "feed:prohockeyrumors:2026-11-rangers-activate-pavel-dorofeyev-html": [
@@ -1565,9 +1566,12 @@
   ],
   "gl:2026-12-31:1": [
    1175
+  ],
+  "feed:sportsnet:nhl-article-nikita-kucherov-prefers-rental-trade-not-interested-in-extension": [
+   1176
   ]
  },
- "last_post": "2026-12-31T20:42:01.111570+00:00",
+ "last_post": "2026-12-31T23:11:46.489719+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
