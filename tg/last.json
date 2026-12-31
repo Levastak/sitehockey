@@ -1,16 +1,19 @@
 {
- "t": "2026-12-31T06:26:49Z",
+ "t": "2026-12-31T09:57:51Z",
  "mode": "batch",
  "ok": [
-  "feed:nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game",
-  "am:2026-12-30"
+  "лента: 250 историй, новых 3; Sportsnet 83, NHL.com 71, Daily Faceoff 40, ProHockeyRumors 27, RMNB 15, The Hockey News 12, nhl.com 1, espn.com 1",
+  "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
+  "stars:2026-12-30"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-30",
    "due": "31.12 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-30",
@@ -130,7 +133,7 @@
   {
    "key": "feed:nhl:erik-karlsson-time-with-penguins-could-be-near-end-on-cusp-of-1-200th-nhl-game",
    "due": "31.12 09:26",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:nhl:utah-mammoth-logan-cooley-joins-all-star-skills-on-eve-of-winter-classic",
