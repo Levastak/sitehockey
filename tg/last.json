@@ -1,8 +1,13 @@
 {
- "t": "2027-01-01T22:05:34Z",
+ "t": "2027-01-01T23:16:21Z",
  "mode": "batch",
- "ok": [],
- "fail": [],
+ "ok": [
+  "лента: 250 историй, новых 15; Sportsnet 83, NHL.com 74, Daily Faceoff 37, ProHockeyRumors 23, RMNB 15, The Hockey News 14, nhl.com 2, foxsports.com 1",
+  "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings"
+ ],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-31",

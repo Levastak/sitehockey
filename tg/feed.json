@@ -1,6 +1,244 @@
 {
-"t": "2027-01-01T21:21:08Z",
+"t": "2027-01-01T23:16:29Z",
 "items": [
+{
+"id": "sportsnet:hockey-nhl-games-8454def6-972f-4ee8-8aa3-7a82dbcb20ed",
+"source": "Sportsnet",
+"title": "NHL on Sportsnet: Wild vs. Penguins",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2027/01/Untitled-Design-97.jpg",
+"url": "https://www.sportsnet.ca/hockey/nhl/games/8454def6-972f-4ee8-8aa3-7a82dbcb20ed",
+"time": "2027-01-01T23:13:18Z",
+"kind": "story",
+"tags": [],
+"body": null
+},
+{
+"id": "nhl:montreal-canadiens-florida-panthers-game-preview-january-2-2027",
+"source": "NHL.com",
+"title": "Canadiens at Panthers projected lineups",
+"summary": "CANADIENS (21-13-8) at PANTHERS (24-11-6)\n1 p.m. ET; SCRIPPS, TVAS, TSN2\nCanadiens projected lineup\nCole Caufield -- Nick Suzuki -- Zachary Bolduc\nAlex Newhook -- Phillip Danault -- Oliver Kapanen\nChris Kreider -- Jake Evans -- Josh Anderson\nFlorian Xhekaj -- Owen Beck -- Brett Berard\nLane Hutson -- Noah",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1730403928/prd/aurnqouhfqizkuxylfkw",
+"url": "https://www.nhl.com/news/montreal-canadiens-florida-panthers-game-preview-january-2-2027",
+"time": "2027-01-01T23:10:34.826Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"game-preview",
+"teamid-8",
+"teamid-13",
+"gameid-2026020656"
+],
+"body": "Injured: Alexandre Texier (upper body), Dylan Larkin (lower body), Juraj Slafkovsky (lower body), Ivan Demidov (ankle surgery), Kaiden Guhle (upper body) Neither team will hold a morning skate Saturday. … Texier, a forward, did not play in a 4-1 win against the Tampa Bay Lightning on Thursday. He will likely be a game-time decision. … Markstrom will start after Schmid made 23 saves in a 4-3 shootout loss at the Nashville Predators on Friday. … Gudas, a defenseman, played in Nashville after being a healthy scratch for eight straight games. Kulikov is expected to replace him."
+},
+{
+"id": "sportsnet:nhl-article-oliver-moore-drew-commesso-help-blackhawks-beat-bruins",
+"source": "Sportsnet",
+"title": "Oliver Moore, Drew Commesso help Blackhawks beat Bruins",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2027/01/Untitled-Design-10-1.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/oliver-moore-drew-commesso-help-blackhawks-beat-bruins/",
+"time": "2027-01-01T23:07:44Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "CHICAGO — Oliver Moore scored twice in the second period, and the Chicago Blackhawks held off the Boston Bruins for a 3-2 win on Friday. Patrick Kane also scored for last-place Chicago, which improved to 3-2 in its last five games. Frank Nazar had two assists. Drew Commesso made 28 saves for the Blackhawks in his first career game against his hometown team. Commesso, 24, was born in Norwell, Massachusetts, about 25 miles south of Boston, and he played for Boston University. Marat Khusnutdinov and Frederic Brunet scored for Boston in its eighth loss in 11 games. Jeremy Swayman stopped 25 shots in his first game since Dec. 22. Boston closed to 3-2 when Brunet converted a 2-on-1 rush with JJ Peterka at 4:51 of the third period. It was the defenseman's second goal in 27 career games. The Bruins spent much of the last part of the third in their offensive zone. Swayman was pulled with 1:28 left, but the Blackhawks held on. Chicago jumped in front when Kane slid home a rebound 42 seconds into the second. It was the first goal since Nov. 21 for Kane, who has been battling a lower-body injury. Khusnutdinov responded for Boston, tying it at 1 with a nifty move at 3:47. It was his eighth of the season. The Blackhawks then opened a 3-1 lead on two straight goals by Moore from the same area in the right circle off passes from Nazar. Moore has five goals and two assists during a five-game point streak. Blackhawks: At Dallas on Saturday night for the opener of a five-game trip."
+},
+{
+"id": "nhl:boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
+"source": "NHL.com",
+"title": "Moore scores twice, Blackhawks hold off Bruins",
+"summary": "CHICAGO -- Oliver Moore scored two goals to help the Chicago Blackhawks to a 3-2 victory against the Boston Bruins at United Center on Friday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/n7sjr8rq8a3sj0ecra7g",
+"url": "https://www.nhl.com/news/boston-bruins-chicago-blackhawks-game-recap-january-1-2027",
+"time": "2027-01-01T23:00:07.687Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"news",
+"game-recap",
+"gameid-2026020651",
+"teamid-6",
+"teamid-16"
+]
+},
+{
+"id": "sportsnet:nhl-article-steven-stamkos-scores-shootout-winner-as-predators-defeat-panthers",
+"source": "Sportsnet",
+"title": "Steven Stamkos scores shootout winner as Predators defeat Panthers",
+"summary": "",
+"image": "https://www.sportsnet.ca/wp-content/uploads/2027/01/Untitled-Design-10.jpg",
+"url": "https://www.sportsnet.ca/nhl/article/steven-stamkos-scores-shootout-winner-as-predators-defeat-panthers/",
+"time": "2027-01-01T22:51:23Z",
+"kind": "story",
+"tags": [
+"news"
+],
+"body": "NASHVILLE, Tenn. — Steven Stamkos scored in the fifth round of the shootout to lead the Nashville Predators to a 4-3 victory over the Florida Panthers on Friday. Vitali Pinchuk, Nils Hoglander and Alex Kerfoot scored and Justus Annunen made 35 saves in regulation and overtime for the Predators, winners of three of four. Kerfoot also scored in the shootout. Carter Verhaeghe and Matthew Tkachuk each had a goal and an assist, Anton Lundell also scored a goal and Akira Schmid made 23 saves for the Panthers, whose three-game win streak ended. It was the second meeting of the week between the teams, with Monday's game in Florida extending to overtime as well. It was the third game in a row for both teams that went beyond regulation time. Pinchuk scored the game’s first goal at 3:27 of the opening period. Verhaeghe answered 17 seconds later from the left circle that beat Annunen high on the near side. Hoglander made it 2-1 at 5:01 of the first, converting from the low slot off a Shane Wright pass. Kerfoot’s power-play goal with seven seconds remaining in the first sent the Predators into the first intermission with a 3-2 lead. He has points in five-straight games. Tkachuk tied it once again at 2:59 of the third from the low slot off a pass from Verhaeghe. Panthers captain Aleksander Barkov was held without a point, ending his 11-game point streak, which tied a career high. Predators centre Ryan O’Reilly missed his first game of the season due to a family medical matter. The team announced that he is expected to rejoin the club soon."
+},
+{
+"id": "dailyfaceoff:news-alex-killorn-lower-body-injury-anaheim-ducks-nhl-news-new-jersey-devils",
+"source": "Daily Faceoff",
+"title": "Ducks’ Alex Killorn exits game with lower-body injury",
+"summary": "Killorn left the game against New Jersey after logging just 17 seconds of ice time.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2027/01/2026-11-21T233256Z_1295888736_MT1USATODAY30419532_RTRMADP_3_NHL-ANAHEIM-DUCKS-AT-UTAH-MAMMOTH-scaled.jpg",
+"url": "https://www.dailyfaceoff.com/news/alex-killorn-lower-body-injury-anaheim-ducks-nhl-news-new-jersey-devils",
+"time": "2027-01-01T22:45:52Z",
+"kind": "story",
+"tags": [
+"Quick Hits"
+],
+"body": "Add to Preferred Sources The Anaheim Ducks have confirmed that winger Alex Killorn will not return to Friday’s game against the New Jersey Devils after exiting with a lower-body injury in the first period. Killorn, 37, logged just 17 seconds of ice time in Friday’s game at the Honda Center before heading down the tunnel to the Ducks’ locker room after getting awkwardly tangled up with a Devils skater. The Ducks confirmed that Killorn would not return as the second period was getting underway. Entering the game against New Jersey, Killorn had collected seven goals and 16 points in 41 games with the Ducks to begin the 2026-27 regular season. The 6’1″ winger is under contract through the end of the year at a $6.25 million cap hit. The Ducks trailed the Devils 1-0 after two periods of play in Anaheim on Friday, with Timo Meier scoring the lone goal. The Ducks originally signed Killorn to a four-year deal as an unrestricted free agent from the Tampa Bay Lightning in 2023. The Halifax product has compiled years of 18, 19, and 15 goals since joining the Ducks and has settled into more of a checking role this season. A third-round pick (No. 77 overall) of the Lightning in the 2007 NHL Draft, Killorn spent four seasons at Harvard University before turning pro with the AHL’s Norfolk Admirals in 2012. He subsequently debuted with the Lightning in the 2012-13 season. Killorn appeared in 11 seasons with the Lightning to begin his NHL career, helping the club reach the Stanley Cup Final in 2015, 2020, 2021, and 2022, winning the middle two. He reached the 25-goal mark on three separate occasions with Tampa Bay. In 1,073 career games over 15 NHL seasons with the Lightning and Ducks, Killorn has collected 257 goals and 588 points. He’s added 41 goals and 86 points in 152 playoff contes"
+},
+{
+"id": "nhl:florida-panthers-nashville-predators-game-recap-january-1-2027",
+"source": "NHL.com",
+"title": "Annunen, Predators top Panthers in shootout to extend point streak",
+"summary": "NASHVILLE -- Justus Annunen made 35 saves and stopped four of five in the shootout, and the Nashville Predators extended their point streak to seven games with a 4-3 win against the Florida Panthers at Bridgestone Arena on Friday.",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/ctwgjp7s5ktqauhjlcqg",
+"url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-recap-january-1-2027",
+"time": "2027-01-01T22:25:22.787Z",
+"kind": "recap",
+"tags": [
+"2026-27",
+"nhl",
+"nhl-created",
+"gameid-2026020650",
+"teamid-13",
+"teamid-18",
+"news",
+"game-recap"
+]
+},
+{
+"id": "prohockeyrumors:2027-01-sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl-html",
+"source": "ProHockeyRumors",
+"title": "Sharks Activate Yaroslav Askarov, Assign Eric Comrie To AHL",
+"summary": "The San Jose Sharks have activated goaltender Yaroslav Askarov off injured reserve and assigned Eric Comrie to AHL San Jose.",
+"image": "https://cdn.prohockeyrumors.com/files/2026/09/2026-03-04T040145Z_1031735428_MT1USATODAY28394193_RTRMADP_3_NHL-MONTREAL-CANADIENS-AT-SAN-JOSE-SHARKS-1024x683.jpg",
+"url": "https://www.prohockeyrumors.com/2027/01/sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl.html",
+"time": "2027-01-01T22:14:06Z",
+"kind": "story",
+"tags": [
+"AHL",
+"San Jose Sharks",
+"Transactions",
+"Eric Comrie",
+"Yaroslav Askarov"
+],
+"body": "Register Login Sharks Activate Yaroslav Askarov, Assign Eric Comrie To AHL By Brian La Rose | at January 1, 2027 4:14 pm The Sharks now have their regular goalie tandem back in place. Before their game today against Philadelphia, the team announced ( Twitter link ) that they’ve activated goaltender Yaroslav Askarov off injured reserve. To make room on the roster, netminder Eric Comrie has been sent to AHL San Jose. Askarov missed the last couple of weeks with a hand injury. He was moved to week-to-week status not too long ago but clearly, he didn’t wind up missing an extended amount of time. The 24-year-old is in his second full NHL season. Askarov’s rookie campaign was a rocky one and this one hasn’t been much better through the first half of the campaign. While he has shaved more than a quarter of a goal per game off his GAA, it still checks in at 3.35, which is below league average. Meanwhile, he has added three points to his save percentage, although it only sits at .887, also below league average. For a highly touted young netminder on a team that came into the season with legitimate playoff aspirations, Askarov hasn’t lived up to those expectations just yet. It’s fair to say that they will need further improvements over the second half of the season if they’re going to secure their first postseason appearance since 2019. As for Comrie, he was brought up when Askarov landed on IR and made one appearance, one that saw him allow five goals on 25 shots. He signed a two-year, $2.3MM deal with the Sharks last summer to serve as their third-string netminder and has spent most of the season with the Barracuda. In 17 appearances with them this season, he has a 3.69 GAA with an. 868 SV%.",
+"og_tried": true
+},
+{
+"id": "thehockeynews:valry-for-us-czechias-michal-orsulak-embracing-the-villain-role-at-world-juniors",
+"source": "The Hockey News",
+"title": "'I Don't Think It's A Rivalry For Us': Czechia's Michal Orsulak Embracing The Villain Role At World Juniors",
+"summary": "Czechia goaltender Michal Orsulak wasn't afraid of the spotlight in a hostile environment against Canada on New Year's Eve.",
+"image": "https://deweb-519a7.b-cdn.net/post-images/ba53a7bb-7d8c-4015-9481-12236dc668bd.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/i-dont-think-its-a-rivalry-for-us-czechias-michal-orsulak-embracing-the-villain-role-at-world-juniors",
+"time": "2027-01-01T22:10:06Z",
+"kind": "story",
+"tags": [],
+"body": "Photo: Tristen Vallee 'I Don't Think It's A Rivalry For Us': Czechia's Michal Orsulak Embracing The Villain Role At World Juniors Czechia goaltender Michal Orsulak wasn't afraid of the spotlight in a hostile environment against Canada on New Year's Eve. Jim Parsons Partner Jan 1, 2027 10:10 PM Updated Jan 1, 2027 10:18 PM EDMONTON — Michal Orsulak had a motivated Team Canada firing shots at him and a Rogers Place crowd booing his every touch. It sounds like an unpleasant experience, but he says he enjoyed it. The Czechia goaltender was at the centre of a heated New Year's Eve clash Thursday, which Canada won 5-1 in the final game of group stage action at the World Junior Championship. The animosity between the crowd and Orsulak began in the first period, feeling he had embellished a play that led to a penalty against Caleb Desnoyers. To the home crowd, the minor embellishment was more like bad theatre and it didn’t go unnoticed, to say the least. Boos echoed throughout Rogers Place, Vancouver Canucks coach Manny Malhotra was caught on the broadcast in shock with the call, and the live fans turned hostile, chanting \"Oruslak!\" as the game rolled along. \"I love playing like this crowd,\" Orsulak said. \"This is keeping me in the game, and after I'm feeling good.\" More Videos Th was action between the whistles, too. Orsulak blew a kiss at Desnoyers in the first period, and said it came after Canadian players needled him about his glove. \"They told me I have a shaky glove,\" he said, insisting that \"my glove isn't shaky.\" Meanwhile, Desnoyers had his own cheerful account of the exchange. \"I was just wishing him a happy new year,\" he said with a smirk on his face. Team Canada goaltender Jack Ivankovic , at the other end, stayed out of it. \"It doesn't really bother me at all. I d"
+},
+{
+"id": "dailyfaceoff:ex-gallant-calgary-flames-wranglers-nhl-signing-winnipeg-jets-tyrel-bauer-klapka",
+"source": "Daily Faceoff",
+"title": "Flames sign Alex Gallant to one-year, two-way contract",
+"summary": "Gallant has served as the Flames’ minor-league enforcer for the last eight seasons.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2027/01/54204793306_33c1ac5fe4_k.jpg",
+"url": "https://www.dailyfaceoff.com/news/alex-gallant-calgary-flames-wranglers-nhl-signing-winnipeg-jets-tyrel-bauer-klapka",
+"time": "2027-01-01T22:09:21Z",
+"kind": "story",
+"tags": [
+"Quick Hits"
+],
+"body": "Add to Preferred Sources Credit: Mike Zitek/Coachella Valley Firebirds The Calgary Flames announced Friday that they have agreed to terms on a two-way NHL contract with forward Alex Gallant for the rest of the 2026-27 season. Gallant, 34, has spent the past eight seasons in the Flames’ minor-league system, playing three years with the Stockton Heat and five with the Calgary Wranglers. The 5’11” left wing has two goals and 33 penalty minutes in 23 AHL games with the Wranglers this season. According to the Flames, Gallant’s contract carries an NHL cap hit of $850,000. In a corresponding roster move, the Flames placed winger Adam Klapka — who was injured on Thursday in a fight with Winnipeg Jets defenseman Tyrel Bauer — on their injured reserve list on Friday. One of the sport’s most prolific fighters despite his short stature, Gallant has amassed 1,364 penalty minutes in just 450 career AHL games. The Summerside, PEI product is now on the Flames’ active roster and could make his NHL debut in Saturday’s rematch against the Jets in Winnipeg. An undrafted player, Gallant played various levels of junior hockey — most notably with the Prince Edward Island Rocket in the 2011-12 season — before turning pro with the SPHL’s Columbus Cottonmouths in 2013-14. He subsequently spent parts of two seasons in the ECHL before finally making it to the AHL with the San Jose Barracuda in 2015-16. Gallant bounced between the Barracuda, Syracuse Crunch, and Chicago Wolves over parts of four seasons to begin his AHL career before latching on with the Heat in 2019-20. He set career highs with five goals and eight points in 43 games in his first season with Stockton; two years later, he appeared in 11 playoff games as the Heat reached the AHL’s Western Conference Final. Named an alternate captain"
+},
+{
+"id": "rmnb:01-penguins-evgeni-malkin-healthy-scratch-missed-team-meeting-new-years-day-wild",
+"source": "RMNB",
+"title": "Penguins scratch Evgeni Malkin for New Year’s Day game against Wild after he misses team meeting",
+"summary": "Evgeni Malkin’s 2027 is off to an inauspicious start. The Pittsburgh Penguins announced Friday that the 40-year-old Russian would be a healthy scratch against the Minnesota Wild after missing a team meeting on New Year’s Day. The team did not elaborate on why the star winger missed the meeting. “Forward Evgeni Malkin will not dress",
+"image": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2026/10/file-evgeni-malkin-penguins-aland-3823.jpg?fit=1200%2C800&ssl=1&original",
+"url": "https://russianmachineneverbreaks.com/2027/01/01/penguins-evgeni-malkin-healthy-scratch-missed-team-meeting-new-years-day-wild/",
+"time": "2027-01-01T21:48:29Z",
+"kind": "story",
+"tags": [
+"News",
+"Evgeni Malkin",
+"featured",
+"Pittsburgh Penguins",
+"Suspension"
+],
+"body": "Facebook icon Twitter icon Reddit icon Copy icon Link Copied Follow RMNB on Google Evgeni Malkin ’s 2027 is off to an inauspicious start. The Pittsburgh Penguins announced Friday that the 40-year-old Russian would be a healthy scratch against the Minnesota Wild after missing a team meeting on New Year’s Day. The team did not elaborate on why the star winger missed the meeting. “Forward Evgeni Malkin will not dress tonight versus the Minnesota Wild due to missing a team meeting earlier today, per team policy,” Penguins PR wrote on X . Forward Evgeni Malkin will not dress tonight versus the Minnesota Wild due to missing a team meeting earlier today, per team policy. pic.twitter.com/Ksrcs9WOEA Malkin’s absence opened the door for Atley Calvert to draw into the lineup after being a healthy scratch against the Ottawa Senators on New Year’s Eve. The Penguins listed Calvert on their fourth line alongside Elmer Soderblom and Connor Dewar. Malkin had only just returned to the Penguins’ lineup Tuesday against the Carolina Hurricanes after missing three games due to an upper-body injury. He recorded an assist in each of his first two games back. Earlier this week, the 40-year-old forward expressed interest in potentially extending his NHL career for a 22nd season while reflecting on recently playing in his 1,300th career game. Despite his age, Malkin remains one of Pittsburgh’s most productive offensive players, tallying 33 points (11g, 22a) in 33 games this season, tied for the team lead in scoring Pittsburgh is playing the second half of a back-to-back tonight and will next face the Edmonton Oilers on Sunday. Facebook icon Instagram icon Twitter icon TikTok icon Youtube icon RMNB is not associated with the Washington Capitals; Monumental Sports, the NHLPA, the NHL, or its proper",
+"og_tried": true
+},
+{
+"id": "prohockeyrumors:2027-01-hurricanes-sign-kurban-limatov-to-entry-level-deal-html",
+"source": "ProHockeyRumors",
+"title": "Hurricanes Sign Kurban Limatov To Entry-Level Deal",
+"summary": "The Carolina Hurricanes signed 2025 draft pick Kurban Limatov to a three-year, entry-level contract on Thursday.",
+"image": "https://cdn.prohockeyrumors.com/files/2026/01/carolina-hurricanes-1024x683.jpg",
+"url": "https://www.prohockeyrumors.com/2027/01/hurricanes-sign-kurban-limatov-to-entry-level-deal.html",
+"time": "2027-01-01T21:40:43Z",
+"kind": "story",
+"tags": [
+"Carolina Hurricanes",
+"Transactions",
+"Kurban Limatov"
+],
+"body": "Register Login Hurricanes Sign Kurban Limatov To Entry-Level Deal By Brian La Rose | at January 1, 2027 3:40 pm The Hurricanes are bringing one of their defensive prospects to North America. The team announced yesterday that they’ve signed blueliner Kurban Limatov to a three-year, entry-level contract. The deal carries a cap hit of $991,250. Limatov was a third-round pick by Carolina back in 2025, going 67th overall. He spent the bulk of his draft-eligible year in the MHL, Russia’s junior league, recording 23 points in 46 games in Dynamo Moscow’s system. He also made his KHL debut with them, getting into one appearance. Last season, Limatov played exclusively at the AHL level and was a bit more productive offensively, tallying 30 points in 46 contests. However, that didn’t amount to much ice time at a higher level this season. Limatov played in a dozen MHL games, recording 11 points, while also getting three outings in with VHL St. Petersburg. However, he opted to terminate his deal a couple of weeks ago, paving the way for this agreement to materialize. It will be interesting to see how much ice time Limatov gets with AHL Chicago, which is where he has been assigned. 19-year-old blueliners don’t typically play big minutes and give the depth the Wolves have, he may find himself getting somewhat of a gradual introduction to playing at that level. Limatov’s contract is eligible to slide a year. Accordingly, if he doesn’t get into ten NHL games this season (an outcome that seems likely), his deal won’t officially begin until the 2027-28 campaign and will still have three years left on it at that time.",
+"og_tried": true
+},
+{
+"id": "nhl:new-jersey-devils-anaheim-ducks-coach-challenge",
+"source": "NHL.com",
+"title": "Coach’s Challenge: NJD @ ANA – 5:14 of the First Period",
+"summary": "Challenge Initiated By: Anaheim\nType of Challenge: Goaltender Interference\nResult: Call on the ice is overturned – No Goal New Jersey\nExplanation: The play on the ice was challenged under Rule 38 – Coach’s Challenge. Rule 38.1 states, “In all Coach’s Challenge situations, the original call on the ice will",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1707155318/prd/zydqpoaq7hfgzf7qcuji",
+"url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-coach-challenge",
+"time": "2027-01-01T21:30:25.187Z",
+"kind": "story",
+"tags": [
+"2026-27",
+"nhl-created",
+"nhl",
+"situation-room"
+],
+"body": "Explanation: The play on the ice was challenged under Rule 38 – Coach’s Challenge. Rule 38.1 states, “In all Coach’s Challenge situations, the original call on the ice will be overturned if, and only if, a conclusive and irrefutable determination can be made on the basis of video evidence that the original call on the ice was clearly not correct. If a review is not conclusive and/or there is any doubt whatsoever as to whether the call on the ice was correct, the original call on the ice will be confirmed.” Video review determined that New Jersey’s Connor Brown impaired Laurent Brossoit’s ability to play his position in the crease prior to Declan Chisholm’s goal. The decision was made in accordance with Rule 69.1 which states, in part, “Goals should be disallowed only if: (1) an attacking player, either by his positioning or by contact, impairs the goalkeeper’s ability to move freely within his crease or defend his goal.”"
+},
+{
+"id": "dailyfaceoff:news-evgeni-malkin-pittsburgh-penguins-scratched-nhl-news-minnesota-wild",
+"source": "Daily Faceoff",
+"title": "Evgeni Malkin scratched by Penguins after missing team meeting",
+"summary": "Malkin won’t play for the Penguins in their game against Minnesota on Friday.",
+"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2027/01/2026-11-29T001101Z_1220317777_MT1USATODAY30468465_RTRMADP_3_NHL-TORONTO-MAPLE-LEAFS-AT-PITTSBURGH-PENGUINS-scaled.jpg",
+"url": "https://www.dailyfaceoff.com/news/evgeni-malkin-pittsburgh-penguins-scratched-nhl-news-minnesota-wild",
+"time": "2027-01-01T21:26:37Z",
+"kind": "story",
+"tags": [
+"featured2"
+],
+"body": "Add to Preferred Sources Credit: Charles LeClaire-Imagn Images The Pittsburgh Penguins have announced that forward Evgeni Malkin will not play in their game against the Minnesota Wild on Friday night after missing a team meeting earlier in the day. Malkin, 40, leads the Penguins with 33 points (11 goals, 22 assists) in 33 games this season, but that doesn’t mean he’s exempt from the rules. The Penguins cited “team policy” in their announcement that Malkin would be scratched against Minnesota. The Penguins are scheduled to take on the Wild at PPG Paints Arena in Pittsburgh at 6:00 p.m. Eastern on Friday. Entering Friday’s action, the Penguins are currently tied with the Toronto Maple Leafs for last place in the Eastern Conference with a 15-22-3 record through 40 games. They fell 6-3 on the road against the Ottawa Senators on Thursday, with Malkin recording an assist in the loss. As the Penguins have languished near the bottom of the standings, Malkin’s name has been a constant in trade rumors and speculation throughout the 2026-27 season. The 6’3″ center is under contract through the end of the year at a $5.5 million cap hit, with up to $3.5 million in additional performance bonuses. The Penguins originally selected Malkin with the No. 2 overall pick in the 2004 NHL Draft. The Magnitogorsk product has spent his entire NHL career to date in Pittsburgh, winning the Calder Memorial Trophy as the league’s top rookie in 2006-07 and helping the Penguins win the Stanley Cup in 2009, 2016, and 2017. Malkin has served as an alternate captain in Pittsburgh since the 2008-09 season and has formed a strong partnership with Sidney Crosby, although he’s played some of his best hockey during Crosby’s occasional absences from the lineup. He won both the Hart Memorial Trophy and the Ted "
+},
+{
+"id": "thehockeynews:-dont-look-now-but-the-washington-capitals-might-finally-be-a-stanley-cup-threat",
+"source": "The Hockey News",
+"title": "Don't Look Now, But The Washington Capitals Might Finally Be A Stanley Cup Threat",
+"summary": "After starting out the year slow, the Washington Capitals have emerged as a legitimately scary squad. Can Washington maintain their current hot streak, or is regression coming for them?",
+"image": "https://deweb-519a7.b-cdn.net/post-images/6ae92dd2-7428-4b2f-bfe2-9171fc2ee0a3.jpeg",
+"url": "https://thehockeynews.com/news/latest-news/dont-look-now-but-the-washington-capitals-might-finally-be-a-stanley-cup-threat",
+"time": "2027-01-01T21:23:06Z",
+"kind": "story",
+"tags": [],
+"body": "Don't Look Now, But The Washington Capitals Might Finally Be A Stanley Cup Threat Brad Penner-Imagn Images Jan 1, 2027 9:23 PM Updated Jan 1, 2027 9:27 PM At the start of the season, big things were predicted for the Washington Capitals . It was all based on a blockbuster of a summer, in which the team acquired Alex Tuch, Jordan Kyrou, Boone Jenner and so much more. The new additions led The Hockey News to proclaim that Washington had the best off-season of any NHL team . And whether you were a fan or not, the feeling was that the Capitals were a legitimate Stanley Cup threat. And then the season actually began, and the Caps limped out of the gates with a .500 record through most of the first two months. More Videos But since then, it's been a tale of two teams. Since Nov. 24 onwards, Washington has the NHL’s second-best points-percentage, going 13-4-0 in its past 17 games to climb into fourth place in the Metropolitan Division, only three points behind the third-place New York Islanders and fourth-place New York Rangers . In the past month, only the Carolina Hurricanes have a better goals-for average and goals-against average. From here, it looks like we are finally seeing the team that many pundits predicted the Capitals would become. The only question is whether this hot streak is sustainable or whether it will be followed by another slump? Certainly, Washington has benefitted from some younger players who have stepped up in this hot streak. Breakout rookie defenseman Cole Hutson has posted 10 goals and 21 points in his past 17 games, and he now leads the team in scoring with 36 points in 38 games. And winger Ryan Leonard, who is 21 years old, has scored 10 goals and 23 points in his past 23 games, and now has 32 points points in 38 games. When you have youngsters pe"
+},
 {
 "id": "nhl:nhl-status-report-news-and-notes-janaury-1-2027",
 "source": "NHL.com",
@@ -3770,249 +4008,6 @@
 "Evgeni Malkin"
 ],
 "body": "Register Login Evgeni Malkin Hopes To Play Beyond This Season By Brian La Rose | at December 30, 2026 7:54 pm When veteran forward Evgeni Malkin signed a one-year deal to remain in Pittsburgh back in May, the thought was that this could be the final season of his career. It appears he has other plans. Speaking with reporters earlier this week ( video link ), Malkin indicated that he’s hoping to play another year: I can still play… I’m glad I’m still here . I’m glad I play in [the] best league in the world and just enjoy the process. I’m here every day, I’m glad to be here, and if I look [at the] past, it’s like, lots of good memories. I remember all my goals, three Cups. I also thank my teammates. This organization is always good to me, to my family. And again, I’m still here. I hope I play, like, maybe one more year but we’ll see. The 40-year-old is in his 21st NHL season, all spent with the Penguins, who drafted him second overall back in 2004. However, with a three-team trade list due by mid-January (though not in effect until February) and the fact that Pittsburgh is heading toward being a seller this season, there have been questions about his future with the franchise. To that end, it’s worth noting that Malkin has up to $3.5MM in performance bonuses on top of his $5.5MM base salary. $500K of that is tied up in games played but the rest is playoff-dependent: $1MM for qualifying and $500K for each round won. Any acquiring team would be taking on the playoff bonuses, which isn’t an insignificant sum on top of fitting Malkin’s salary on their books. In spite of Pittsburgh’s struggles, Malkin is having himself a solid season thus far. He has played in 32 games, picking up 11 goals and 21 assists, good for second on the team in scoring. He’s one point behind defenseman",
-"og_tried": true
-},
-{
-"id": "dailyfaceoff:news-2027-world-juniors-three-stars-hrenak-vatn-aas-saffran-shine-on-day-5",
-"source": "Daily Faceoff",
-"title": "2027 World Juniors Three Stars: Hrenák, Vatn Aas, Saffran shine on Day 5",
-"summary": "If you’re a fan of goaltenders, Wednesday’s two-game slate delivered in a big way.",
-"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/Dec-30-2027-WJC-Stars-1.jpg",
-"url": "https://www.dailyfaceoff.com/news/2027-world-juniors-three-stars-hrenak-vatn-aas-saffran-shine-on-day-5",
-"time": "2026-12-31T01:23:14Z",
-"kind": "story",
-"tags": [
-"Quick Hits"
-],
-"body": "Add to Preferred Sources There were only two games on the docket on Wednesday, but they were doozies, with Latvia and Slovakia winning their respective matchups to avoid going to the relegation round. Norway and Germany, meanwhile, will meet up at 11:00 AM ET on Jan. 2 to look to avoid getting sent back down to Division IA. Germany is off to the relegation game for the fourth straight year, while Norway is hoping to stay up in the top division for the first time ever. The eight other teams will await their quarterfinal pairings after Thursday’s four-game slate. Niklas Aaram-Olsen was excellent for Norway, scoring twice to give his team a fighting chance. But a first-period goal from Karlis Tamenieks, one in the second from Daniels Serkins and the third-period game-winner from Rūdolfs Bērzkalns ultimately gave Latvia the 3-2 victory. Norwegian goaltender Maximillian Vatn Aas stopped 33 shots sent his way, while Patriks Plūmiņš turned away 17. The Germany/Slovakia game was one of the tightest of the tournament, with Slovakia needing 34:09 and a power play to get on the board. It was there where Michal Svrcek broke Kimi Saffran’s shutout effort, giving Slovakia a sigh of relief. Tobias Tomik then scored with 13 minutes left, which made it look like Slovakia would skate away with the win. Maxim Schäfer had other plans. At 54:21, Schäfer got a rebound in front and beat Samuel Hrenák, making it 2-1. Then, with 2:14 left, Elias Schneider scored on the power play to tie things up, sending the crowd in Red Deer into an absolute frenzy. The game needed overtime to decide the victor, and that’s where Slovakia needed Luka Radivojevič. The 19-year-old defenseman blasted a shot home in the extra frame to give Slovakia the win, sending the team off to the quarterfinal. After an outsta"
-},
-{
-"id": "prohockeyrumors:2026-12-oilers-place-max-jones-on-waivers-html",
-"source": "ProHockeyRumors",
-"title": "Max Jones Clears Waivers, Assigned To AHL",
-"summary": "Wednesday: Jones cleared waivers today, Sportsnet’s Elliotte Friedman reports. As expected, he has been sent down to the Condors. Tuesday: The Edmonton Oilers are trimming a depth forward from the roster. Per a team announcement, the Oilers placed Max Jones on waivers. If he clears, they’ll assign him to the Bakersfield Condors in the AHL. […]",
-"image": "https://cdn.prohockeyrumors.com/files/2026/01/USATSI_25665028-1024x683.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/oilers-place-max-jones-on-waivers.html",
-"time": "2026-12-31T01:20:04Z",
-"kind": "insider",
-"tags": [
-"Edmonton Oilers",
-"Transactions",
-"Waivers",
-"Max Jones"
-],
-"body": "Register Login Max Jones Clears Waivers, Assigned To AHL By Brennan McClain | at December 30, 2026 7:20 pm Wednesday: Jones cleared waivers today, Sportsnet’s Elliotte Friedman reports . As expected, he has been sent down to the Condors. Tuesday: The Edmonton Oilers are trimming a depth forward from the roster. Per a team announcement , the Oilers placed Max Jones on waivers. If he clears, they’ll assign him to the Bakersfield Condors in the AHL. Jones, 28, has earned a relatively long run with Edmonton this season because of the high volume of injuries their forward corps has faced. Unfortunately, he hasn’t done much with his opportunities. In 16 games, Jones has been held scoreless with a -8 rating, while averaging 7:47 of ice time per game. He has delivered 37 hits in those appearances, but nearly every possession and defensive metric is below average. After the Oilers returned a couple of depth players, it became clear Jones would be off the roster. He has played only three games in December, being a healthy scratch for the rest of the month. If he clears and is assigned to Bakersfield, it’ll be his first AHL appearance in the 2026-27 campaign. The former first-round pick played in 39 games for the Condors last season, scoring 10 goals and 18 points with a +2 rating. In the NHL, Jones scored three goals and five points in 21 games with a +3 rating. He is signed through the remainder of the campaign on a one-year, $850K contract, and will become an unrestricted free agent at season’s end.",
-"og_tried": true
-},
-{
-"id": "dailyfaceoff:27-world-juniors-saffran-hrenak-highlight-top-standouts-from-germany-vs-slovakia",
-"source": "Daily Faceoff",
-"title": "2027 World Juniors: Saffran, Hrenák highlight top standouts from Germany vs. Slovakia",
-"summary": "Slovakia survived a late surge from Germany to win 3-2.",
-"image": "https://publish.dailyfaceoff.com/wp-content/uploads/2026/12/Germany-vs.-Sliovakia.jpg",
-"url": "https://www.dailyfaceoff.com/news/2027-world-juniors-saffran-hrenak-highlight-top-standouts-from-germany-vs-slovakia",
-"time": "2026-12-31T01:19:53Z",
-"kind": "story",
-"tags": [
-"Quick Hits"
-],
-"body": "Add to Preferred Sources Despite a late-game attack, Slovakia has managed to hold on to beat Germany 3-2 in overtime to advance to the quarterfinal of the 2027 IIHF World Junior Championship. The game was one of the tightest of the tournament, with Slovakia needing 34:09 and a power play to get on the board. It was there where Michal Svrcek broke Kimi Saffran’s shutout effort, giving Slovakia a sigh of relief. Tobias Tomik then scored with 13 minutes left, which made it look like Slovakia would skate away with the win. Maxim Schäfer had other plans. At 54:21, Schäfer got a rebound in front and beat Samuel Hrenák, making it 2-1. Then, with 2:14 left, Elias Schneider scored on the power play to tie things up, sending the crowd in Red Deer into an absolute frenzy. The game needed overtime to decide the victor, and that’s where Slovakia needed Luka Radivojevič. The 19-year-old defenseman blasted a shot home in the extra frame to give Slovakia the win, sending the team off to the quarterfinal. Here’s a look at the top performers from Wednesday night’s finale: #29 Kimi Saffran, G: After an outstanding showing against the United States, Saffran took over the crease again and didn’t disappoint. He made nine saves in the first 10 minutes as the Slovaks kept him busy early before finishing the day with 35. He’s not a huge goalie, but he’s very quick and never gives up on a play. Feels like almost every save he makes is a huge one. Saffron seems to be dialed in this week, which is great to see, given he had never started in a major international hockey game until arriving in Red Deer. #7 Carlos Händel, D (Montreal Canadiens): Händel is now tied for first in scoring among defenders with his first assist of the World Juniors. The Canadiens prospect has gotten better with every game "
-},
-{
-"id": "sportsnet:cle-prospect-of-kucherov-joining-canadiens-grows-more-plausible-after-suspension",
-"source": "Sportsnet",
-"title": "Prospect of Kucherov joining Canadiens grows more plausible after suspension",
-"summary": "After the Lightning suspended Nikita Kucherov on Wednesday, the chance that he will play for the Canadiens became much more tangible. Eric Engels breaks down the potential match between Montreal and the star forward.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177274586.jpg",
-"url": "https://www.sportsnet.ca/nhl/article/prospect-of-kucherov-joining-canadiens-grows-more-plausible-after-suspension/",
-"time": "2026-12-31T01:09:17Z",
-"kind": "story",
-"tags": [
-"Analysis"
-],
-"body": "TAMPA — Nikita Kucherov has played his last game for the Tampa Bay Lightning. Now the question is if he’ll play his next one for the Montreal Canadiens . One thing is certain: Kucherov won’t be on the ice when both teams clash on Thursday at Benchmark International Arena. On Wednesday, Lightning general manager Julien BriseBois announced the player has been suspended without pay for “recent behaviour” that “has fallen short of the standards of the organization,” and followed that up with a declaration Kucherov will “remain away from the team until a suitable trade can be arranged.” One can’t help but wonder if it’ll be to the Canadiens, who already pushed a stack of chips in to acquire Dylan Larkin from the Detroit Red Wings in November and would likely be willing to shove another decent-sized one past the rail for one of the most prolific players in the world. We’re talking about a veteran of 912 NHL games, a 33-year-old winger aging like fine wine after having collected 508 points over the last four seasons. Kucherov is a two-time Hart Trophy and Ted Lindsay Award winner and the owner of three scoring titles, and those are just his regular-season accolades. The Russian has also racked up 54 goals and 177 points in 159 playoff games and earned two Stanley Cup rings, and when you consider all that, it’s hard to imagine the Canadiens finding a more talented player to complete a top-six forward group already made up of Larkin, reigning Selke Trophy winner Nick Suzuki, recent 50-goal scorer Cole Caufield, power forward Juraj Slafkovsky, and dynamic sophomore Ivan Demidov. When Kucherov made it clear to BriseBois this would be his last season in Tampa following a long impasse in contract negotiations that left him feeling “disrespected,” several league sources indicated to "
-},
-{
-"id": "sportsnet:rticle-panthers-balinskis-scores-second-fastest-penalty-shot-goal-in-nhl-history",
-"source": "Sportsnet",
-"title": "Panthers’ Balinskis scores second-fastest penalty shot goal in NHL history",
-"summary": "Florida’s Uvis Balinskis did something Wednesday night that the NHL hasn’t seen in nearly 75 years.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Uvis-Balinskis.jpg",
-"url": "https://www.sportsnet.ca/nhl/article/panthers-balinskis-scores-second-fastest-penalty-shot-goal-in-nhl-history/",
-"time": "2026-12-31T01:00:36Z",
-"kind": "story",
-"tags": [
-"news"
-],
-"body": "SUNRISE, Fla. — Florida's Uvis Balinskis did something Wednesday night that the NHL hasn't seen in nearly 75 years. Balinskis scored on a penalty shot just 23 seconds into the Panthers' game against the Buffalo Sabres. It was the second-fastest penalty shot goal to start a game in NHL history, behind only one scored by Maurice “Rocket” Richard for the Montreal Canadiens on Jan. 1, 1952. Richard scored just 12 seconds into Montreal's game that day against Chicago in a 3-0 victory. The 30-year-old Balinskis got behind two defenders on the opening shift of the game, getting pulled down as he approached the net by the Sabres' Braden Schneider. Balinskis then beat Ukko-Pekka Luukkonen for his first goal of the season, and the first penalty-shot goal by a defenseman — excluding shootout opportunities — in Panthers history."
-},
-{
-"id": "nhl:utah-mammoth-logan-cooley-joins-nhl-all-stars-skills-event",
-"source": "NHL.com",
-"title": "Cooley of Mammoth to participate in 2027 NHL All-Stars Skills",
-"summary": "SALT LAKE CITY, Utah – The National Hockey League (NHL) and National Hockey League Players’ Association (NHLPA) today announced that Utah Mammoth forward Logan Cooley \\-- one of the many game-breaking players taking the ice in Thursday’s Discover NHL Winter Classic at Rice-Eccles Stadium -- will be a participant in",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1798678482/prd/gb1kaz10xhkm2zurndau",
-"url": "https://www.nhl.com/news/utah-mammoth-logan-cooley-joins-nhl-all-stars-skills-event",
-"time": "2026-12-31T01:00:13.833Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"press-release",
-"teamid-68",
-"playerid-8483431",
-"all-star"
-],
-"body": "Forward joins Islanders’ Schaefer, Senators’ Stutzle in event SALT LAKE CITY, Utah – The National Hockey League (NHL) and National Hockey League Players’ Association (NHLPA) today announced that Utah Mammoth forward Logan Cooley -- one of the many game-breaking players taking the ice in Thursday’s Discover NHL Winter Classic at Rice-Eccles Stadium -- will be a participant in the 2027 NHL All-Stars Skills presented by SAP. The showcase of some of the best young players in the world will take place Friday, Feb. 5, at UBS Arena, home of the New York Islanders, at 7 p.m. ET (ESPN, ESPN App, SN, Sportsnet+, TVAS). Twelve of the best young players in the game, all aged 25 and younger (as of Jan. 1, 2027), jointly selected by the NHL and NHLPA, will unleash their speed, skill and creativity in an eight-event showdown, where the winner will be crowned overall champion and take home the $1 million (USD) prize. Cooley joins previously announced participants New York Islanders defenseman Matthew Schaefer and Ottawa Senators forward Tim Stützle . Logan Cooley leads Utah in goals (19) and points (41) this season as he prepares to make his outdoor game debut in the Discover NHL Winter Classic . The Pittsburgh native, an alumnus of Sidney Crosby ’s Little Penguins Learn to Play Hockey program, scored a hat trick against Crosby and the Pittsburgh Penguins earlier this season. With 19 goals so far in 2026-27, Cooley is on the brink of becoming the ninth U.S.-born player in NHL history to reach the 20-goal mark in each of his first four seasons. The only active players on that list are Patrick Kane , Auston Matthews and Jack Eichel . Cooley factored on both the first regular-season goal in Utah history (assist) and its first playoff goal (goal). Cooley can become the first player in NHL "
-},
-{
-"id": "nhl:washington-capitals-new-york-islanders-game-recap-december-30-2026",
-"source": "NHL.com",
-"title": "Dubois gets three points, Capitals rally past Islanders for fourth straight win",
-"summary": "ELMONT, N.Y. -- Pierre-Luc Dubois scored twice and had an assist, and the Washington Capitals rallied with four unanswered goals for a 4-2 win against the New York Islanders at UBS Arena on Wednesday.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/a2rjm1ot8bgf6mqwlx4c",
-"url": "https://www.nhl.com/news/washington-capitals-new-york-islanders-game-recap-december-30-2026",
-"time": "2026-12-31T00:57:00Z",
-"kind": "recap",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"game-recap",
-"news",
-"gameid-2026020637",
-"teamid-15",
-"teamid-2"
-]
-},
-{
-"id": "sportsnet:nhl-video-panthers-balinskis-buries-penalty-shot-just-23-seconds-in-vs-sabres",
-"source": "Sportsnet",
-"title": "Panthers’ Balinskis buries penalty shot just 23 seconds in vs. Sabres",
-"summary": "Watch as Florida Panthers forward Uvis Balinskis scores a penalty shot just 23 seconds into Wednesday’s game against the Buffalo Sabres, marking the second fastest penalty-shot goal in NHL history.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410338712112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/panthers-balinskis-buries-penalty-shot-just-23-seconds-in-vs-sabres/",
-"time": "2026-12-31T00:50:36Z",
-"kind": "story",
-"tags": [],
-"body": "Watch as Florida Panthers forward Uvis Balinskis scores a penalty shot just 23 seconds into Wednesday’s game against the Buffalo Sabres, marking the second fastest penalty-shot goal in NHL history."
-},
-{
-"id": "prohockeyrumors:2026-12-vadim-sharifijanov-passes-away-at-51-html",
-"source": "ProHockeyRumors",
-"title": "Vadim Sharifijanov Passes Away At 51",
-"summary": "Former New Jersey Devils and Vancouver Canucks forward Vadim Sharifijanov has passed away at the age of 51, the NHL Alumni Association announced. Selected 25th overall by the Devils in the 1994 NHL Draft, Sharifijanov spent one more season in Russia with CSKA Moscow before joining the AHL’s Albany River Rats in the spring of […]",
-"image": "https://cdn.prohockeyrumors.com/files/2026/12/Vadim-Sharifijanov-1024x709.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/vadim-sharifijanov-passes-away-at-51.html",
-"time": "2026-12-31T00:46:20Z",
-"kind": "story",
-"tags": [
-"New Jersey Devils",
-"RIP",
-"Vancouver Canucks",
-"Vadim Sharifijanov"
-],
-"body": "Register Login Vadim Sharifijanov Passes Away At 51 By Samuel Nicholson | at December 30, 2026 6:46 pm Former New Jersey Devils and Vancouver Canucks forward Vadim Sharifijanov has passed away at the age of 51, the NHL Alumni Association announced. Selected 25th overall by the Devils in the 1994 NHL Draft, Sharifijanov spent one more season in Russia with CSKA Moscow before joining the AHL’s Albany River Rats in the spring of 1995. The Ufa, Russia native recorded three goals and six points in nine postseason appearances, scoring one of Albany’s three goals in its Calder Cup-clinching victory over the Fredericton Canadiens. Sharifijanov made his NHL debut with New Jersey on January 3, 1997, appearing in two games that season before spending the entirety of the 1997-98 campaign in Albany. He enjoyed the most productive season of his NHL career the following year, recording 11 goals and 27 points in 53 games while appearing in four postseason contests. After recording seven points in 20 games with New Jersey the following season, Sharifijanov was traded to Vancouver in January 2000. He scored on his first shift with the Canucks , beating Ed Belfour just 96 seconds into his Vancouver debut against the Dallas Stars. Sharifijanov finished his NHL career with 16 goals and 37 points in 92 regular-season appearances. He spent one more season in North America with the IHL’s Kansas City Blades, recording 63 points in 70 games, before returning to Europe, where he continued playing professionally through the 2009-10 season. We at Pro Hockey Rumors extend our condolences to Sharifijanov’s family, friends, and former teammates.",
-"og_tried": true
-},
-{
-"id": "nhl:washington-capitals-columbus-blue-jackets-game-preview-december-31-2026",
-"source": "NHL.com",
-"title": "Capitals at Blue Jackets projected lineups",
-"summary": "CAPITALS (22-15-0) at BLUE JACKETS (19-18-2)\n2 p.m. ET; CBJHN, CBJNHL, MNMT\nCapitals projected lineup\nAlex Ovechkin -- Dylan Strome -- Anthony Beauvillier\nAliaksei Protas -- Pierre-Luc Dubois -- Tom Wilson\nRyan Leonard -- Ilya Protas -- Alex Tuch\nIvan Miroshnichenko -- Justin Sourdif -- Jordan Kyrou\nJakob Chychrun --",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1730403928/prd/aurnqouhfqizkuxylfkw",
-"url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026",
-"time": "2026-12-31T00:41:10.574Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl",
-"nhl-created",
-"game-preview",
-"teamid-15",
-"teamid-29",
-"gameid-2026020645"
-],
-"body": "Injured: Mathieu Olivier (upper body), Dmitri Voronkov (lower body) Lindgren is expected to start after Thompson made 18 saves in the 4-2 win at the New York Islanders on Wednesday afternoon. … Olivier, a forward, is skating without a noncontact jersey and is nearing a return. He has missed 17 games."
-},
-{
-"id": "nhl:nhl-status-report-news-and-notes-december-30-2026",
-"source": "NHL.com",
-"title": "NHL Status Report: Pulock injured again in Islanders return",
-"summary": "Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL.",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/sq9iu03tktgwca6qluoq",
-"url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-30-2026",
-"time": "2026-12-31T00:40:00Z",
-"kind": "story",
-"tags": [
-"2026-27",
-"nhl-created",
-"nhl",
-"news"
-],
-"body": "Kyrou could return for Capitals; Luukkonen may start for Sabres Welcome to the NHL Status Report. Here is the latest lineup/injury news around the NHL. Ilya Sorokin and Ryan Pulock are expected to return for the Islanders against the Washington Capitals on Wednesday (4 p.m. ET; MNMT, MSGSN, SN+). Sorokin, their No. 1 goalie, practiced Tuesday, and coach Peter DeBoer said it \"looks promising\" he would play after missing three games since leaving in the third period of a 4-3 overtime win against the New York Rangers on Dec. 20. Sorokin is 14-8-3 with a 2.41 GAA and a .918 save percentage in 26 games (25 starts). Pulock (shoulder) was activated from injured reserve Tuesday after being out since Nov. 19. He has four assists and is plus-7 in 17 games while averaging 17:35 of ice time. Jordan Kyrou (upper body) traveled with the Capitals for their two-game road trip that begins at the Islanders on Wednesday (4 p.m. ET; MNMT, MSGSN, SN+), but coach Spencer Carbery wasn't sure Tuesday if the forward will play. Kyrou, who has missed their past two games, was a full participant in an optional practice. \"He continues to be day to day,\" Carbery said. \"We'll talk to (head athletic trainer Jason Serbus) and get the update post-practice and we'll see where he's at. Tomorrow no morning skate, so today will basically dictate whether he's able to play tomorrow.\" Kyrou has 16 points (six goals, 10 assists) in 24 games this season. ... Forward Boone Jenner , who had surgery to stabilize a fracture in his right index finger Dec. 17, has yet to resume skating, but Carbery said he's \"getting close.\" Ukko-Pekka Luukkonen could start in goal for the Sabres at the Florida Panthers on Wednesday (7 p.m. ET; SCRIPPS, MSG-B) after missing three games because of a lower-body injury. Luukkonen is 12-6"
-},
-{
-"id": "sportsnet:icle-dubois-score-twice-capitals-rally-to-beat-islanders-for-fourth-straight-win",
-"source": "Sportsnet",
-"title": "Dubois score twice, Capitals rally to beat Islanders for fourth straight win",
-"summary": "",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/CP177527395.jpg",
-"url": "https://www.sportsnet.ca/nhl/article/dubois-score-twice-capitals-rally-to-beat-islanders-for-fourth-straight-win/",
-"time": "2026-12-31T00:23:26Z",
-"kind": "story",
-"tags": [
-"news"
-],
-"body": "ELMONT, N.Y. — Pierre-Luc Dubois scored twice, including the go-ahead goal on the power play with 7:42 remaining, and the Washington Capitals rallied from a two-goal deficit to beat the New York Islanders 4-2 on Wednesday. Alex Tuch also scored and Logan Thompson made 18 saves as Washington extended its winning streak to four games and its road winning streak to seven. Aliaksei Protas added an empty-net goal. Emil Heineman and Jean-Gabriel Pageau scored second-period goals to give the Islanders a 2-0 lead. Ilya Sorokin finished with 35 saves. The Islanders had won three in a row at home. Dubois collected a loose puck in the slot and fired a wrist shot past Sorokin’s blocker to complete the comeback. Tuch tied it at 2 with 10:15 remaining in regulation, jamming at a loose puck that sailed over Sorokin’s head and bounced into the net. The Islanders were reduced to four defensemen and 11 forwards early in the second period after Ryan Pulock, Ben Hutton and Victor Eklund left with upper-body injuries. Pulock had missed 18 games with a shoulder injury. Heineman opened the scoring 4:03 into the second period, lifting the rebound of Brayden Schenn’s close-range shot past Thompson. Matthew Schaefer recorded his 96th career point with an assist, surpassing Bryan Trottier for the most points by a teenager in franchise history. Pageau doubled the lead with 5:47 remaining in the second period after Tom Wilson shoved Adam Pelech into Thompson. The goal stood after a review. Dubois redirected Martin Fehervary’s shot past Sorokin 1:37 later to pull Washington within one. Sorokin returned after missing three games with a lower-body injury."
-},
-{
-"id": "sportsnet:hockey-nhl-games-4e4c74d9-cf81-4085-8589-25a86e445c05",
-"source": "Sportsnet",
-"title": "Oilers Live Tracker: Edmonton vs. Boston",
-"summary": "The Boston Bruins and the Edmonton Oilers hit the ice in a non-conference matchup. Follow along with our live tracker starting at 7:30 p.m. ET / 6:30 p.m. ABT.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/Sportsnet-frame-11-3.jpg",
-"url": "https://www.sportsnet.ca/hockey/nhl/games/4e4c74d9-cf81-4085-8589-25a86e445c05",
-"time": "2026-12-31T00:18:08Z",
-"kind": "story",
-"tags": [],
-"body": null
-},
-{
-"id": "sportsnet:nhl-video-nhl-highlights-capitals-4-islanders-2-2",
-"source": "Sportsnet",
-"title": "NHL Highlights: Capitals 4, Islanders 2",
-"summary": "Pierre-Luc Dubois scored and had three points, while Ilya Protas added a pair of assists, leading the Washington Capitals past the New York Islanders 4-2.",
-"image": "https://www.sportsnet.ca/wp-content/uploads/2026/12/6410334448112.jpg",
-"url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-capitals-4-islanders-2-2/",
-"time": "2026-12-30T23:58:14Z",
-"kind": "story",
-"tags": [],
-"body": "Pierre-Luc Dubois scored and had three points, while Ilya Protas added a pair of assists, leading the Washington Capitals past the New York Islanders 4-2."
-},
-{
-"id": "prohockeyrumors:2026-12-injury-notes-pulock-hutton-eklund-silaev-vilardi-debrusk-html",
-"source": "ProHockeyRumors",
-"title": "Injury Notes: Pulock, Hutton, Eklund, Silaev, Vilardi, DeBrusk",
-"summary": "The New York Islanders have lost three players to upper-body injuries in this afternoon’s game against the Washington Capitals. Defensemen Ryan Pulock and Ben Hutton, along with forward Victor Eklund, will not return to the game, the team announced. It’s particularly unfortunate timing for Pulock, who was activated from injured reserve yesterday after missing 18 […]",
-"image": "https://cdn.prohockeyrumors.com/files/2026/10/2026-09-30T234129Z_144733618_MT1USATODAY29962034_RTRMADP_3_NHL-NEW-YORK-ISLANDERS-AT-TORONTO-MAPLE-LEAFS-1024x683.jpg",
-"url": "https://www.prohockeyrumors.com/2026/12/injury-notes-pulock-hutton-eklund-silaev-vilardi-debrusk.html",
-"time": "2026-12-30T23:49:26Z",
-"kind": "story",
-"tags": [
-"Injury",
-"New Jersey Devils",
-"New York Islanders",
-"Vancouver Canucks",
-"Winnipeg Jets",
-"Ben Hutton",
-"Ethan Edwards",
-"Gabriel Vilardi",
-"Guillaume Brisebois",
-"Jake DeBrusk"
-],
-"body": "Register Login Injury Notes: Pulock, Hutton, Eklund, Silaev, Vilardi, DeBrusk By Samuel Nicholson | at December 30, 2026 5:49 pm The New York Islanders have lost three players to upper-body injuries in this afternoon’s game against the Washington Capitals. Defensemen Ryan Pulock and Ben Hutton , along with forward Victor Eklund , will not return to the game, the team announced . It’s particularly unfortunate timing for Pulock, who was activated from injured reserve yesterday after missing 18 games with an upper-body injury sustained against the Winnipeg Jets on November 19. The 32-year-old was initially expected to miss just one to two weeks. Pulock entered today’s game with four assists in 17 appearances this season.",
 "og_tried": true
 }
 ]

@@ -387,7 +387,8 @@
   "story:alex-ovechkin-895-goals-gretzky-record": "2027-01-01T16:52:23Z",
   "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december": "2027-01-01T18:28:24Z",
   "game:2027-01-01:2026020653": "2027-01-01T18:28:24Z",
-  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": "2027-01-01T21:16:30Z"
+  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": "2027-01-01T21:16:30Z",
+  "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings": "2027-01-01T23:16:21Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1553,9 +1554,12 @@
   ],
   "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": [
    1189
+  ],
+  "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings": [
+   1190
   ]
  },
- "last_post": "2027-01-01T21:16:31.507813+00:00",
+ "last_post": "2027-01-01T23:16:29.883905+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
