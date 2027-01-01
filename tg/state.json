@@ -382,7 +382,9 @@
   "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news": "2027-01-01T15:11:48Z",
   "video:2026-12-31:russian_goal:6410360572112": "2027-01-01T15:11:48Z",
   "rus:2026-12-31": "2027-01-01T15:43:32Z",
-  "number:2026-12-31": "2027-01-01T15:43:32Z"
+  "number:2026-12-31": "2027-01-01T15:43:32Z",
+  "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях": "2027-01-01T16:52:23Z",
+  "story:alex-ovechkin-895-goals-gretzky-record": "2027-01-01T16:52:23Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1533,9 +1535,15 @@
   ],
   "number:2026-12-31": [
    1184
+  ],
+  "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях": [
+   1185
+  ],
+  "story:alex-ovechkin-895-goals-gretzky-record": [
+   1186
   ]
  },
- "last_post": "2027-01-01T15:44:03.277045+00:00",
+ "last_post": "2027-01-01T16:52:58.005563+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",

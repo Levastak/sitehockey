@@ -1,11 +1,14 @@
 {
- "t": "2027-01-01T15:43:32Z",
+ "t": "2027-01-01T16:52:23Z",
  "mode": "batch",
  "ok": [
-  "rus:2026-12-31",
-  "number:2026-12-31"
+  "лента: 250 историй, новых 16; Sportsnet 86, NHL.com 69, Daily Faceoff 38, ProHockeyRumors 24, RMNB 16, The Hockey News 13, nhl.com 2, foxsports.com 1",
+  "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях",
+  "story:alex-ovechkin-895-goals-gretzky-record"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-31",
@@ -20,12 +23,12 @@
   {
    "key": "rus:2026-12-31",
    "due": "01.01 11:30",
-   "done": false
+   "done": true
   },
   {
    "key": "number:2026-12-31",
    "due": "01.01 12:00",
-   "done": false
+   "done": true
   },
   {
    "key": "news:https://www.nhl.com/news/maple-leafs-gm-john-chayka-apologizes-in-letter-to-season-ticket-holders",
