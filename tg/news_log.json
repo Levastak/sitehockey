@@ -1,61 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-17T19:47:18Z",
-   "status": "ok",
-   "picked": [
-    "nhl:washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game",
-    "nhl:boston-bruins-david-pastrnak-playing-status-update-december-17-2026"
-   ],
-   "skipped": [
-    {
-     "id": "espn:50809771",
-     "why": "Выбрано официальное сообщение НХЛ."
-    },
-    {
-     "id": "sportsnet:nhl-video-classy-analyzing-ovechkins-request-to-take-name-off-all-star-ballot",
-     "why": "Выбрано официальное сообщение НХЛ."
-    },
-    {
-     "id": "dailyfaceoff:shington-capitals-alex-ovechkin-asked-removed-2027-nhl-all-star-game-vote-ballot",
-     "why": "Выбрано официальное сообщение НХЛ."
-    },
-    {
-     "id": "sportsnet:nhl-article-capitals-alex-ovechkin-removes-himself-from-all-star-ballot",
-     "why": "Выбрано официальное сообщение НХЛ."
-    },
-    {
-     "id": "dailyfaceoff:mov-ejection-major-penalty-new-york-islanders-nazem-kadri-colorado-avalanche-nhl",
-     "why": "Оценка эпизода без нового решения лиги."
-    },
-    {
-     "id": "thehockeynews:arlamov-be-suspended-for-slash-on-avalanches-kadri-the-hockey-news-morning-skate",
-     "why": "Предположение о наказании, решения ещё нет."
-    },
-    {
-     "id": "rmnb:lamov-ejected-five-minute-major-penalty-slashing-nazem-kadri-islanders-avalanche",
-     "why": "Эпизод предыдущего игрового дня."
-    },
-    {
-     "id": "dailyfaceoff:ws-semyon-varlamov-slash-video-nazem-kadri-new-york-islanders-colorado-avalanche",
-     "why": "Повтор эпизода предыдущего игрового дня."
-    },
-    {
-     "id": "sportsnet:nhl-video-islanders-varlamov-ejected-for-slash-on-avalanche-kadri",
-     "why": "Повтор эпизода предыдущего игрового дня."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-morning-notes-roy-makar-michkov-html",
-     "why": "Герои и голы относятся к итогам матчей."
-    },
-    {
-     "id": "rmnb:6-12-16-evgeny-kuznetsov-alex-ovechkin-imitation-pass-the-puck-ill-take-the-shot",
-     "why": "Шутка без нового спортивного события."
-    }
-   ],
-   "note": "Овечкин подтвердил решение, выбран официальный источник. Пастрняк ещё не подтверждён в заявке, поэтому обновление только на сайте."
-  },
-  {
    "t": "2026-12-17T22:22:01Z",
    "status": "ok",
    "picked": [
@@ -1184,6 +1129,41 @@
     {
      "id": "sportsnet:maple-leafs-bobrovsky-experiences-same-old-problems-in-first-start-under-gallant",
      "why": "разбор прошедшего матча"
+    }
+   ]
+  },
+  {
+   "t": "2027-01-01T06:26:02Z",
+   "status": "ok",
+   "picked": [
+    "dailyfaceoff:rangovich-calgary-flames-highest-scoring-belarusian-nhl-player-mikhail-grabovski",
+    "dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow",
+    "dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news"
+   ],
+   "skipped": [
+    {
+     "id": "prohockeyrumors:2026-12-flames-recall-kirill-zarubin-devin-cooley-day-to-day-html",
+     "why": "взят в утренние новости сайта"
+    },
+    {
+     "id": "rmnb:2026-12-31-alex-ovechkin-933rd-career-goal-cam-talbot-columbus-blue-jackets",
+     "why": "взят в утренние новости сайта"
+    },
+    {
+     "id": "rmnb:2026-12-31-capitals-vs-blue-jackets-live-updates-new-years-eve",
+     "why": "трансляция прошедшего матча"
+    },
+    {
+     "id": "nhl:tampa-bay-lightning-in-uncharted-territory-without-nikita-kucherov",
+     "why": "тема Кучерова уже в утренних новостях"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-lightning-make-multiple-roster-moves-html",
+     "why": "рядовые перестановки в составе"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-kings-activate-darcy-kuemper-reassign-carter-george-html",
+     "why": "взят в утренние новости сайта"
     }
    ]
   }
