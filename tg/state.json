@@ -378,7 +378,9 @@
   "feed:dailyfaceoff:rangovich-calgary-flames-highest-scoring-belarusian-nhl-player-mikhail-grabovski": "2027-01-01T06:27:52Z",
   "am:2026-12-31": "2027-01-01T06:27:52Z",
   "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow": "2027-01-01T09:57:51Z",
-  "stars:2026-12-31": "2027-01-01T09:57:51Z"
+  "stars:2026-12-31": "2027-01-01T09:57:51Z",
+  "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news": "2027-01-01T15:11:48Z",
+  "video:2026-12-31:russian_goal:6410360572112": "2027-01-01T15:11:48Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1517,9 +1519,15 @@
   ],
   "stars:2026-12-31": [
    1180
+  ],
+  "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news": [
+   1181
+  ],
+  "video:2026-12-31:russian_goal:6410360572112": [
+   1182
   ]
  },
- "last_post": "2027-01-01T09:58:24.725687+00:00",
+ "last_post": "2027-01-01T15:12:17.672129+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1663,7 +1671,8 @@
   "6410300876112": "2026-12-30T16:25:18Z",
   "6410295158112": "2026-12-30T17:57:53Z",
   "6410292314112": "2026-12-30T20:25:39Z",
-  "6410341277112": "2026-12-31T16:38:44Z"
+  "6410341277112": "2026-12-31T16:38:44Z",
+  "6410360572112": "2027-01-01T15:11:48Z"
  },
  "urgent_news": [
   "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning"
