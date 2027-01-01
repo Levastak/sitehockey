@@ -1,14 +1,11 @@
 {
- "t": "2027-01-01T16:52:23Z",
+ "t": "2027-01-01T18:28:24Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 16; Sportsnet 86, NHL.com 69, Daily Faceoff 38, ProHockeyRumors 24, RMNB 16, The Hockey News 13, nhl.com 2, foxsports.com 1",
-  "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях",
-  "story:alex-ovechkin-895-goals-gretzky-record"
+  "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december",
+  "game:2027-01-01:2026020653"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-31",
@@ -38,12 +35,12 @@
   {
    "key": "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях",
    "due": "01.01 15:00",
-   "done": false
+   "done": true
   },
   {
    "key": "story:alex-ovechkin-895-goals-gretzky-record",
    "due": "01.01 16:42",
-   "done": false
+   "done": true
   },
   {
    "key": "game:2027-01-01:2026020653",
