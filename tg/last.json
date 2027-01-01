@@ -1,9 +1,7 @@
 {
- "t": "2027-01-01T21:16:30Z",
+ "t": "2027-01-01T22:05:34Z",
  "mode": "batch",
- "ok": [
-  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html"
- ],
+ "ok": [],
  "fail": [],
  "plan": [
   {
@@ -134,7 +132,7 @@
   {
    "key": "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html",
    "due": "02.01 00:16",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings",
