@@ -1,57 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-18T01:19:23Z",
-   "status": "ok",
-   "picked": [
-    "prohockeyrumors:2026-12-ivan-demidov-kaiden-guhle-chris-kreider-to-travel-with-canadiens-html",
-    "nhl:islanders-semyon-varlamov-fined-for-slashing-avalanche-kadri"
-   ],
-   "skipped": [
-    {
-     "id": "dailyfaceoff:lamov-fined-slashing-colorado-avalanche-nazem-kadri-nhl-department-player-safety",
-     "why": "Дубль официального решения НХЛ."
-    },
-    {
-     "id": "sportsnet:nhl-article-islanders-varlamov-fined-for-slashing-avalanches-kadri",
-     "why": "Дубль официального решения НХЛ."
-    },
-    {
-     "id": "rmnb:2026-12-17-alex-ovechkin-skip-all-star-game-final-season",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "espn:50809771",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-video-classy-analyzing-ovechkins-request-to-take-name-off-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "dailyfaceoff:mov-ejection-major-penalty-new-york-islanders-nazem-kadri-colorado-avalanche-nhl",
-     "why": "Мнение или прогноз наказания, уже есть решение лиги."
-    },
-    {
-     "id": "dailyfaceoff:shington-capitals-alex-ovechkin-asked-removed-2027-nhl-all-star-game-vote-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-article-capitals-alex-ovechkin-removes-himself-from-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-morning-notes-roy-makar-michkov-html",
-     "why": "Матчи уже освещены."
-    },
-    {
-     "id": "thehockeynews:arlamov-be-suspended-for-slash-on-avalanches-kadri-the-hockey-news-morning-skate",
-     "why": "Мнение или прогноз наказания, уже есть решение лиги."
-    }
-   ],
-   "note": "Приоритет у Демидова и официального решения по Варламову. У Пастрняка матч уже начался; предыдущая новость на сайте. Пропуск Капризова опубликован с фото. Новых завершённых матчей для отдельной нарезки по данным на момент отбора нет."
-  },
-  {
    "t": "2026-12-18T04:23:10Z",
    "status": "ok",
    "picked": [
@@ -1130,6 +1079,36 @@
     {
      "id": "prohockeyrumors:2026-12-toronto-maple-leafs-place-nick-paul-on-ir-html",
      "why": "рядовая травма на неделю"
+    }
+   ]
+  },
+  {
+   "t": "2027-01-01T21:16:09Z",
+   "status": "ok",
+   "picked": [
+    "prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html",
+    "nhl:john-gibson-placed-on-waivers-by-detroit-red-wings"
+   ],
+   "skipped": [
+    {
+     "id": "dailyfaceoff:news-luke-hughes-new-jersey-devils-returns-lineup-injury-news-missed-one-game",
+     "why": "ночной запуск: возвращение после одного пропущенного матча"
+    },
+    {
+     "id": "dailyfaceoff:news-which-newly-eligible-players-will-sign-nhl-extensions",
+     "why": "ночной запуск: обзор слухов, оставлен утренней задаче"
+    },
+    {
+     "id": "nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
+     "why": "ночной запуск: обычный сюжет, утренней задаче"
+    },
+    {
+     "id": "rmnb:2027-01-01-cole-hutson-first-defenseman-capitals-history-nhl-rookie-of-the-month",
+     "why": "ночной запуск: обычный сюжет, утренней задаче"
+    },
+    {
+     "id": "sportsnet:nhl-article-maple-leafs-place-nick-paul-on-ir-recall-aatu-raty-from-ahl",
+     "why": "рядовая перестановка"
     }
    ]
   }
