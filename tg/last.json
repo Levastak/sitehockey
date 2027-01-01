@@ -1,9 +1,9 @@
 {
- "t": "2027-01-01T15:11:48Z",
+ "t": "2027-01-01T15:43:32Z",
  "mode": "batch",
  "ok": [
-  "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news",
-  "video:2026-12-31:russian_goal:6410360572112"
+  "rus:2026-12-31",
+  "number:2026-12-31"
  ],
  "fail": [],
  "plan": [
@@ -60,7 +60,7 @@
   {
    "key": "video:2026-12-31:russian_goal:6410360572112",
    "due": "01.01 11:00",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future",
@@ -135,7 +135,7 @@
   {
    "key": "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news",
    "due": "01.01 10:46",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december",

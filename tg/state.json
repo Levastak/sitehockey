@@ -380,7 +380,9 @@
   "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow": "2027-01-01T09:57:51Z",
   "stars:2026-12-31": "2027-01-01T09:57:51Z",
   "feed:dailyfaceoff:e-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news": "2027-01-01T15:11:48Z",
-  "video:2026-12-31:russian_goal:6410360572112": "2027-01-01T15:11:48Z"
+  "video:2026-12-31:russian_goal:6410360572112": "2027-01-01T15:11:48Z",
+  "rus:2026-12-31": "2027-01-01T15:43:32Z",
+  "number:2026-12-31": "2027-01-01T15:43:32Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1525,9 +1527,15 @@
   ],
   "video:2026-12-31:russian_goal:6410360572112": [
    1182
+  ],
+  "rus:2026-12-31": [
+   1183
+  ],
+  "number:2026-12-31": [
+   1184
   ]
  },
- "last_post": "2027-01-01T15:12:17.672129+00:00",
+ "last_post": "2027-01-01T15:44:03.277045+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
@@ -1549,10 +1557,6 @@
   "fetch_fail:2026-12-18T11:40:17Z": "2026-12-18"
  },
  "num_hist": [
-  [
-   "goalie_hd",
-   "CAR"
-  ],
   [
    "goals_no_shots",
    "SEA"
@@ -1576,6 +1580,10 @@
   [
    "goalie_hd",
    "OTT"
+  ],
+  [
+   "record_night",
+   "VGK"
   ]
  ],
  "video_clips": {
