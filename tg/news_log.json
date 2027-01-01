@@ -1,65 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-17T22:22:01Z",
-   "status": "ok",
-   "picked": [
-    "sportsnet:nhl-article-lightnings-kucherov-expected-to-return-vs-flames-vasilevskiy-out",
-    "nhl:nhl-status-report-news-and-notes-december-17-2026"
-   ],
-   "skipped": [
-    {
-     "id": "dailyfaceoff:lamov-fined-slashing-colorado-avalanche-nazem-kadri-nhl-department-player-safety",
-     "why": "Штраф подтверждён лигой. В этом проходе приоритет у изменений состава по Василевскому, Кучерову и Капризову."
-    },
-    {
-     "id": "sportsnet:nhl-article-islanders-varlamov-fined-for-slashing-avalanches-kadri",
-     "why": "Штраф подтверждён лигой. В этом проходе приоритет у изменений состава по Василевскому, Кучерову и Капризову."
-    },
-    {
-     "id": "nhl:islanders-semyon-varlamov-fined-for-slashing-avalanche-kadri",
-     "why": "Штраф подтверждён лигой. В этом проходе приоритет у изменений состава по Василевскому, Кучерову и Капризову."
-    },
-    {
-     "id": "rmnb:2026-12-17-alex-ovechkin-skip-all-star-game-final-season",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "espn:50809771",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-video-classy-analyzing-ovechkins-request-to-take-name-off-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "dailyfaceoff:mov-ejection-major-penalty-new-york-islanders-nazem-kadri-colorado-avalanche-nhl",
-     "why": "Эпизод уже известен. Официальное взыскание оценено отдельно."
-    },
-    {
-     "id": "dailyfaceoff:shington-capitals-alex-ovechkin-asked-removed-2027-nhl-all-star-game-vote-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-article-capitals-alex-ovechkin-removes-himself-from-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-morning-notes-roy-makar-michkov-html",
-     "why": "Итоги уже освещены."
-    },
-    {
-     "id": "thehockeynews:arlamov-be-suspended-for-slash-on-avalanches-kadri-the-hockey-news-morning-skate",
-     "why": "Эпизод уже известен. Официальное взыскание оценено отдельно."
-    },
-    {
-     "id": "rmnb:lamov-ejected-five-minute-major-penalty-slashing-nazem-kadri-islanders-avalanche",
-     "why": "Эпизод уже известен. Официальное взыскание оценено отдельно."
-    }
-   ],
-   "note": "Подтверждённый пропуск Василевского и ожидаемое возвращение Кучерова перед матчем — первый пост. Хайнс подтвердил третий пропуск Капризова, к новости добавлен отдельный кадр Капризова, Telegram после общего интервала. У Сергачёва решение пока ожидается. Активацию Пастрняка сверить с составом перед следующим проходом."
-  },
-  {
    "t": "2026-12-18T01:19:23Z",
    "status": "ok",
    "picked": [
@@ -1164,6 +1105,31 @@
     {
      "id": "prohockeyrumors:2026-12-kings-activate-darcy-kuemper-reassign-carter-george-html",
      "why": "взят в утренние новости сайта"
+    }
+   ]
+  },
+  {
+   "t": "2027-01-01T15:11:20Z",
+   "status": "ok",
+   "picked": [
+    "rmnb:2026-12-31-washington-capitals-playoff-spot-december"
+   ],
+   "skipped": [
+    {
+     "id": "nhl:tampa-bay-lightning-in-uncharted-territory-without-nikita-kucherov",
+     "why": "тема Кучерова уже в новостях сайта"
+    },
+    {
+     "id": "dailyfaceoff:news-adam-klapka-injury-calgary-flames-tyrel-bauer-winnipeg-jets-fight-nhl-news",
+     "why": "игрок нижнего звена, сроки не названы"
+    },
+    {
+     "id": "prohockeyrumors:slanders-place-ryan-pulock-ben-hutton-on-ir-recall-liam-foudy-isaiah-george-html",
+     "why": "травма защитника клуба вне восьмёрки, сегодня есть что поставить выше"
+    },
+    {
+     "id": "prohockeyrumors:2026-12-toronto-maple-leafs-place-nick-paul-on-ir-html",
+     "why": "рядовая травма на неделю"
     }
    ]
   }
