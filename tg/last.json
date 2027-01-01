@@ -1,11 +1,15 @@
 {
- "t": "2027-01-01T18:28:24Z",
+ "t": "2027-01-01T20:59:22Z",
  "mode": "batch",
  "ok": [
-  "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december",
-  "game:2027-01-01:2026020653"
+  "лента: 250 историй, новых 27; Sportsnet 87, NHL.com 74, Daily Faceoff 36, ProHockeyRumors 24, RMNB 14, The Hockey News 12, nhl.com 1, foxsports.com 1"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
+ "warn": [
+  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
+ ],
  "plan": [
   {
    "key": "am:2026-12-31",
@@ -45,7 +49,7 @@
   {
    "key": "game:2027-01-01:2026020653",
    "due": "01.01 19:00",
-   "done": false
+   "done": true
   },
   {
    "key": "gl:2027-01-01:0",
@@ -140,7 +144,7 @@
   {
    "key": "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december",
    "due": "01.01 18:11",
-   "done": false
+   "done": true
   }
  ]
 }
