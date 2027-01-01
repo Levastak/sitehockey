@@ -1,16 +1,19 @@
 {
- "t": "2027-01-01T06:27:52Z",
+ "t": "2027-01-01T09:57:51Z",
  "mode": "batch",
  "ok": [
-  "feed:dailyfaceoff:rangovich-calgary-flames-highest-scoring-belarusian-nhl-player-mikhail-grabovski",
-  "am:2026-12-31"
+  "лента: 250 историй, новых 7; Sportsnet 88, NHL.com 72, Daily Faceoff 34, ProHockeyRumors 23, RMNB 17, The Hockey News 12, nhl.com 2, foxsports.com 1",
+  "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow",
+  "stars:2026-12-31"
  ],
- "fail": [],
+ "fail": [
+  "feed espn: <HTTPError 403: 'Forbidden'>"
+ ],
  "plan": [
   {
    "key": "am:2026-12-31",
    "due": "01.01 09:45",
-   "done": false
+   "done": true
   },
   {
    "key": "stars:2026-12-31",
@@ -130,7 +133,7 @@
   {
    "key": "feed:dailyfaceoff:rangovich-calgary-flames-highest-scoring-belarusian-nhl-player-mikhail-grabovski",
    "due": "01.01 09:26",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow",

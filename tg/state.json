@@ -376,7 +376,9 @@
   "gl:2026-12-31:1": "2026-12-31T20:40:18Z",
   "feed:sportsnet:nhl-article-nikita-kucherov-prefers-rental-trade-not-interested-in-extension": "2026-12-31T23:11:33Z",
   "feed:dailyfaceoff:rangovich-calgary-flames-highest-scoring-belarusian-nhl-player-mikhail-grabovski": "2027-01-01T06:27:52Z",
-  "am:2026-12-31": "2027-01-01T06:27:52Z"
+  "am:2026-12-31": "2027-01-01T06:27:52Z",
+  "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow": "2027-01-01T09:57:51Z",
+  "stars:2026-12-31": "2027-01-01T09:57:51Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1509,9 +1511,15 @@
   ],
   "am:2026-12-31": [
    1178
+  ],
+  "feed:dailyfaceoff:ign-kurban-limatov-three-year-entry-level-contract-nhl-news-russia-dynamo-moscow": [
+   1179
+  ],
+  "stars:2026-12-31": [
+   1180
   ]
  },
- "last_post": "2027-01-01T06:28:32.419230+00:00",
+ "last_post": "2027-01-01T09:58:24.725687+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
