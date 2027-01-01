@@ -1,15 +1,10 @@
 {
- "t": "2027-01-01T20:59:22Z",
+ "t": "2027-01-01T21:16:30Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 27; Sportsnet 87, NHL.com 74, Daily Faceoff 36, ProHockeyRumors 24, RMNB 14, The Hockey News 12, nhl.com 1, foxsports.com 1"
+  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
- "warn": [
-  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "am:2026-12-31",
@@ -65,16 +60,6 @@
    "key": "video:2026-12-31:russian_goal:6410360572112",
    "due": "01.01 11:00",
    "done": true
-  },
-  {
-   "key": "feed:dailyfaceoff:ontract-bettman-retirement-quinn-hughes-brothers-devils-kucherov-matthews-future",
-   "due": "29.12 18:17",
-   "done": false
-  },
-  {
-   "key": "feed:nhl:gerard-gallant-aiming-to-turn-around-toronto-maple-leafs",
-   "due": "29.12 18:57",
-   "done": false
   },
   {
    "key": "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
@@ -145,6 +130,16 @@
    "key": "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december",
    "due": "01.01 18:11",
    "done": true
+  },
+  {
+   "key": "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html",
+   "due": "02.01 00:16",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings",
+   "due": "02.01 00:56",
+   "done": false
   }
  ]
 }

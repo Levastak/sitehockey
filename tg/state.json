@@ -386,7 +386,8 @@
   "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях": "2027-01-01T16:52:23Z",
   "story:alex-ovechkin-895-goals-gretzky-record": "2027-01-01T16:52:23Z",
   "feed:rmnb:2026-12-31-washington-capitals-playoff-spot-december": "2027-01-01T18:28:24Z",
-  "game:2027-01-01:2026020653": "2027-01-01T18:28:24Z"
+  "game:2027-01-01:2026020653": "2027-01-01T18:28:24Z",
+  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": "2027-01-01T21:16:30Z"
  },
  "messages": {
   "result:2026020442": [
@@ -1549,9 +1550,12 @@
   ],
   "game:2027-01-01:2026020653": [
    1188
+  ],
+  "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": [
+   1189
   ]
  },
- "last_post": "2027-01-01T18:29:05.942338+00:00",
+ "last_post": "2027-01-01T21:16:31.507813+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
