@@ -1,6 +1,7 @@
 name: Кэфы Фонбета
-run-name: "Кэфы Фонбета: клубы"
+run-name: "Кэфы Фонбета: расчёт сезона"
 
+# Разовый расчёт в рабочей ветке. Цены остаются в кэше GitHub Actions, в журнал идут только итоги.
 on:
   push:
     branches: [fonbet-proba]
@@ -9,15 +10,28 @@ permissions:
   contents: read
 
 concurrency:
-  group: fonbet-teams
+  group: fonbet
   cancel-in-progress: false
 
 jobs:
-  teams:
+  season:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - env:
+      - uses: actions/cache/restore@v4
+        id: c
+        with: { path: prices, key: fonbet-s27-v1 }
+      - name: Скачать историю цен
+        if: steps.c.outputs.cache-hit != 'true'
+        env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
-        run: python3 tools/fonbet_teams.py
+        run: |
+          mkdir -p prices
+          python3 tools/fonbet/download.py 2026-01-01T00:00:00Z 2026-06-30T00:00:00Z prices/s26probe.json 50
+          python3 tools/fonbet/download.py 2026-10-06T00:00:00Z 2027-01-02T06:00:00Z prices/s27.json
+      - uses: actions/cache/save@v4
+        if: steps.c.outputs.cache-hit != 'true'
+        with: { path: prices, key: fonbet-s27-v1 }
+      - name: Расчёт
+        run: python3 tools/fonbet/season.py prices/s27.json

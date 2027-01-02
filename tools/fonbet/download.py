@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Разовая выгрузка: вся история цены «победа с ОТ» (рынок 151) до начала матча, Фонбет и Pinnacle, из OddsPapi.
 
-python3 tools/fonbet_archive.py <с даты> <по дату> <файл.json>
-В журнал запуска печатаются только счётчики. Файл перед сохранением шифруется (условия источника: данные не раздавать).
+python3 tools/fonbet/download.py <с даты> <по дату> <файл.json> [каждый N-й матч]
+В журнал запуска печатаются только счётчики. Файл остаётся в кэше GitHub Actions и никуда не выкладывается (условия источника: данные не раздавать).
 """
 import datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
@@ -26,11 +26,11 @@ def get(path, **q):
     return None, 0
 
 
-def main(a, b, out):
+def main(a, b, out, step=1):
     fx, code = get("fixtures", tournamentId=234, **{"from": a, "to": b})
     if not fx:
         sys.exit(f"список матчей не получен: {code}")
-    fx = sorted((x for x in fx if x.get("statusId") == 2), key=lambda x: x["startTime"], reverse=True)
+    fx = sorted((x for x in fx if x.get("statusId") == 2), key=lambda x: x["startTime"], reverse=True)[::int(step)]
     R, bad = [], {}
     for n, x in enumerate(fx):
         time.sleep(PAUSE)
@@ -52,4 +52,4 @@ def main(a, b, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
