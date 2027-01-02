@@ -1,43 +1,36 @@
 {
- "t": "2027-01-01T23:16:21Z",
+ "t": "2027-01-02T06:28:19Z",
  "mode": "batch",
  "ok": [
-  "лента: 250 историй, новых 15; Sportsnet 83, NHL.com 74, Daily Faceoff 37, ProHockeyRumors 23, RMNB 15, The Hockey News 14, nhl.com 2, foxsports.com 1",
-  "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings"
+  "feed:prohockeyrumors:2027-01-sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl-html",
+  "am:2027-01-01"
  ],
- "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
+ "fail": [],
  "plan": [
   {
-   "key": "am:2026-12-31",
-   "due": "01.01 09:45",
-   "done": true
-  },
-  {
-   "key": "stars:2026-12-31",
-   "due": "01.01 10:45",
-   "done": true
-  },
-  {
-   "key": "rus:2026-12-31",
-   "due": "01.01 11:30",
-   "done": true
-  },
-  {
-   "key": "number:2026-12-31",
-   "due": "01.01 12:00",
-   "done": true
-  },
-  {
-   "key": "news:https://www.nhl.com/news/maple-leafs-gm-john-chayka-apologizes-in-letter-to-season-ticket-holders",
-   "due": "01.01 13:30",
+   "key": "am:2027-01-01",
+   "due": "02.01 09:45",
    "done": false
   },
   {
-   "key": "col:Кто входит в 2027 год с запасом, а кто на реализации и вратарях",
-   "due": "01.01 15:00",
-   "done": true
+   "key": "stars:2027-01-01",
+   "due": "02.01 10:45",
+   "done": false
+  },
+  {
+   "key": "rus:2027-01-01",
+   "due": "02.01 11:30",
+   "done": false
+  },
+  {
+   "key": "number:2027-01-01",
+   "due": "02.01 12:00",
+   "done": false
+  },
+  {
+   "key": "col:Кого расстреливают и кто держит: вратари против опасных бросков",
+   "due": "02.01 15:00",
+   "done": false
   },
   {
    "key": "story:alex-ovechkin-895-goals-gretzky-record",
@@ -45,29 +38,39 @@
    "done": true
   },
   {
-   "key": "game:2027-01-01:2026020653",
-   "due": "01.01 19:00",
-   "done": true
-  },
-  {
-   "key": "gl:2027-01-01:0",
-   "due": "01.01 19:30",
+   "key": "game:2027-01-02:2026020665",
+   "due": "02.01 18:00",
    "done": false
   },
   {
-   "key": "vsm:2027-01-01",
-   "due": "01.01 20:00",
+   "key": "gl:2027-01-02:0",
+   "due": "02.01 18:30",
    "done": false
   },
   {
-   "key": "video:2026-12-31:russian_goal:6410360572112",
-   "due": "01.01 11:00",
-   "done": true
+   "key": "gl:2027-01-02:1",
+   "due": "02.01 19:00",
+   "done": false
   },
   {
-   "key": "feed:nhl:ivan-demidov-injury-status-update-december-29-2026",
-   "due": "30.12 09:26",
-   "done": true
+   "key": "gl:2027-01-02:2",
+   "due": "02.01 19:30",
+   "done": false
+  },
+  {
+   "key": "vsm:2027-01-02",
+   "due": "02.01 20:00",
+   "done": false
+  },
+  {
+   "key": "video:2027-01-01:russian_goal:6410384543112",
+   "due": "02.01 11:00",
+   "done": false
+  },
+  {
+   "key": "video:2027-01-01:russian_goal:6410393747112",
+   "due": "02.01 14:30",
+   "done": false
   },
   {
    "key": "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
@@ -142,6 +145,21 @@
   {
    "key": "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings",
    "due": "02.01 00:56",
+   "done": true
+  },
+  {
+   "key": "feed:prohockeyrumors:2027-01-sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl-html",
+   "due": "02.01 09:27",
+   "done": false
+  },
+  {
+   "key": "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
+   "due": "02.01 10:07",
+   "done": false
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury",
+   "due": "02.01 10:47",
    "done": false
   }
  ]
