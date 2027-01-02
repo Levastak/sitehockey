@@ -1,12 +1,11 @@
 {
- "t": "2027-01-02T14:23:07Z",
+ "t": "2027-01-02T15:38:51Z",
  "mode": "batch",
  "ok": [
-  "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury"
+  "feed:sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
+  "video:2027-01-01:russian_goal:6410384543112"
  ],
- "fail": [
-  "video:2027-01-01:russian_goal:6410384543112: <urlopen error The write operation timed out>"
- ],
+ "fail": [],
  "plan": [
   {
    "key": "am:2027-01-01",
@@ -77,21 +76,6 @@
    "key": "video:2027-01-01:russian_goal:6410393747112",
    "due": "02.01 14:30",
    "done": false
-  },
-  {
-   "key": "feed:dailyfaceoff:1000-nhl-game-anaheim-ducks-toronto-maple-leafs-wild-predators-sharks-2010-draft",
-   "due": "30.12 10:06",
-   "done": true
-  },
-  {
-   "key": "feed:sportsnet:nhl-article-young-cornerstones-shine-as-flames-set-obscure-nhl-record",
-   "due": "30.12 10:46",
-   "done": true
-  },
-  {
-   "key": "feed:nhl:utah-mammoth-ready-for-once-in-a-lifetime-experience-at-winter-classic",
-   "due": "30.12 18:11",
-   "done": true
   },
   {
    "key": "feed:nhl:nikita-kucherov-suspended-by-tampa-bay-lightning",
@@ -166,6 +150,16 @@
   {
    "key": "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury",
    "due": "02.01 10:47",
+   "done": true
+  },
+  {
+   "key": "feed:sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
+   "due": "02.01 18:17",
+   "done": false
+  },
+  {
+   "key": "feed:prohockeyrumors:2027-01-devils-anthony-mantha-leaves-game-with-injury-html",
+   "due": "02.01 18:57",
    "done": false
   }
  ]
