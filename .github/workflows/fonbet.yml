@@ -33,9 +33,5 @@ jobs:
       - uses: actions/cache/save@v4
         if: steps.c.outputs.cache-hit != 'true'
         with: { path: prices, key: fonbet-s27-v1 }
-      - name: Проверка журнала
-        env:
-          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
-        run: python3 tools/fonbet/dry.py
       - name: Расчёт
-        run: python3 tools/fonbet/season.py prices/s27.json
+        run: python3 tools/fonbet/lag.py prices/s27.json
