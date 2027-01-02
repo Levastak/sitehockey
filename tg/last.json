@@ -1,16 +1,11 @@
 {
- "t": "2027-01-02T09:57:36Z",
+ "t": "2027-01-02T14:23:07Z",
  "mode": "batch",
  "ok": [
-  "лента: 241 историй, новых 0; Sportsnet 79, NHL.com 67, Daily Faceoff 36, ProHockeyRumors 26, The Hockey News 16, RMNB 15, nhl.com 2",
-  "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
-  "stars:2027-01-01"
+  "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury"
  ],
  "fail": [
-  "feed espn: <HTTPError 403: 'Forbidden'>"
- ],
- "warn": [
-  "лента Bing: ParseError('not well-formed (invalid token): line 1, column 41')"
+  "video:2027-01-01:russian_goal:6410384543112: <urlopen error The write operation timed out>"
  ],
  "plan": [
   {
@@ -21,7 +16,7 @@
   {
    "key": "stars:2027-01-01",
    "due": "02.01 10:45",
-   "done": false
+   "done": true
   },
   {
    "key": "rus:2027-01-01",
@@ -31,6 +26,11 @@
   {
    "key": "number:2027-01-01",
    "due": "02.01 12:00",
+   "done": false
+  },
+  {
+   "key": "news:https://russianmachineneverbreaks.com/2027/01/01/penguins-evgeni-malkin-healthy-scratch-missed-team-meeting-new-years-day-wild/",
+   "due": "02.01 13:30",
    "done": false
   },
   {
@@ -161,7 +161,7 @@
   {
    "key": "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026",
    "due": "02.01 10:07",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury",

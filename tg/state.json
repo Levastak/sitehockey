@@ -380,7 +380,8 @@
   "feed:prohockeyrumors:2027-01-sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl-html": "2027-01-02T06:28:19Z",
   "am:2027-01-01": "2027-01-02T06:28:19Z",
   "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026": "2027-01-02T09:57:36Z",
-  "stars:2027-01-01": "2027-01-02T09:57:36Z"
+  "stars:2027-01-01": "2027-01-02T09:57:36Z",
+  "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury": "2027-01-02T14:23:07Z"
  },
  "messages": {
   "result:2026020447": [
@@ -1525,9 +1526,12 @@
   ],
   "stars:2027-01-01": [
    1194
+  ],
+  "feed:sportsnet:nhl-article-flyers-konecny-exits-vs-sharks-with-lower-body-injury": [
+   1195
   ]
  },
- "last_post": "2027-01-02T09:58:01.767953+00:00",
+ "last_post": "2027-01-02T14:23:08.064252+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
