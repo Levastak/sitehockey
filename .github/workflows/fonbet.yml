@@ -1,0 +1,24 @@
+name: Кэфы Фонбета
+run-name: "Кэфы Фонбета: проба"
+
+on:
+  push:
+    branches: [fonbet-proba]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fonbet
+  cancel-in-progress: false
+
+jobs:
+  odds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проба источника
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+        run: python3 scripts/fonbet_proba.py
