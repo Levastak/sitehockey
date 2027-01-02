@@ -1,65 +1,6 @@
 {
  "runs": [
   {
-   "t": "2026-12-18T07:19:09Z",
-   "status": "ok",
-   "picked": [
-    "nhl:scouts-room-evaluating-russian-prospects-requires-early-start-video-study",
-    "dailyfaceoff:-have-a-kick-in-the-ass-auston-matthews-toronto-maple-leafs-struggles-jim-hiller"
-   ],
-   "skipped": [
-    {
-     "id": "prohockeyrumors:2026-12-atlantic-notes-sabres-kucherov-lindholm-alfredsson-html",
-     "why": "Кучеров и Линдхольм уже освещены, остальные темы уступают по значимости."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-metropolitan-notes-bowness-varlamov-sykora-html",
-     "why": "Боунесс и Варламов уже вышли."
-    },
-    {
-     "id": "dailyfaceoff:lamov-fined-slashing-colorado-avalanche-nazem-kadri-nhl-department-player-safety",
-     "why": "Решение НХЛ уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-article-islanders-varlamov-fined-for-slashing-avalanches-kadri",
-     "why": "Решение НХЛ уже вышло."
-    },
-    {
-     "id": "rmnb:2026-12-17-alex-ovechkin-skip-all-star-game-final-season",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "espn:50809771",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-video-classy-analyzing-ovechkins-request-to-take-name-off-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "dailyfaceoff:mov-ejection-major-penalty-new-york-islanders-nazem-kadri-colorado-avalanche-nhl",
-     "why": "Решение НХЛ уже вышло."
-    },
-    {
-     "id": "dailyfaceoff:shington-capitals-alex-ovechkin-asked-removed-2027-nhl-all-star-game-vote-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "sportsnet:nhl-article-capitals-alex-ovechkin-removes-himself-from-all-star-ballot",
-     "why": "Решение Овечкина уже вышло."
-    },
-    {
-     "id": "prohockeyrumors:2026-12-morning-notes-roy-makar-michkov-html",
-     "why": "Матчи уже освещены."
-    },
-    {
-     "id": "thehockeynews:arlamov-be-suspended-for-slash-on-avalanches-kadri-the-hockey-news-morning-skate",
-     "why": "Решение НХЛ уже вышло."
-    }
-   ],
-   "note": "Новый разбор руководителя скаутинга НХЛ о Привалове, Пустовом и Скворцове — в Telegram с редакционным фото Привалова. Мэттьюс — на сайт. Утро и подписи полные. Обложки четырёх утренних материалов восстановлены отдельным коммитом. Камбэк «Тампы» уже опубликован с видео."
-  },
-  {
    "t": "2026-12-18T10:26:56Z",
    "status": "ok",
    "picked": [
@@ -1085,6 +1026,36 @@
     {
      "id": "prohockeyrumors:2027-01-islanders-notes-pulock-chaffe-mayfield-html",
      "why": "уже в новостях сайта"
+    }
+   ]
+  },
+  {
+   "t": "2027-01-02T15:17:13Z",
+   "status": "ok",
+   "picked": [
+    "sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
+    "prohockeyrumors:2027-01-devils-anthony-mantha-leaves-game-with-injury-html"
+   ],
+   "skipped": [
+    {
+     "id": "dailyfaceoff:news-alex-killorn-lower-body-injury-anaheim-ducks-nhl-news-new-jersey-devils",
+     "why": "вышел по ходу матча, новых сведений о травме нет"
+    },
+    {
+     "id": "dailyfaceoff:news-evgeni-malkin-pittsburgh-penguins-scratched-nhl-news-minnesota-wild",
+     "why": "уже в новостях сайта"
+    },
+    {
+     "id": "dailyfaceoff:mpa-bay-lightning-nhlpa-files-grievance-trade-rumors-jon-cooper-julien-brisebois",
+     "why": "жалоба по Кучерову уже выходила"
+    },
+    {
+     "id": "dailyfaceoff:ys-1200-nhl-games-pittsburgh-penguins-san-jose-sharks-ottawa-senators-2008-draft",
+     "why": "тема Карлссона уже выходила"
+    },
+    {
+     "id": "rmnb:2027-01-01-capitals-players-pointing-jumbotron-washington-wizards-game",
+     "why": "курьёз без хоккейного повода"
     }
    ]
   }
