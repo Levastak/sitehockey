@@ -1012,12 +1012,19 @@ def pm():
 
 
 def value_run(data, archive, mode):
-    """Кэфы всех контор и пробный журнал сигналов → history/ (scripts/value.py). Сбой не мешает остальному сбору."""
+    """Кэфы контор и два пробных журнала → history/ (scripts/value.py, вечером ещё scripts/evening.py). Сбой не мешает остальному сбору."""
     try:
         import value
         value.run(EVENTS, load(f"{SITE}/model.json", {}), data, archive, team_abbr, mode, LOG)
     except Exception as ex:
         LOG["fail"].append(f"сигналы: {type(ex).__name__}: {ex}"[:200])
+    if mode != "pm":
+        return
+    try:
+        import evening
+        evening.run(EVENTS, load(f"{SITE}/model.json", {}), data, archive, team_abbr, LOG)
+    except Exception as ex:
+        LOG["fail"].append(f"вечерний журнал: {type(ex).__name__}: {ex}"[:200])
 
 
 def sure_signals(data, evening=False):

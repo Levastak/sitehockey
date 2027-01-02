@@ -69,6 +69,7 @@ jobs:
         if: "!contains(fromJSON('[\"deploy\", \"skip\", \"feed\"]'), steps.plan.outputs.mode)"
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           MODE: ${{ steps.plan.outputs.mode }}
         run: python3 scripts/fetch.py "$MODE"
       - name: Проверка данных
