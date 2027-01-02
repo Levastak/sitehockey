@@ -1,9 +1,9 @@
 {
- "t": "2027-01-02T15:38:51Z",
+ "t": "2027-01-02T17:03:16Z",
  "mode": "batch",
  "ok": [
-  "feed:sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
-  "video:2027-01-01:russian_goal:6410384543112"
+  "video:2027-01-01:russian_goal:6410393747112",
+  "col:Кого расстреливают и кто держит: вратари против опасных бросков"
  ],
  "fail": [],
  "plan": [
@@ -70,7 +70,7 @@
   {
    "key": "video:2027-01-01:russian_goal:6410384543112",
    "due": "02.01 11:00",
-   "done": false
+   "done": true
   },
   {
    "key": "video:2027-01-01:russian_goal:6410393747112",
@@ -155,7 +155,7 @@
   {
    "key": "feed:sportsnet:nhl-article-flames-recall-goaltender-kirill-zarubin-devin-cooley-day-to-day",
    "due": "02.01 18:17",
-   "done": false
+   "done": true
   },
   {
    "key": "feed:prohockeyrumors:2027-01-devils-anthony-mantha-leaves-game-with-injury-html",
