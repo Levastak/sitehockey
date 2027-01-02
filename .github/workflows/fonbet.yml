@@ -1,5 +1,5 @@
 name: Кэфы Фонбета
-run-name: "Кэфы Фонбета: архив"
+run-name: "Кэфы Фонбета: клубы"
 
 on:
   push:
@@ -9,26 +9,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: fonbet
+  group: fonbet-teams
   cancel-in-progress: false
 
 jobs:
-  archive:
+  teams:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
-    env:
-      ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Этот сезон
-        run: |
-          python3 tools/fonbet_archive.py 2026-10-01T00:00:00Z 2027-01-02T06:00:00Z s27.json
-          gzip s27.json && openssl smime -encrypt -binary -aes256 -outform DER -in s27.json.gz -out s27.bin tools/archive.pem
-      - uses: actions/upload-artifact@v4
-        with: { name: s27, path: s27.bin, retention-days: 3 }
-      - name: Прошлый сезон с января
-        run: |
-          python3 tools/fonbet_archive.py 2026-01-01T00:00:00Z 2026-06-30T00:00:00Z s26.json
-          gzip s26.json && openssl smime -encrypt -binary -aes256 -outform DER -in s26.json.gz -out s26.bin tools/archive.pem
-      - uses: actions/upload-artifact@v4
-        with: { name: s26, path: s26.bin, retention-days: 3 }
+      - env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+        run: python3 tools/fonbet_teams.py
