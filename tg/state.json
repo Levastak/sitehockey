@@ -378,7 +378,9 @@
   "feed:prohockeyrumors:2027-01-morning-notes-askarov-misa-compher-klapka-html": "2027-01-01T21:16:30Z",
   "feed:nhl:john-gibson-placed-on-waivers-by-detroit-red-wings": "2027-01-01T23:16:21Z",
   "feed:prohockeyrumors:2027-01-sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl-html": "2027-01-02T06:28:19Z",
-  "am:2027-01-01": "2027-01-02T06:28:19Z"
+  "am:2027-01-01": "2027-01-02T06:28:19Z",
+  "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026": "2027-01-02T09:57:36Z",
+  "stars:2027-01-01": "2027-01-02T09:57:36Z"
  },
  "messages": {
   "result:2026020447": [
@@ -1517,9 +1519,15 @@
   ],
   "am:2027-01-01": [
    1192
+  ],
+  "feed:nhl:mcdavid-johnston-celbrini-named-3-stars-of-month-for-december-2026": [
+   1193
+  ],
+  "stars:2027-01-01": [
+   1194
   ]
  },
- "last_post": "2027-01-02T06:28:42.434043+00:00",
+ "last_post": "2027-01-02T09:58:01.767953+00:00",
  "upd_offset": 831750717,
  "alerts": {
   "am_texts": "2026-12-17",
