@@ -7,8 +7,9 @@
 Правило заморожено, по ходу проверки не менять:
   • линия — Pinnacle без маржи из этого же сбора; нет Pinnacle — матч пропускаем;
   • оценка = среднее логитов модели (p_home) и линии; минимальный кэф = 1,02 / оценка;
-  • цена = кэф Фонбета «победа с ОТ» из OddsPapi × 1,026. Там международный Фонбет с маржой 8%, у российского 5,3%:
-    02.01.2027 сверено на 14 матчах НХЛ (28 кэфов), ошибка пересчёта 0,8%. У Винлайна те же кэфы, что у Фонбета;
+  • цена = кэф Фонбета «победа с ОТ» из OddsPapi, пересчитанный на российскую маржу 5,3%. Там международный Фонбет: шансы те же,
+    а маржа за сезон выросла с 5,3% до 8,2%. 02.01.2027 сверено на 14 матчах НХЛ (28 кэфов), ошибка пересчёта 0,8%.
+    У Винлайна те же кэфы, что у российского Фонбета;
   • новые сигналы — матчи по 07.03.2027 включительно. Итог смотрим отдельно по фаворитам линии (fav) и андердогам.
 
 Запросов к OddsPapi: один за сбор, второй, только если в общей ленте у какого-то матча нет Pinnacle (лимит 250 в месяц).
@@ -18,7 +19,7 @@ import datetime as dt, json, math, os, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START, END = "2027-01-02", "2027-03-07"
-SHARE, EDGE, RU = 0.5, 0.02, 1.026
+SHARE, EDGE, MARGIN = 0.5, 0.02, 0.053
 LATE_RUN = dt.time(21, 30)   # поздний сбор стоит на 20:19 UTC, но GitHub бывает опаздывает на час
 TEAMS = {3675: "ANA", 3676: "WPG", 3677: "BOS", 3678: "BUF", 3679: "CGY", 3680: "CAR", 3681: "CHI", 3682: "COL", 3683: "CBJ", 3684: "DAL",
          3685: "DET", 3686: "EDM", 3687: "FLA", 3688: "LAK", 3689: "MIN", 3690: "MTL", 3691: "WSH", 3692: "VAN", 3693: "TOR", 3694: "TBL",
@@ -32,7 +33,8 @@ def when(s):
 
 def load(p, default):
     try:
-        return json.load(open(p, encoding="utf-8"))
+        with open(p, encoding="utf-8") as fh:
+            return json.load(fh)
     except FileNotFoundError:
         return default
 
@@ -78,7 +80,8 @@ def check(g, pm, pin, fon, t):
     lg = lambda p: math.log(p / (1 - p))
     pl = (1 / pin[0]) / (1 / pin[0] + 1 / pin[1])
     p = 1 / (1 + math.exp(-(SHARE * lg(pm) + (1 - SHARE) * lg(pl))))
-    ru = [math.floor(x * RU * 100 + 1e-6) / 100 for x in fon]
+    k = (1 / fon[0] + 1 / fon[1]) / (1 + MARGIN)
+    ru = [math.floor(x * k * 100 + 1e-6) / 100 for x in fon]
     row = dict(id=g["id"], date=g["date"], t=t, away=g["away"], home=g["home"], p_model=round(pm, 4), p_line=round(pl, 4), p=round(p, 4), pin=pin, ru=ru)
     i = max((0, 1), key=lambda i: (p, 1 - p)[i] * ru[i])
     q = (p, 1 - p)[i]
@@ -94,7 +97,7 @@ def run(events, model, data, archive, abbr, log, now=None, root=ROOT, fetch=line
     now = now or dt.datetime.now(dt.timezone.utc)
     t = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     path = f"{root}/history/evening.json"
-    J = load(path, dict(since=START, until=END, rule=dict(share=SHARE, edge=EDGE, ru=RU), signals=[], checked=[]))
+    J = load(path, dict(since=START, until=END, rule=dict(share=SHARE, edge=EDGE, margin=MARGIN), signals=[], checked=[]))
     res = {g["id"]: g for g in archive.get("games") or [] if g.get("as") is not None}
     for s in J["signals"]:
         g = res.get(s["id"])
